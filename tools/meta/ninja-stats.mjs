@@ -91,6 +91,8 @@ export function testStats(id, eq, mainType = 'physical', common = {}) {
     const type = ninjaType(id);
     if (type.includes('DPS')) r.agility += 1000;
     if (type.includes('tank')) r.hp += 10000;
+    // bonus de Force/Agilité propres au ninja (talent « Increases self force, agility… »)
+    for (const [k, v] of Object.entries(byId[id].rawBonus || {})) r[k] = Math.round(r[k] * (1 + v / 100));
   }
   const e = equipRaw(eq);
   const force = r.force + e.force, chakra = r.chakra + e.chakra, agility = r.agility + e.agility;

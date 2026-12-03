@@ -35,7 +35,11 @@ export const ASSAULTERS = [
   // ---------- Haut niveau (vitesse d'équipe 118 %) ----------
   {
     id: 'sesshomaru', name: 'Sesshomaru', role: A, gender: 'male', base: { speed: 88, dr: 80, air: 80 },
+    // « Increases self force, agility, and hp by 60% » : PV en combat ; Force et Agilité sont des stats de base
+    // (déjà dans les stats saisies), reprises par la recherche via rawBonus.
+    rawBonus: { force: 60, agility: 60 },
     talents: [
+      self(m('hp', 60)),
       allies(m('speed', 120), m('dr', 30), m('hp', 40), m('atk', 33)),
       rl('ally', 'vanguard', m('block', 25)),
       attacked(30, dispelEnemies),
@@ -46,7 +50,8 @@ export const ASSAULTERS = [
     awakenings: [
       { name: 'Demonic Light Whip', talents: [self(m('ignoreAtkReduction', 10), m('ignoreDef', 20)), allies(m('ccRate', 30), m('finalDmg', 35), m('punch', 25)), enemies(m('atk', -18), m('def', -40))] },
       { name: 'Poison Claw', replacePrevious: true, talents: [self(m('ignoreAtkReduction', 10)), allies(m('finalReduction', 40), m('def', 40), m('immuneIgnoreDef', 30)),
-        rl('ally', 'supporter', m('ccRes', 10)), enemies(m('ccRate', -25), m('atk', -33), m('dr', -40), m('punch', -45))] },
+        rl('ally', 'supporter', m('ccRes', 10)), enemies(m('ccRate', -25), m('atk', -33), m('dr', -40), m('punch', -45)),
+        attacked(100, heal(35))] },
     ],
     special: {
       name: 'Frost Burial', hits: [allHit(300), { target: highestHp('enemy'), pct: 100, attackType: 'physical' }], fury: FURY_68,
