@@ -38,6 +38,37 @@ const together = (chance, ...effects) => ({ chance, oneOf: [effects] });
 const curseAll = st(ENEMIES, 'curseFixation', 2, { chance: 90 });
 
 export const SUPPORTERS = [
+  {
+    id: 'xmas-rin', name: 'Xmas Rin', role: S, gender: 'female', base: { speed: 94, dr: 80, air: 80 },
+    // « Increases self Agility, Chakra, and HP by 60% » : PV en combat ; Agilité/Chakra via rawBonus (recherche).
+    rawBonus: { agility: 60, chakra: 60 },
+    talents: [
+      self(m('hp', 60)),
+      self(m('ccRate', 10)),
+      allies(m('speed', 120), m('finalDmg', 25), m('sAtk', 35), m('hp', 40)),
+      rl('ally', 'vanguard', m('dr', 35)), rl('ally', ['assaulter', 'supporter'], m('dr', 60)),
+      rl('ally', ['vanguard', 'supporter'], m('atk', 30)), rl('ally', 'assaulter', m('atk', 35)),
+      rl('ally', 'supporter', m('punch', 20)),
+      rl('enemy', ['vanguard', 'assaulter'], m('atk', -30)), enemies(m('def', -40)),
+      resist(0, 150),
+      immune('freeze', 'poisonousWind', 'weakened', 'deathSeed'),
+    ],
+    awakenings: [{ name: "Holy Night's Prayer", talents: [onDeath(100,
+      st(role('ally', 'assaulter'), 'acceleration', 2, { value: 30 }),
+      st(role('ally', 'assaulter'), 'shatterStorm', 2, { value: 45 }))] }],
+    special: {
+      name: 'Sacred Bloom', hits: [oneHit(450)], fury: FURY_68,
+      effects: [
+        together(90, st(ENEMIES, 'curseFixation', 2), st(ENEMIES, 'freeze', 2)),
+        { to: rand('enemy', 3), dot: { name: 'Sticky acid', pct: 45, duration: 2 } },
+        st(VG_AS, 'pyroblast', 2),
+        st(rand('enemy', 1), 'dispirited', 2, { value: 20 }),
+        st(rand('enemy', 1), 'upwind', 2),
+        debuff(ENEMIES, 2, [m('def', -30)]),
+        dispelEnemies,
+      ],
+    },
+  },
   // ---------- Vitesse d'équipe 118 % ----------
   {
     id: 'orochimaru-akatsuki', name: 'Orochimaru [Akatsuki]', role: S, gender: 'male', base: { speed: 93, dr: 75, air: 75 },

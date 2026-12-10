@@ -198,6 +198,12 @@ export const GEAR_SETS_2 = [
     6: [self(m('air', 30), m('finalDmg', 30))],
   } },
   // Legendary (pièce 79 000, Puissance 790 000).
+  // Fate (stats par pièce 79 500, Puissance 795 000).
+  { id: 'gear-fate', name: 'Fate', tiers: {
+    2: [self(m('atk', 20), m('air', 20))], // + Agilité / Force 25 000
+    4: [self(m('air', 15), m('weakenDef', 30), m('weakenAtk', 30), m('ccRes', 15))], // + Agilité / Force 35 000
+    6: [self(m('immuneWeakenDef', 35), m('atk', 20), m('dr', 35), m('ccRes', 17))], // + Puissance 60 000
+  } },
   { id: 'gear-legendary', name: 'Legendary', tiers: {
     2: [self(m('atk', 20), m('air', 25))], // + Agilité / Force 25 000
     4: [self(m('hp', 25), m('finalDmg', 15), m('weakenAtk', 33), m('ccRes', 15)),
