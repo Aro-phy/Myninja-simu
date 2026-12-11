@@ -763,5 +763,117 @@
    "air": 40,
    "dr": 40
   }
+ },
+ {
+  "v": "kashin-koji",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "orochimaru-akatsuki",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "sesshomaru": "water",
+   "orochimaru-akatsuki": "water",
+   "kamado-nezuko": "thunder",
+   "kashin-koji": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys"
+    ],
+    "acc": [
+     "acc-cursed",
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "kashin-koji": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "orochimaru-akatsuki": 1,
+   "kamado-nezuko": 1,
+   "kashin-koji": 1
+  },
+  "name": "E13",
+  "optScore": 0.6428571428571429,
+  "type": "hybride",
+  "boost": {
+   "air": 40,
+   "dr": 40
+  }
  }
 ]
