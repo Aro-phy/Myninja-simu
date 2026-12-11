@@ -1,5 +1,5 @@
 {
- "gen": 30,
+ "gen": 40,
  "pop": [
   {
    "v": "hidan-kakuzu",
@@ -14,82 +14,13 @@
     "hidan-kakuzu": "fire",
     "pain-d-ete": "fire",
     "sesshomaru": "water",
-    "hashirama-madara": "earth"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "fire",
-    "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "water",
-    "orochimaru-akatsuki": "wind"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "wind",
-    "sesshomaru": "water",
     "hashirama-madara": "fire"
    },
-   "mainType": "physical",
-   "eq": {}
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
   },
   {
    "v": "hidan-kakuzu",
@@ -104,6 +35,96 @@
     "hidan-kakuzu": "water",
     "pain-d-ete": "thunder",
     "sesshomaru": "water",
+    "hashirama-madara": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "fire",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "water",
+    "sesshomaru": "water",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "water",
+    "sesshomaru": "water",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "water",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
     "hashirama-madara": "earth"
    },
    "mainType": "magic",
@@ -121,8 +142,8 @@
    "nat": {
     "hidan-kakuzu": "water",
     "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth"
+    "sesshomaru": "earth",
+    "hashirama-madara": "water"
    },
    "mainType": "magic",
    "eq": {}
@@ -130,17 +151,35 @@
   {
    "v": "hidan-kakuzu",
    "a": [
-    "sesshomaru"
+    "sesshomaru",
+    "hashirama-madara"
    ],
    "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
+    "pain-d-ete"
    ],
    "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
     "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "hashirama-madara": "fire"
    },
    "mainType": "physical",
    "eq": {},
@@ -155,85 +194,31 @@
     "hashirama-madara"
    ],
    "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "fire"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "earth",
-    "orochimaru-akatsuki": "earth",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "wind"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "uchiha-sarada"
+    "pain-d-ete"
    ],
    "nat": {
     "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
     "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "uchiha-sarada": "fire"
+    "hashirama-madara": "water"
    },
-   "mainType": "physical",
+   "mainType": "magic",
    "eq": {}
   },
   {
    "v": "hidan-kakuzu",
    "a": [
-    "sesshomaru"
+    "sesshomaru",
+    "hashirama-madara"
    ],
    "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
+    "pain-d-ete"
    ],
    "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "fire",
+    "sesshomaru": "fire",
+    "hashirama-madara": "earth"
    },
    "mainType": "physical",
    "eq": {}
@@ -249,7 +234,7 @@
    ],
    "nat": {
     "hidan-kakuzu": "water",
-    "pain-d-ete": "wind",
+    "pain-d-ete": "earth",
     "sesshomaru": "water",
     "hashirama-madara": "earth"
    },
@@ -266,10 +251,10 @@
     "pain-d-ete"
    ],
    "nat": {
-    "hidan-kakuzu": "earth",
-    "pain-d-ete": "wind",
-    "sesshomaru": "water",
-    "hashirama-madara": "fire"
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "fire",
+    "sesshomaru": "fire",
+    "hashirama-madara": "wind"
    },
    "mainType": "physical",
    "eq": {}
@@ -277,24 +262,6 @@
   {
    "v": "hidan-kakuzu",
    "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "tobirama",
-   "a": [
     "sesshomaru",
     "hashirama-madara"
    ],
@@ -302,10 +269,10 @@
     "pain-d-ete"
    ],
    "nat": {
+    "hidan-kakuzu": "fire",
     "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "tobirama": "water"
+    "sesshomaru": "earth",
+    "hashirama-madara": "earth"
    },
    "mainType": "magic",
    "eq": {}
@@ -313,7 +280,100 @@
   {
    "v": "hidan-kakuzu",
    "a": [
-    "gai-rock-lee",
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "kakashi-gai",
+    "shisui-teleporter"
+   ],
+   "s": [
+    "kakashi-obito"
+   ],
+   "nat": {
+    "karin-guyver": "wind",
+    "kakashi-gai": "earth",
+    "shisui-teleporter": "fire",
+    "kakashi-obito": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "earth",
+    "sesshomaru": "earth",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "fire",
+    "sesshomaru": "thunder",
+    "hashirama-madara": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "nadeshiko-shizuka"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "water",
+    "sesshomaru": "water",
+    "nadeshiko-shizuka": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "might-gai",
     "hashirama-madara"
    ],
    "s": [
@@ -321,27 +381,63 @@
    ],
    "nat": {
     "hidan-kakuzu": "earth",
-    "pain-d-ete": "wind",
-    "hashirama-madara": "fire",
-    "gai-rock-lee": "water"
+    "pain-d-ete": "water",
+    "hashirama-madara": "water",
+    "might-gai": "earth"
    },
    "mainType": "magic",
    "eq": {}
   },
   {
-   "v": "sai-knight",
+   "v": "hidan-kakuzu",
    "a": [
     "sesshomaru",
     "hashirama-madara"
    ],
    "s": [
-    "uchiha-sarada"
+    "pain-d-ete"
    ],
    "nat": {
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "uchiha-sarada": "fire",
-    "sai-knight": "fire"
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "thunder",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "hayate-yugao"
+   ],
+   "s": [
+    "momoshiki-awaken",
+    "miko-shion"
+   ],
+   "nat": {
+    "karin-guyver": "thunder",
+    "hayate-yugao": "water",
+    "momoshiki-awaken": "water",
+    "miko-shion": "wind"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "roshi",
+    "hayate-yugao"
+   ],
+   "s": [
+    "hinata-princess"
+   ],
+   "nat": {
+    "karin-guyver": "wind",
+    "roshi": "water",
+    "hayate-yugao": "wind",
+    "hinata-princess": "fire"
    },
    "mainType": "physical",
    "eq": {}
@@ -349,150 +445,36 @@
   {
    "v": null,
    "a": [
-    "sesshomaru",
-    "hashirama-madara"
+    "daiguren-toshiro",
+    "kushina-d-ete"
    ],
    "s": [
-    "pain-d-ete",
-    "mitarashi-anko"
+    "hyuga-hanabi",
+    "orochimaru-boruto"
    ],
    "nat": {
-    "pain-d-ete": "wind",
-    "sesshomaru": "water",
-    "hashirama-madara": "fire",
-    "mitarashi-anko": "water"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "kakashi-gai"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
-    "madara-moon-eyes": "earth",
-    "kakashi-gai": "water"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete",
-    "uchiha-sarada"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "wind",
-    "hashirama-madara": "fire",
-    "uchiha-sarada": "water"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "gekko-hayate",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "hashirama-madara": "earth",
-    "gekko-hayate": "wind"
+    "daiguren-toshiro": "fire",
+    "kushina-d-ete": "fire",
+    "hyuga-hanabi": "thunder",
+    "orochimaru-boruto": "wind"
    },
    "mainType": "magic",
    "eq": {}
   },
   {
-   "v": "hidan-kakuzu",
+   "v": "hanzo",
    "a": [
-    "rabbit-goddess",
-    "hashirama-madara"
+    "naruto-hinata"
    ],
    "s": [
-    "pain-d-ete"
+    "mitsuki",
+    "sakura-uchiha"
    ],
    "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "hashirama-madara": "earth",
-    "rabbit-goddess": "water"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "premier-hokage"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "orochimaru-akatsuki": "wind",
-    "premier-hokage": "earth"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "choji-butterfly",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder",
-    "choji-butterfly": "water"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "thunder",
-    "sesshomaru": "fire",
-    "hashirama-madara": "earth"
+    "hanzo": "water",
+    "naruto-hinata": "fire",
+    "mitsuki": "water",
+    "sakura-uchiha": "water"
    },
    "mainType": "magic",
    "eq": {}
@@ -501,16 +483,16 @@
    "v": "hidan-kakuzu",
    "a": [
     "sesshomaru",
-    "hashirama-madara"
+    "kisame-samehada"
    ],
    "s": [
-    "orochimaru-akatsuki"
+    "utakata"
    ],
    "nat": {
-    "hidan-kakuzu": "water",
+    "hidan-kakuzu": "fire",
     "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "wind"
+    "kisame-samehada": "fire",
+    "utakata": "fire"
    },
    "mainType": "physical",
    "eq": {},
@@ -520,19 +502,77 @@
   },
   {
    "v": "warrior-sakura",
-   "a": [],
+   "a": [
+    "sesshomaru",
+    "kusanagi-kyo"
+   ],
    "s": [
-    "otsutsuki-isshiki",
-    "otsutsuki-kinshiki",
-    "tsunade-swimsuit"
+    "pain-d-ete"
    ],
    "nat": {
+    "pain-d-ete": "earth",
+    "sesshomaru": "water",
     "warrior-sakura": "water",
-    "otsutsuki-isshiki": "wind",
-    "otsutsuki-kinshiki": "wind",
-    "tsunade-swimsuit": "fire"
+    "kusanagi-kyo": "earth"
    },
    "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "minato-naruto",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "hashirama-madara": "fire",
+    "minato-naruto": "fire"
+   },
+   "mainType": "physical",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "chino",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "hashirama-madara": "water",
+    "chino": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hidan-kakuzu-assaulter"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "fire",
+    "sesshomaru": "earth",
+    "hidan-kakuzu-assaulter": "water"
+   },
+   "mainType": "magic",
    "eq": {}
   },
   {
@@ -548,334 +588,27 @@
     "hidan-kakuzu": "water",
     "pain-d-ete": "wind",
     "sesshomaru": "water",
+    "hashirama-madara": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "water",
+    "sesshomaru": "water",
     "hashirama-madara": "earth"
    },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 1
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "wind"
-   },
    "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "eveil-de-kawaki",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "hashirama-madara": "earth",
-    "eveil-de-kawaki": "water"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "madara-obito",
-   "a": [
-    "kawaki",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "pain-d-ete": "fire",
-    "hashirama-madara": "earth",
-    "kawaki": "water",
-    "madara-obito": "water"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "earth",
-    "orochimaru-akatsuki": "earth",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "fire"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "uchiha-sarada"
-   ],
-   "nat": {
-    "hidan-kakuzu": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "uchiha-sarada": "fire"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "sakura-tsunade",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "earth",
-    "orochimaru-akatsuki": "earth",
-    "sesshomaru": "water",
-    "sakura-tsunade": "water"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "gai-rock-lee"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
-    "madara-moon-eyes": "thunder",
-    "gai-rock-lee": "earth"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "wind",
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "thunder",
-    "madara-moon-eyes": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": null,
-   "a": [
-    "reanimated-deidara",
-    "ay-bee"
-   ],
-   "s": [
-    "yugao-uzuki",
-    "9-tails-minato"
-   ],
-   "nat": {
-    "reanimated-deidara": "earth",
-    "ay-bee": "thunder",
-    "yugao-uzuki": "earth",
-    "9-tails-minato": "earth"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "uchiha-sarada"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder",
-    "uchiha-sarada": "water"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "hayate-yugao",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "fire",
-    "hayate-yugao": "water"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "earth",
-    "orochimaru-akatsuki": "earth",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "orochimaru-akatsuki": "fire"
-   },
-   "mainType": "magic",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 1
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "hashirama-madara"
-   ],
-   "s": [
-    "neji-hinata",
-    "temari-wing-blaster"
-   ],
-   "nat": {
-    "hidan-kakuzu": "fire",
-    "hashirama-madara": "earth",
-    "neji-hinata": "fire",
-    "temari-wing-blaster": "water"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "uchiha-sarada"
-   ],
-   "nat": {
-    "hidan-kakuzu": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "wind",
-    "uchiha-sarada": "fire"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "earth",
-    "madara-moon-eyes": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "final-sasuke",
-   "a": [
-    "hades",
-    "gai-rock-lee"
-   ],
-   "s": [
-    "kurenai-kimono"
-   ],
-   "nat": {
-    "final-sasuke": "thunder",
-    "hades": "earth",
-    "gai-rock-lee": "water",
-    "kurenai-kimono": "wind"
-   },
-   "mainType": "physical",
    "eq": {}
   },
   {
@@ -885,12 +618,83 @@
    ],
    "s": [
     "pain-d-ete",
-    "pain-naraka"
+    "otsutsuki-ashura"
    ],
    "nat": {
     "hidan-kakuzu": "water",
-    "pain-d-ete": "thunder",
-    "hashirama-madara": "earth",
+    "pain-d-ete": "water",
+    "hashirama-madara": "water",
+    "otsutsuki-ashura": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "earth",
+    "sesshomaru": "water",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sage-jugo",
+   "a": [],
+   "s": [
+    "orochimaru-boruto",
+    "orochimaru-akatsuki",
+    "uchiha-hikari"
+   ],
+   "nat": {
+    "sage-jugo": "thunder",
+    "orochimaru-boruto": "thunder",
+    "orochimaru-akatsuki": "wind",
+    "uchiha-hikari": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "orochimaru-kabuto"
+   ],
+   "s": [
+    "otsutsuki-kinshiki",
+    "yugao-uzuki",
+    "sakon-ukon"
+   ],
+   "nat": {
+    "orochimaru-kabuto": "fire",
+    "otsutsuki-kinshiki": "water",
+    "yugao-uzuki": "wind",
+    "sakon-ukon": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "obito",
+   "a": [],
+   "s": [
+    "otsutsuki-isshiki",
+    "hinata-princess",
+    "pain-naraka"
+   ],
+   "nat": {
+    "obito": "wind",
+    "otsutsuki-isshiki": "water",
+    "hinata-princess": "thunder",
     "pain-naraka": "water"
    },
    "mainType": "magic",
@@ -899,74 +703,17 @@
   {
    "v": "hidan-kakuzu",
    "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "hashirama-madara": "wind",
-    "orochimaru-akatsuki": "fire"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "choji-butterfly",
-   "a": [
-    "sesshomaru",
+    "sand-burial-baara",
     "hashirama-madara"
    ],
    "s": [
     "pain-d-ete"
    ],
    "nat": {
-    "pain-d-ete": "thunder",
-    "sesshomaru": "water",
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
     "hashirama-madara": "earth",
-    "choji-butterfly": "water"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "mui"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder",
-    "mui": "wind"
-   },
-   "mainType": "physical",
-   "eq": {},
-   "aw": {
-    "sesshomaru": 2
-   }
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "hidan-kakuzu": "fire",
-    "orochimaru-akatsuki": "earth",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder"
+    "sand-burial-baara": "water"
    },
    "mainType": "magic",
    "eq": {}
@@ -978,13 +725,13 @@
     "hashirama-madara"
    ],
    "s": [
-    "pain-d-ete"
+    "otsutsuki-ashura"
    ],
    "nat": {
-    "hidan-kakuzu": "fire",
-    "pain-d-ete": "wind",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth"
+    "hidan-kakuzu": "water",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water",
+    "otsutsuki-ashura": "fire"
    },
    "mainType": "magic",
    "eq": {}
@@ -996,14 +743,14 @@
     "hashirama-madara"
    ],
    "s": [
-    "uchiha-sarada",
-    "yugao-uzuki"
+    "pain-d-ete",
+    "sakura-tsunade"
    ],
    "nat": {
+    "pain-d-ete": "thunder",
     "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "uchiha-sarada": "fire",
-    "yugao-uzuki": "fire"
+    "hashirama-madara": "water",
+    "sakura-tsunade": "water"
    },
    "mainType": "physical",
    "eq": {}
@@ -1015,15 +762,263 @@
     "hashirama-madara"
    ],
    "s": [
-    "legende-madara"
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "wind",
+    "sesshomaru": "fire",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "indra",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "pain-d-ete": "water",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water",
+    "indra": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "kusanagi-kyo"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "fire",
+    "sesshomaru": "fire",
+    "kusanagi-kyo": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "fire",
+    "sesshomaru": "earth",
+    "hashirama-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "fire",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water"
+   },
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 1
+   }
+  },
+  {
+   "v": "hanzo",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "hashirama-madara": "fire",
+    "hanzo": "fire"
+   },
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru"
+   ],
+   "s": [
+    "pain-d-ete",
+    "sakura-tsunade"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "sakura-tsunade": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "indra",
+   "a": [
+    "sesshomaru",
+    "kushina-d-ete"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "pain-d-ete": "water",
+    "sesshomaru": "earth",
+    "kushina-d-ete": "water",
+    "indra": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete",
+    "reanimated-hidan"
+   ],
+   "nat": {
+    "pain-d-ete": "fire",
+    "sesshomaru": "fire",
+    "hashirama-madara": "earth",
+    "reanimated-hidan": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "reanimated-hidan"
    ],
    "nat": {
     "hidan-kakuzu": "fire",
     "sesshomaru": "water",
     "hashirama-madara": "earth",
-    "legende-madara": "fire"
+    "reanimated-hidan": "fire"
    },
    "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "sesshomaru": "water",
+    "hashirama-madara": "water"
+   },
+   "mainType": "physical",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 1
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "variable-sakura",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "hashirama-madara": "earth",
+    "variable-sakura": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "hayate-yugao",
+    "premier-hokage"
+   ],
+   "s": [
+    "utakata",
+    "natsu-dragneel"
+   ],
+   "nat": {
+    "hayate-yugao": "fire",
+    "premier-hokage": "thunder",
+    "utakata": "fire",
+    "natsu-dragneel": "wind"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "nadeshiko-shizuka"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "nadeshiko-shizuka": "fire"
+   },
+   "mainType": "physical",
    "eq": {}
   },
   {
@@ -1033,124 +1028,19 @@
     "hashirama-madara"
    ],
    "s": [
-    "kamado-nezuko"
+    "neji-hinata"
    ],
    "nat": {
-    "hidan-kakuzu": "water",
+    "hidan-kakuzu": "fire",
     "sesshomaru": "water",
     "hashirama-madara": "earth",
-    "kamado-nezuko": "wind"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "hashirama-madara": "thunder"
+    "neji-hinata": "fire"
    },
    "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "otsutsuki-hamura"
-   ],
-   "s": [
-    "sakon-ukon"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "sesshomaru": "water",
-    "sakon-ukon": "fire",
-    "otsutsuki-hamura": "earth"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "ay-bee"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "fire",
-    "sesshomaru": "water",
-    "ay-bee": "earth"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "itachi-reanimated",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "orochimaru-akatsuki"
-   ],
-   "nat": {
-    "orochimaru-akatsuki": "wind",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder",
-    "itachi-reanimated": "water"
-   },
-   "mainType": "physical",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru"
-   ],
-   "s": [
-    "madara-moon-eyes",
-    "mui"
-   ],
-   "nat": {
-    "hidan-kakuzu": "earth",
-    "sesshomaru": "water",
-    "madara-moon-eyes": "thunder",
-    "mui": "earth"
-   },
-   "mainType": "magic",
-   "eq": {}
-  },
-  {
-   "v": "hidan-kakuzu",
-   "a": [
-    "sesshomaru",
-    "hashirama-madara"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hidan-kakuzu": "water",
-    "pain-d-ete": "wind",
-    "sesshomaru": "water",
-    "hashirama-madara": "earth"
-   },
-   "mainType": "magic",
-   "eq": {}
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
   },
   {
    "v": "hidan-kakuzu",
@@ -1162,28 +1052,146 @@
     "uchiha-sarada"
    ],
    "nat": {
-    "hidan-kakuzu": "fire",
+    "hidan-kakuzu": "water",
     "sesshomaru": "water",
-    "hashirama-madara": "earth",
-    "uchiha-sarada": "fire"
+    "hashirama-madara": "wind",
+    "uchiha-sarada": "thunder"
    },
-   "mainType": "magic",
+   "mainType": "physical",
    "eq": {}
   },
   {
-   "v": "pain-animal",
+   "v": "hidan-kakuzu",
    "a": [
-    "otsutsuki-kaguya",
-    "kusanagi-kyo"
+    "reanimated-deidara",
+    "hashirama-madara"
    ],
    "s": [
-    "kurenai-kimono"
+    "pain-d-ete"
    ],
    "nat": {
-    "pain-animal": "fire",
-    "otsutsuki-kaguya": "water",
-    "kusanagi-kyo": "wind",
-    "kurenai-kimono": "thunder"
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "hashirama-madara": "fire",
+    "reanimated-deidara": "water"
+   },
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "madara-obito",
+   "a": [],
+   "s": [
+    "hyakki-sasori",
+    "reanimated-hidan",
+    "uchiha-sarada"
+   ],
+   "nat": {
+    "madara-obito": "thunder",
+    "hyakki-sasori": "water",
+    "reanimated-hidan": "fire",
+    "uchiha-sarada": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "urashiki-otsutsuki",
+    "ay-bee"
+   ],
+   "s": [
+    "sakon-ukon",
+    "mitsuki"
+   ],
+   "nat": {
+    "urashiki-otsutsuki": "water",
+    "ay-bee": "thunder",
+    "sakon-ukon": "wind",
+    "mitsuki": "fire"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "earth",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "hashirama-madara": "fire"
+   },
+   "mainType": "physical",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "eveil-de-kawaki"
+   ],
+   "s": [
+    "pain-d-ete"
+   ],
+   "nat": {
+    "hidan-kakuzu": "fire",
+    "pain-d-ete": "fire",
+    "sesshomaru": "water",
+    "eveil-de-kawaki": "earth"
+   },
+   "mainType": "magic",
+   "eq": {},
+   "aw": {
+    "sesshomaru": 2
+   }
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "sesshomaru",
+    "hashirama-madara"
+   ],
+   "s": [
+    "uchiha-hikari"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "sesshomaru": "earth",
+    "hashirama-madara": "water",
+    "uchiha-hikari": "fire"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "armored-jiraiya"
+   ],
+   "s": [
+    "hyakki-sasori",
+    "neji-ying-yang",
+    "christmas-mito"
+   ],
+   "nat": {
+    "armored-jiraiya": "earth",
+    "hyakki-sasori": "earth",
+    "neji-ying-yang": "wind",
+    "christmas-mito": "water"
    },
    "mainType": "magic",
    "eq": {}
@@ -1201,7 +1209,7 @@
      "pain-d-ete"
     ],
     "nat": {
-     "hidan-kakuzu": "water",
+     "hidan-kakuzu": "fire",
      "pain-d-ete": "fire",
      "sesshomaru": "water",
      "hashirama-madara": "earth"
@@ -1209,7 +1217,7 @@
     "mainType": "physical",
     "eq": {}
    },
-   "s": 0.9833333333333333
+   "s": 0.9888888888888889
   },
   {
    "g": {
@@ -1270,9 +1278,12 @@
      "uchiha-sarada": "fire"
     },
     "mainType": "physical",
-    "eq": {}
+    "eq": {},
+    "aw": {
+     "sesshomaru": 2
+    }
    },
-   "s": 0.9500000000000001
+   "s": 0.9555555555555555
   },
   {
    "g": {
