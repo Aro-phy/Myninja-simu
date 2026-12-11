@@ -301,5 +301,106 @@
   },
   "name": "S3",
   "optScore": 0.8611111111111112
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "hashirama-madara"
+  ],
+  "s": [
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "hidan-kakuzu": "thunder",
+   "sesshomaru": "fire",
+   "hashirama-madara": "water",
+   "orochimaru-akatsuki": "fire"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance"
+    ],
+    "acc": [
+     "acc-cursed",
+     "acc-cursed",
+     "acc-cursed",
+     "acc-cursed"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-defiance"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-guren",
+     "acc-green"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-green",
+     "gear-green",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   }
+  },
+  "name": "S4",
+  "optScore": 0.9583333333333334
  }
 ]
