@@ -2456,5 +2456,208 @@
   },
   "name": "S9",
   "optScore": 0.5357142857142857
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "awaken-mitsuki",
+   "reanimated-hidan"
+  ],
+  "nat": {
+   "awaken-mitsuki": "thunder",
+   "hidan-kakuzu": "fire",
+   "danzo-root-hokage": "fire",
+   "reanimated-hidan": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-sunagakure",
+     "gear-sunagakure",
+     "gear-sunagakure",
+     "gear-sunagakure",
+     "gear-sunagakure",
+     "gear-sunagakure"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "reanimated-hidan": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   }
+  },
+  "name": "S15",
+  "optScore": 0.7619047619047619
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "kusanagi-kyo"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "kusanagi-kyo": "water",
+   "awaken-mitsuki": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-defiance",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "name": "E15",
+  "optScore": 0.738095238095238
  }
 ]
