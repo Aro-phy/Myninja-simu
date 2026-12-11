@@ -34,9 +34,10 @@ function report(g, label) {
   lines.push(`- **Moyenne** : victoires ${(100 * W / N).toFixed(1)} %, rounds ${(Rd / N).toFixed(2)}, tours sous contrôle ${(100 * C / T).toFixed(1)} %`);
   return lines.join('\n');
 }
-const before = report(base, 'Départ (stuff donné)');
+const start = process.env.START ? JSON.parse(readFileSync(process.env.START)) : base;
+const before = report(start, 'Départ (stuff donné)');
 console.log(before);
-const r = await optimize(base, opps, { n: 60, passes: 2, seed: 5555, metric: 'tank', log: console.log });
+const r = await optimize(start, opps, { n: 60, passes: 2, seed: 5555, metric: 'tank', log: console.log });
 await stopWorkers();
 const after = report(r.g, 'Après optimisation « tenir »');
 console.log(after);
