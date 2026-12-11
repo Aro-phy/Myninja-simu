@@ -29,7 +29,7 @@ async function optStage(file, list, oppsOf, opts, label) {
     const r = await optimize(list[i], oppsOf(i, done), { ...opts, log: (s) => log(`${label} ${i + 1}/${list.length} ${s}`) });
     done.push({ ...r.g, optScore: r.best });
     save(file, done);
-    if ((i + 1) % 4 === 0) push(`Pipeline ligue : ${label} ${i + 1}/${list.length}`);
+    if ((i + 1) % 2 === 0) push(`Pipeline ligue : ${label} ${i + 1}/${list.length}`);
   }
   push(`Pipeline ligue : ${label} terminé`);
   return done;
