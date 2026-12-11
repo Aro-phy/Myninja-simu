@@ -1,5 +1,5 @@
 {
- "gen": 40,
+ "gen": 50,
  "pop": [
   {
    "v": "hinata-soccer",
@@ -13,1368 +13,10 @@
    "nat": {
     "sesshomaru": "thunder",
     "naruto-six-tails-mode": "earth",
-    "xmas-rin": "fire",
-    "hinata-soccer": "fire"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "fire",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "fire"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
     "xmas-rin": "earth",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "earth",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
     "hinata-soccer": "thunder"
    },
    "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-devout",
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-mekansm",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "fire"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "fire",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "physical",
    "eq": {
     "main": {
      "gear": [
@@ -1483,18 +125,18 @@
    "eq": {
     "main": {
      "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
+      "gear-hallowed",
+      "gear-hallowed",
+      "gear-baryon",
+      "gear-baryon",
+      "gear-hallowed",
+      "gear-hallowed"
      ],
      "acc": [
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
     "sesshomaru": {
@@ -1678,28 +320,21 @@
    "v": "hinata-soccer",
    "a": [
     "sesshomaru",
-    "shisui-teleporter"
+    "naruto-six-tails-mode"
    ],
    "s": [
     "xmas-rin"
    ],
    "nat": {
     "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
-    "hinata-soccer": "thunder",
-    "shisui-teleporter": "earth"
+    "hinata-soccer": "earth"
    },
    "mainType": "physical",
    "eq": {
     "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
+     "gear": "gear-legendary",
      "acc": [
       "acc-flamvell",
       "acc-flamvell",
@@ -1721,95 +356,6 @@
       "acc-legendary",
       "acc-legendary",
       "acc-legendary"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "shisui-teleporter": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "shisui-teleporter",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind",
-    "shisui-teleporter": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
      ]
     },
     "naruto-six-tails-mode": {
@@ -1859,22 +405,6 @@
       "acc-sakura",
       "acc-sakura"
      ]
-    },
-    "shisui-teleporter": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
     }
    },
    "aw": {
@@ -1897,18 +427,543 @@
     "sesshomaru": "thunder",
     "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
+    "hinata-soccer": "wind"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "wind",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "earth",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "fire",
+    "xmas-rin": "earth",
     "hinata-soccer": "fire"
    },
    "mainType": "physical",
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
      ],
      "acc": [
       "acc-flamvell",
@@ -1962,7 +1017,7 @@
       "acc-crystalys",
       "acc-crystalys",
       "acc-crystalys",
-      "acc-izanami"
+      "acc-crystalys"
      ]
     },
     "hinata-soccer": {
@@ -1990,165 +1045,304 @@
    }
   },
   {
-   "v": "choji-butterfly",
+   "v": "hinata-soccer",
    "a": [
-    "star-sakura",
-    "6th-mizukage-chojuro"
+    "sesshomaru",
+    "naruto-six-tails-mode"
    ],
    "s": [
-    "sakon-ukon"
+    "xmas-rin"
    ],
    "nat": {
-    "choji-butterfly": "water",
-    "star-sakura": "earth",
-    "6th-mizukage-chojuro": "thunder",
-    "sakon-ukon": "fire"
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
+    "hinata-soccer": "wind"
    },
    "mainType": "magic",
    "eq": {
     "main": {
-     "gear": "gear-infernity",
-     "acc": [
-      "acc-butterfly",
-      "acc-cursed",
-      "acc-sunagakure",
-      "acc-red"
-     ]
-    },
-    "choji-butterfly": {
-     "gear": "gear-ashura",
-     "acc": [
-      "acc-darkmantle",
-      "acc-darkmantle",
-      "acc-darkmantle",
-      "acc-darkmantle"
-     ]
-    },
-    "star-sakura": {
-     "gear": "gear-sunfire",
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
      "acc": [
       "acc-warlord",
-      "acc-gold",
-      "acc-warlord",
-      "acc-uchiha"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
-    "6th-mizukage-chojuro": {
-     "gear": "gear-meka",
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
      "acc": [
-      "acc-cursed",
-      "acc-moonlit",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-akatsuki",
+      "acc-arcane",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-devout",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
       "acc-senju",
       "acc-sakura"
      ]
-    },
-    "sakon-ukon": {
-     "gear": "gear-arcane",
-     "acc": [
-      "acc-mekansm",
-      "acc-guren",
-      "acc-yin-yang",
-      "acc-yaksa"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-amegakure",
-      "acc-amegakure",
-      "acc-amegakure",
-      "acc-amegakure"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
     }
    },
    "aw": {
@@ -2166,1503 +1360,12 @@
    ],
    "s": [
     "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-yin-yang",
-      "acc-yin-yang",
-      "acc-yin-yang",
-      "acc-yin-yang"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "karin-guyver",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "fire",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "karin-guyver": "fire"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "karin-guyver": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-mekansm",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-arcane",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": null,
-   "a": [
-    "otsutsuki-kaguya"
-   ],
-   "s": [
-    "sakon-ukon",
-    "hagoromo-hamura",
-    "uzumaki-menma"
-   ],
-   "nat": {
-    "otsutsuki-kaguya": "fire",
-    "sakon-ukon": "fire",
-    "hagoromo-hamura": "earth",
-    "uzumaki-menma": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-saint",
-     "acc": [
-      "acc-gold",
-      "acc-gold",
-      "acc-gold",
-      "acc-gold"
-     ]
-    },
-    "otsutsuki-kaguya": {
-     "gear": "gear-kumogakure",
-     "acc": [
-      "acc-crystalys",
-      "acc-indora",
-      "acc-warlord",
-      "acc-sunfire"
-     ]
-    },
-    "sakon-ukon": {
-     "gear": "gear-izanami",
-     "acc": [
-      "acc-red",
-      "acc-tarrasque",
-      "acc-butterfly",
-      "acc-devout"
-     ]
-    },
-    "hagoromo-hamura": {
-     "gear": "gear-hallowed",
-     "acc": [
-      "acc-violet",
-      "acc-flamvell",
-      "acc-otsutsuki",
-      "acc-guard"
-     ]
-    },
-    "uzumaki-menma": {
-     "gear": "gear-longen",
-     "acc": [
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "reanimated-deidara",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder",
-    "reanimated-deidara": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "reanimated-deidara": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-warm",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-warm": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-warm": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-mekansm",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": "gear-legendary",
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-devout",
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": "gear-warlord-r5",
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": null,
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin",
-    "awaken-mitsuki"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "earth",
-    "awaken-mitsuki": "wind"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-devout",
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "awaken-mitsuki": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hokage7-sasuke",
-   "a": [
-    "premier-hokage"
-   ],
-   "s": [
-    "otsutsuki-kinshiki",
-    "naori-uchiha"
-   ],
-   "nat": {
-    "hokage7-sasuke": "earth",
-    "premier-hokage": "thunder",
-    "otsutsuki-kinshiki": "earth",
-    "naori-uchiha": "earth"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": "gear-arcane",
-     "acc": [
-      "acc-sunfire",
-      "acc-sunfire",
-      "acc-sunfire",
-      "acc-sunfire"
-     ]
-    },
-    "hokage7-sasuke": {
-     "gear": "gear-skyshatter",
-     "acc": [
-      "acc-otsutsuki",
-      "acc-guard",
-      "acc-guren",
-      "acc-kumogakure"
-     ]
-    },
-    "premier-hokage": {
-     "gear": "gear-longen",
-     "acc": [
-      "acc-ashura",
-      "acc-ashura",
-      "acc-ashura",
-      "acc-ashura"
-     ]
-    },
-    "otsutsuki-kinshiki": {
-     "gear": "gear-corruptor",
-     "acc": [
-      "acc-sunagakure",
-      "acc-hyuga",
-      "acc-otsutsuki",
-      "acc-yin-yang"
-     ]
-    },
-    "naori-uchiha": {
-     "gear": "gear-sunfire",
-     "acc": [
-      "acc-gold",
-      "acc-gold",
-      "acc-gold",
-      "acc-gold"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-warm",
-   "a": [
-    "rabbit-goddess"
-   ],
-   "s": [
-    "deidara-sasori",
-    "miko-shion"
-   ],
-   "nat": {
-    "hinata-warm": "water",
-    "rabbit-goddess": "fire",
-    "deidara-sasori": "earth",
-    "miko-shion": "earth"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-indora",
-     "acc": [
-      "acc-sakura",
-      "acc-akatsuki",
-      "acc-sunagakure",
-      "acc-legendary"
-     ]
-    },
-    "hinata-warm": {
-     "gear": "gear-skyshatter",
-     "acc": [
-      "acc-cursed",
-      "acc-cursed",
-      "acc-cursed",
-      "acc-cursed"
-     ]
-    },
-    "rabbit-goddess": {
-     "gear": "gear-saint",
-     "acc": [
-      "acc-indora",
-      "acc-indora",
-      "acc-indora",
-      "acc-indora"
-     ]
-    },
-    "deidara-sasori": {
-     "gear": "gear-kumogakure",
-     "acc": [
-      "acc-deatbone",
-      "acc-deatbone",
-      "acc-deatbone",
-      "acc-deatbone"
-     ]
-    },
-    "miko-shion": {
-     "gear": "gear-longen",
-     "acc": [
-      "acc-warlord",
-      "acc-kirigakure",
-      "acc-arcane",
-      "acc-sunagakure"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": null,
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin",
-    "neji-ying-yang"
    ],
    "nat": {
     "sesshomaru": "earth",
     "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "neji-ying-yang": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "neji-ying-yang": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "kisame-samehada",
-    "danzo-root-hokage"
-   ],
-   "s": [
-    "pain-d-ete"
-   ],
-   "nat": {
-    "hinata-soccer": "wind",
-    "kisame-samehada": "earth",
-    "danzo-root-hokage": "earth",
-    "pain-d-ete": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": "gear-guard",
-     "acc": [
-      "acc-reanimated",
-      "acc-reanimated",
-      "acc-reanimated",
-      "acc-reanimated"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": "gear-pain",
-     "acc": [
-      "acc-iron-will",
-      "acc-longen",
-      "acc-cursed",
-      "acc-gold"
-     ]
-    },
-    "kisame-samehada": {
-     "gear": "gear-cursed",
-     "acc": [
-      "acc-saint",
-      "acc-reanimated",
-      "acc-akatsuki",
-      "acc-butterfly"
-     ]
-    },
-    "danzo-root-hokage": {
-     "gear": "gear-ashura",
-     "acc": [
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon"
-     ]
-    },
-    "pain-d-ete": {
-     "gear": "gear-warlord-r5",
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "roshi",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water",
-    "roshi": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-mekansm",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "roshi": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "kisame-samehada",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water",
-    "kisame-samehada": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-senju",
-      "gear-senju",
-      "gear-amenohoko",
-      "gear-amenohoko",
-      "gear-senju",
-      "gear-senju"
-     ],
-     "acc": [
-      "acc-mekansm",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "kisame-samehada": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "tenten-cheongsam",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "fire",
-    "hinata-soccer": "wind",
-    "tenten-cheongsam": "thunder"
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
    },
    "mainType": "physical",
    "eq": {
@@ -3682,111 +1385,6 @@
       "acc-flamvell"
      ]
     },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-cursed",
-      "gear-cursed",
-      "gear-meka",
-      "gear-meka",
-      "gear-cursed",
-      "gear-cursed"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "tenten-cheongsam": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-devout",
-      "acc-devout",
-      "acc-devout",
-      "acc-devout"
-     ]
-    },
     "sesshomaru": {
      "gear": [
       "gear-warlord-r5",
@@ -3849,111 +1447,6 @@
       "acc-sakura",
       "acc-sakura",
       "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-warlord-r2",
-      "acc-warlord-r2",
-      "acc-warlord-r2",
-      "acc-warlord-r2"
      ]
     }
    },
@@ -3977,7 +1470,322 @@
     "sesshomaru": "earth",
     "naruto-six-tails-mode": "thunder",
     "xmas-rin": "earth",
-    "hinata-soccer": "wind"
+    "hinata-soccer": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "water"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-amenohoko",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "otsutsuki-jigen"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire",
+    "otsutsuki-jigen": "fire"
    },
    "mainType": "physical",
    "eq": {
@@ -4013,22 +1821,6 @@
       "acc-legendary"
      ]
     },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
     "xmas-rin": {
      "gear": [
       "gear-iron-will",
@@ -4060,6 +1852,22 @@
       "acc-sakura",
       "acc-sakura"
      ]
+    },
+    "otsutsuki-jigen": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
     }
    },
    "aw": {
@@ -4073,27 +1881,27 @@
    "v": "hinata-soccer",
    "a": [
     "sesshomaru",
-    "naruto-six-tails-mode"
+    "gai-porte-de-la-mort"
    ],
    "s": [
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
+    "sesshomaru": "thunder",
     "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
+    "hinata-soccer": "earth",
+    "gai-porte-de-la-mort": "earth"
    },
    "mainType": "magic",
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
      ],
      "acc": [
       "acc-flamvell",
@@ -4118,22 +1926,6 @@
       "acc-legendary"
      ]
     },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
     "xmas-rin": {
      "gear": [
       "gear-iron-will",
@@ -4165,58 +1957,8 @@
       "acc-sakura",
       "acc-sakura"
      ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-susano",
-      "gear-susano",
-      "gear-uchiha",
-      "gear-uchiha",
-      "gear-susano",
-      "gear-susano"
-     ],
-     "acc": [
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa"
-     ]
     },
-    "sesshomaru": {
-     "gear": "gear-arcane",
-     "acc": [
-      "acc-legendary",
-      "acc-saint",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
+    "gai-porte-de-la-mort": {
      "gear": [
       "gear-legendary",
       "gear-legendary",
@@ -4230,38 +1972,6 @@
       "acc-radiance",
       "acc-radiance",
       "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
      ]
     }
    },
@@ -4279,328 +1989,13 @@
    ],
    "s": [
     "xmas-rin",
-    "pain-konan"
-   ],
-   "nat": {
-    "sesshomaru": "thunder",
-    "xmas-rin": "earth",
-    "hinata-soccer": "wind",
-    "pain-konan": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-pain",
-      "acc-pain",
-      "acc-pain",
-      "acc-pain"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "pain-konan": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
+    "shikamaru-nara"
    ],
    "nat": {
     "sesshomaru": "wind",
-    "naruto-six-tails-mode": "water",
     "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "xmas-rin": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "hagoromo-hamura"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "hinata-soccer": "water",
-    "hagoromo-hamura": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
-     ],
-     "acc": [
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell",
-      "acc-flamvell"
-     ]
-    },
-    "sesshomaru": {
-     "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
-     ],
-     "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
-     ]
-    },
-    "naruto-six-tails-mode": {
-     "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary",
-      "gear-legendary"
-     ],
-     "acc": [
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance",
-      "acc-radiance"
-     ]
-    },
-    "hinata-soccer": {
-     "gear": [
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance",
-      "gear-radiance"
-     ],
-     "acc": [
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura",
-      "acc-sakura"
-     ]
-    },
-    "hagoromo-hamura": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
-    }
-   },
-   "aw": {
-    "sesshomaru": 2,
-    "naruto-six-tails-mode": 1,
-    "xmas-rin": 1,
-    "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "hinata-soccer",
-   "a": [
-    "sesshomaru",
-    "naruto-six-tails-mode"
-   ],
-   "s": [
-    "xmas-rin"
-   ],
-   "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
+    "hinata-soccer": "thunder",
+    "shikamaru-nara": "earth"
    },
    "mainType": "magic",
    "eq": {
@@ -4614,14 +2009,21 @@
       "gear-susano"
      ],
      "acc": [
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
     "sesshomaru": {
-     "gear": "gear-baryon",
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
      "acc": [
       "acc-legendary",
       "acc-legendary",
@@ -4629,7 +2031,39 @@
       "acc-legendary"
      ]
     },
-    "naruto-six-tails-mode": {
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "shikamaru-nara": {
      "gear": [
       "gear-legendary",
       "gear-legendary",
@@ -4638,6 +2072,65 @@
       "gear-legendary",
       "gear-legendary"
      ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-legendary",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": "gear-hyuga",
      "acc": [
       "acc-radiance",
       "acc-radiance",
@@ -4695,7 +2188,7 @@
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "thunder",
+    "sesshomaru": "wind",
     "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
     "hinata-soccer": "thunder"
@@ -4704,12 +2197,12 @@
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-hallowed",
+      "gear-hallowed",
+      "gear-baryon",
+      "gear-baryon",
+      "gear-hallowed",
+      "gear-hallowed"
      ],
      "acc": [
       "acc-flamvell",
@@ -4747,7 +2240,7 @@
       "acc-radiance",
       "acc-radiance",
       "acc-radiance",
-      "acc-radiance"
+      "acc-saint"
      ]
     },
     "xmas-rin": {
@@ -4767,7 +2260,14 @@
      ]
     },
     "hinata-soccer": {
-     "gear": "gear-defiance",
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
      "acc": [
       "acc-sakura",
       "acc-sakura",
@@ -4784,82 +2284,229 @@
    }
   },
   {
-   "v": "final-sasuke",
-   "a": [],
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
    "s": [
-    "neji-hinata",
-    "yugao-uzuki",
-    "kurenai-kimono"
+    "neji-hinata"
    ],
    "nat": {
-    "final-sasuke": "fire",
-    "neji-hinata": "thunder",
-    "yugao-uzuki": "earth",
-    "kurenai-kimono": "earth"
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "thunder",
+    "hinata-soccer": "fire",
+    "neji-hinata": "earth"
    },
    "mainType": "physical",
    "eq": {
     "main": {
-     "gear": "gear-sarutobi",
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
      "acc": [
-      "acc-amenohoko",
-      "acc-sarutobi",
-      "acc-amenohoko",
-      "acc-sunagakure"
+      "acc-legendary",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
-    "final-sasuke": {
-     "gear": "gear-legendary",
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
      "acc": [
-      "acc-uchiha",
-      "acc-saint",
-      "acc-mekansm",
-      "acc-deatbone"
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
      ]
     },
     "neji-hinata": {
-     "gear": "gear-hyuga",
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
      "acc": [
-      "acc-defiance",
-      "acc-defiance",
-      "acc-defiance",
-      "acc-defiance"
-     ]
-    },
-    "yugao-uzuki": {
-     "gear": "gear-defiance",
-     "acc": [
-      "acc-kumogakure",
-      "acc-kumogakure",
-      "acc-kumogakure",
-      "acc-kumogakure"
-     ]
-    },
-    "kurenai-kimono": {
-     "gear": "gear-tarrasque",
-     "acc": [
-      "acc-reanimated",
-      "acc-reanimated",
-      "acc-reanimated",
-      "acc-reanimated"
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
      ]
     }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin",
+    "kabuto-sage-dragon"
+   ],
+   "nat": {
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
+    "hinata-soccer": "wind",
+    "kabuto-sage-dragon": "water"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "kabuto-sage-dragon": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
    }
   },
   {
    "v": "hinata-soccer",
    "a": [
     "sesshomaru",
-    "naruto-six-tails-mode"
+    "itachi-susano"
    ],
    "s": [
-    "snow-sakura"
+    "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "wind",
-    "naruto-six-tails-mode": "earth",
-    "hinata-soccer": "thunder",
-    "snow-sakura": "thunder"
+    "sesshomaru": "thunder",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth",
+    "itachi-susano": "earth"
    },
    "mainType": "magic",
    "eq": {
@@ -4873,10 +2520,108 @@
       "gear-susano"
      ],
      "acc": [
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki",
-      "acc-uzumaki"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-akatsuki",
+      "acc-akatsuki",
+      "acc-akatsuki",
+      "acc-akatsuki"
+     ]
+    },
+    "itachi-susano": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "fire",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-baryon",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
     "sesshomaru": {
@@ -4905,10 +2650,26 @@
       "gear-legendary"
      ],
      "acc": [
-      "acc-radiance",
+      "acc-deatbone",
       "acc-radiance",
       "acc-radiance",
       "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
      ]
     },
     "hinata-soccer": {
@@ -4926,22 +2687,6 @@
       "acc-sakura",
       "acc-sakura"
      ]
-    },
-    "snow-sakura": {
-     "gear": [
-      "gear-iron-will",
-      "gear-iron-will",
-      "gear-sand-burial",
-      "gear-sand-burial",
-      "gear-iron-will",
-      "gear-iron-will"
-     ],
-     "acc": [
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys",
-      "acc-crystalys"
-     ]
     }
    },
    "aw": {
@@ -4952,71 +2697,7 @@
    }
   },
   {
-   "v": "karin-guyver",
-   "a": [
-    "sasuke-konoha-shadow"
-   ],
-   "s": [
-    "pain-naraka",
-    "kurotsuchi"
-   ],
-   "nat": {
-    "karin-guyver": "water",
-    "sasuke-konoha-shadow": "fire",
-    "pain-naraka": "water",
-    "kurotsuchi": "thunder"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": "gear-heroism",
-     "acc": [
-      "acc-radiance",
-      "acc-reanimated",
-      "acc-violet",
-      "acc-warlord-r2"
-     ]
-    },
-    "karin-guyver": {
-     "gear": "gear-yin-yang",
-     "acc": [
-      "acc-infernity",
-      "acc-radiance",
-      "acc-hyuga",
-      "acc-heroism"
-     ]
-    },
-    "sasuke-konoha-shadow": {
-     "gear": "gear-branded",
-     "acc": [
-      "acc-crystalys",
-      "acc-reanimated",
-      "acc-guren",
-      "acc-radiance"
-     ]
-    },
-    "pain-naraka": {
-     "gear": "gear-warlord",
-     "acc": [
-      "acc-black-feather",
-      "acc-black-feather",
-      "acc-sand-burial",
-      "acc-warlord"
-     ]
-    },
-    "kurotsuchi": {
-     "gear": "gear-devout",
-     "acc": [
-      "acc-ashura",
-      "acc-ashura",
-      "acc-warlord-r2",
-      "acc-yin-yang"
-     ]
-    }
-   }
-  },
-  {
-   "v": "hinata-soccer",
+   "v": "kashin-koji",
    "a": [
     "sesshomaru",
     "naruto-six-tails-mode"
@@ -5025,24 +2706,24 @@
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "thunder",
+    "sesshomaru": "earth",
     "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
-    "hinata-soccer": "water"
+    "kashin-koji": "thunder"
    },
-   "mainType": "physical",
+   "mainType": "magic",
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
      ],
      "acc": [
-      "acc-mekansm",
+      "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell"
@@ -5096,7 +2777,7 @@
       "acc-crystalys"
      ]
     },
-    "hinata-soccer": {
+    "kashin-koji": {
      "gear": [
       "gear-radiance",
       "gear-radiance",
@@ -5106,10 +2787,10 @@
       "gear-radiance"
      ],
      "acc": [
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon",
-      "acc-baryon"
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
      ]
     }
    },
@@ -5121,36 +2802,36 @@
    }
   },
   {
-   "v": "hinata-soccer",
+   "v": "boruto",
    "a": [
     "sesshomaru",
     "naruto-six-tails-mode"
    ],
    "s": [
-    "xmas-rin"
+    "pain-naraka"
    ],
    "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "fire",
-    "hinata-soccer": "wind"
+    "sesshomaru": "wind",
+    "naruto-six-tails-mode": "earth",
+    "boruto": "thunder",
+    "pain-naraka": "thunder"
    },
-   "mainType": "physical",
+   "mainType": "magic",
    "eq": {
     "main": {
      "gear": [
-      "gear-legendary",
-      "gear-legendary",
-      "gear-kumogakure",
-      "gear-kumogakure",
-      "gear-legendary",
-      "gear-legendary"
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
      ],
      "acc": [
       "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell",
-      "acc-moonlit"
+      "acc-flamvell"
      ]
     },
     "sesshomaru": {
@@ -5167,6 +2848,95 @@
       "acc-legendary",
       "acc-legendary",
       "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "boruto": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "pain-naraka": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "6th-mizukage-chojuro",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder",
+    "6th-mizukage-chojuro": "wind"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
     "naruto-six-tails-mode": {
@@ -5216,6 +2986,22 @@
       "acc-sakura",
       "acc-sakura"
      ]
+    },
+    "6th-mizukage-chojuro": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
     }
    },
    "aw": {
@@ -5223,70 +3009,6 @@
     "naruto-six-tails-mode": 1,
     "xmas-rin": 1,
     "hinata-soccer": 2
-   }
-  },
-  {
-   "v": "sasuke-cursed",
-   "a": [
-    "roshi"
-   ],
-   "s": [
-    "chiruku",
-    "otsutsuki-ashura"
-   ],
-   "nat": {
-    "sasuke-cursed": "thunder",
-    "roshi": "water",
-    "chiruku": "wind",
-    "otsutsuki-ashura": "earth"
-   },
-   "mainType": "magic",
-   "eq": {
-    "main": {
-     "gear": "gear-noel",
-     "acc": [
-      "acc-kumogakure",
-      "acc-black-feather",
-      "acc-guren",
-      "acc-crystalys"
-     ]
-    },
-    "sasuke-cursed": {
-     "gear": "gear-uzumaki",
-     "acc": [
-      "acc-moonlit",
-      "acc-moonlit",
-      "acc-moonlit",
-      "acc-moonlit"
-     ]
-    },
-    "roshi": {
-     "gear": "gear-amenohoko",
-     "acc": [
-      "acc-mekansm",
-      "acc-ashura",
-      "acc-amegakure",
-      "acc-crystalys"
-     ]
-    },
-    "chiruku": {
-     "gear": "gear-noel",
-     "acc": [
-      "acc-gold",
-      "acc-gold",
-      "acc-gold",
-      "acc-gold"
-     ]
-    },
-    "otsutsuki-ashura": {
-     "gear": "gear-butterfly",
-     "acc": [
-      "acc-amegakure",
-      "acc-devout",
-      "acc-crystalys",
-      "acc-iron-will"
-     ]
-    }
    }
   },
   {
@@ -5302,7 +3024,7 @@
     "sesshomaru": "water",
     "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
-    "hinata-soccer": "thunder"
+    "hinata-soccer": "earth"
    },
    "mainType": "magic",
    "eq": {
@@ -5404,24 +3126,24 @@
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
-    "hinata-soccer": "water"
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "water",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
    },
-   "mainType": "magic",
+   "mainType": "physical",
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
      ],
      "acc": [
-      "acc-mekansm",
+      "acc-legendary",
       "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell"
@@ -5500,67 +3222,206 @@
    }
   },
   {
-   "v": "momoshiki",
+   "v": "hinata-soccer",
    "a": [
-    "roshi"
+    "sesshomaru",
+    "naruto-six-tails-mode"
    ],
    "s": [
-    "uzumaki-naruko",
-    "naruto-sasuke"
+    "xmas-rin"
    ],
    "nat": {
-    "momoshiki": "earth",
-    "roshi": "fire",
-    "uzumaki-naruko": "water",
-    "naruto-sasuke": "thunder"
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "earth",
+    "hinata-soccer": "thunder"
    },
    "mainType": "magic",
    "eq": {
     "main": {
-     "gear": "gear-sarutobi",
-     "acc": [
-      "acc-uzumaki",
-      "acc-akatsuki",
-      "acc-infernity",
-      "acc-hyuga"
-     ]
-    },
-    "momoshiki": {
-     "gear": "gear-reanimated",
-     "acc": [
-      "acc-guren",
-      "acc-corruptor",
-      "acc-sand-burial",
-      "acc-kirigakure"
-     ]
-    },
-    "roshi": {
-     "gear": "gear-meka",
-     "acc": [
-      "acc-kumogakure",
-      "acc-kumogakure",
-      "acc-kumogakure",
-      "acc-kumogakure"
-     ]
-    },
-    "uzumaki-naruko": {
-     "gear": "gear-tarrasque",
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
      "acc": [
       "acc-radiance",
-      "acc-uchiha",
-      "acc-indora",
-      "acc-uchiha"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
-    "naruto-sasuke": {
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
      "gear": "gear-amenohoko",
      "acc": [
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa"
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
      ]
     }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "kusanagi-kyo"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire",
+    "kusanagi-kyo": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-vylon",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "kusanagi-kyo": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
    }
   },
   {
@@ -5570,25 +3431,228 @@
     "naruto-six-tails-mode"
    ],
    "s": [
-    "awaken-mitsuki"
+    "xmas-rin"
    ],
    "nat": {
     "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
-    "hinata-soccer": "fire",
-    "awaken-mitsuki": "fire"
+    "naruto-six-tails-mode": "wind",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
    },
    "mainType": "physical",
    "eq": {
     "main": {
      "gear": [
-      "gear-bloodfang",
-      "gear-bloodfang",
-      "gear-butterfly",
-      "gear-butterfly",
-      "gear-bloodfang",
-      "gear-bloodfang"
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
      ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "kamado-nezuko"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "hinata-soccer": "earth",
+    "kamado-nezuko": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-devout",
      "acc": [
       "acc-flamvell",
       "acc-flamvell",
@@ -5640,11 +3704,11 @@
      "acc": [
       "acc-sakura",
       "acc-sakura",
-      "acc-sakura",
+      "acc-senju",
       "acc-sakura"
      ]
     },
-    "awaken-mitsuki": {
+    "kamado-nezuko": {
      "gear": [
       "gear-iron-will",
       "gear-iron-will",
@@ -5679,7 +3743,7 @@
    ],
    "nat": {
     "sesshomaru": "wind",
-    "naruto-six-tails-mode": "thunder",
+    "naruto-six-tails-mode": "earth",
     "xmas-rin": "thunder",
     "hinata-soccer": "thunder"
    },
@@ -5695,10 +3759,10 @@
       "gear-susano"
      ],
      "acc": [
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa",
-      "acc-yaksa"
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
      ]
     },
     "sesshomaru": {
@@ -5729,7 +3793,315 @@
      "acc": [
       "acc-radiance",
       "acc-radiance",
-      "acc-darkmantle",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-black-feather"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-devout",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-infernity",
+      "acc-infernity",
+      "acc-infernity",
+      "acc-infernity"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-senju",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "human-path-pain",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder",
+    "human-path-pain": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "human-path-pain": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "wind",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-hallowed",
+      "gear-hallowed",
+      "gear-baryon",
+      "gear-baryon",
+      "gear-hallowed",
+      "gear-hallowed"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-sunfire",
+      "acc-radiance",
       "acc-radiance"
      ]
     },
@@ -5780,11 +4152,441 @@
     "naruto-six-tails-mode"
    ],
    "s": [
+    "neji-hinata"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "earth",
+    "hinata-soccer": "thunder",
+    "neji-hinata": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "neji-hinata": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
+    "hinata-soccer": "wind"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-legendary"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "minato-kushina",
+    "kisame-samehada"
+   ],
+   "s": [
+    "snow-sakura"
+   ],
+   "nat": {
+    "karin-guyver": "fire",
+    "minato-kushina": "fire",
+    "kisame-samehada": "water",
+    "snow-sakura": "fire"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": "gear-uzumaki",
+     "acc": [
+      "acc-indora",
+      "acc-tarrasque",
+      "acc-indora",
+      "acc-kirigakure"
+     ]
+    },
+    "karin-guyver": {
+     "gear": "gear-saint",
+     "acc": [
+      "acc-hyuga",
+      "acc-hyuga",
+      "acc-hyuga",
+      "acc-hyuga"
+     ]
+    },
+    "minato-kushina": {
+     "gear": "gear-butterfly",
+     "acc": [
+      "acc-sunfire",
+      "acc-sunfire",
+      "acc-sunfire",
+      "acc-sunfire"
+     ]
+    },
+    "kisame-samehada": {
+     "gear": "gear-noel",
+     "acc": [
+      "acc-infernity",
+      "acc-crystalys",
+      "acc-longen",
+      "acc-crystalys"
+     ]
+    },
+    "snow-sakura": {
+     "gear": "gear-sand-burial",
+     "acc": [
+      "acc-bloodfang",
+      "acc-bloodfang",
+      "acc-bloodfang",
+      "acc-bloodfang"
+     ]
+    }
+   }
+  },
+  {
+   "v": null,
+   "a": [
+    "gai-rock-lee"
+   ],
+   "s": [
+    "hyuga-hanabi",
+    "neji-ying-yang",
+    "awaken-mitsuki"
+   ],
+   "nat": {
+    "gai-rock-lee": "fire",
+    "hyuga-hanabi": "earth",
+    "neji-ying-yang": "fire",
+    "awaken-mitsuki": "fire"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": "gear-skyshatter",
+     "acc": [
+      "acc-baryon",
+      "acc-sakura",
+      "acc-infernity",
+      "acc-baryon"
+     ]
+    },
+    "gai-rock-lee": {
+     "gear": "gear-branded",
+     "acc": [
+      "acc-darkmantle",
+      "acc-flamvell",
+      "acc-pain",
+      "acc-deatbone"
+     ]
+    },
+    "hyuga-hanabi": {
+     "gear": "gear-noel",
+     "acc": [
+      "acc-guren",
+      "acc-guren",
+      "acc-guren",
+      "acc-guren"
+     ]
+    },
+    "neji-ying-yang": {
+     "gear": "gear-guren",
+     "acc": [
+      "acc-tarrasque",
+      "acc-tarrasque",
+      "acc-tarrasque",
+      "acc-tarrasque"
+     ]
+    },
+    "awaken-mitsuki": {
+     "gear": "gear-meka",
+     "acc": [
+      "acc-heroism",
+      "acc-otsutsuki",
+      "acc-flamvell",
+      "acc-amegakure"
+     ]
+    }
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
     "xmas-rin"
    ],
    "nat": {
     "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-legendary",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": "gear-yaksa",
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "wind",
     "xmas-rin": "wind",
     "hinata-soccer": "wind"
    },
@@ -5867,7 +4669,532 @@
       "acc-sakura",
       "acc-sakura",
       "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "hiruko-sasori"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder",
+    "hiruko-sasori": "earth"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "hiruko-sasori": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
       "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "miko-shion"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "hinata-soccer": "fire",
+    "miko-shion": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "miko-shion": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "momoshiki",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
+    "momoshiki": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "momoshiki": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "sasuke-taka"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "wind",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder",
+    "sasuke-taka": "earth"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "sasuke-taka": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "pain-animal",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "pain-animal": "water"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "pain-animal": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
      ]
     }
    },
@@ -5888,10 +5215,318 @@
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "fire",
-    "naruto-six-tails-mode": "earth",
-    "xmas-rin": "thunder",
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "thunder",
+    "xmas-rin": "earth",
     "hinata-soccer": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": "gear-senju",
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-warlord-r2",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "sasuke-sakura"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "earth",
+    "hinata-soccer": "fire",
+    "sasuke-sakura": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-heroism",
+      "gear-heroism",
+      "gear-yaksa",
+      "gear-yaksa",
+      "gear-heroism",
+      "gear-heroism"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "sasuke-sakura": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "hinata-princess"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "water",
+    "hinata-soccer": "water",
+    "hinata-princess": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "hinata-princess": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "otsutsuki-isshiki"
+   ],
+   "nat": {
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "thunder",
+    "hinata-soccer": "wind",
+    "otsutsuki-isshiki": "earth"
    },
    "mainType": "magic",
    "eq": {
@@ -5943,6 +5578,104 @@
       "acc-radiance"
      ]
     },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "otsutsuki-isshiki": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "wind",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-devout",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
     "xmas-rin": {
      "gear": [
       "gear-iron-will",
@@ -5960,7 +5693,378 @@
      ]
     },
     "hinata-soccer": {
-     "gear": "gear-warlord",
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-senju",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 1,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "orochimaru-kabuto"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire",
+    "orochimaru-kabuto": "wind"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": "gear-bloodfang",
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    },
+    "orochimaru-kabuto": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "naruto-six-tails-mode": "fire",
+    "xmas-rin": "earth",
+    "hinata-soccer": "fire"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-kumogakure",
+      "gear-kumogakure",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-senju",
+      "acc-senju",
+      "acc-senju",
+      "acc-senju"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura",
+      "acc-sakura"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 1,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hanzo",
+   "a": [],
+   "s": [
+    "uzumaki-menma",
+    "indra-ashura",
+    "hyuga-hanabi"
+   ],
+   "nat": {
+    "hanzo": "wind",
+    "uzumaki-menma": "earth",
+    "indra-ashura": "earth",
+    "hyuga-hanabi": "earth"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": "gear-sakura",
+     "acc": [
+      "acc-sunagakure",
+      "acc-yin-yang",
+      "acc-green",
+      "acc-kirigakure"
+     ]
+    },
+    "hanzo": {
+     "gear": "gear-reanimated",
+     "acc": [
+      "acc-mekansm",
+      "acc-kirigakure",
+      "acc-amegakure",
+      "acc-arcane"
+     ]
+    },
+    "uzumaki-menma": {
+     "gear": "gear-amegakure",
+     "acc": [
+      "acc-senju",
+      "acc-infernity",
+      "acc-darkmantle",
+      "acc-gold"
+     ]
+    },
+    "indra-ashura": {
+     "gear": "gear-green",
+     "acc": [
+      "acc-green",
+      "acc-legendary",
+      "acc-moonlit",
+      "acc-warlord"
+     ]
+    },
+    "hyuga-hanabi": {
+     "gear": "gear-red",
+     "acc": [
+      "acc-black-feather",
+      "acc-black-feather",
+      "acc-black-feather",
+      "acc-black-feather"
+     ]
+    }
+   }
+  },
+  {
+   "v": "kashin-koji",
+   "a": [
+    "sesshomaru",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "thunder",
+    "naruto-six-tails-mode": "earth",
+    "xmas-rin": "thunder",
+    "kashin-koji": "earth"
+   },
+   "mainType": "physical",
+   "eq": {
+    "main": {
+     "gear": "gear-legendary",
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "naruto-six-tails-mode": {
+     "gear": [
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary",
+      "gear-legendary"
+     ],
+     "acc": [
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "kashin-koji": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
      "acc": [
       "acc-sakura",
       "acc-sakura",
@@ -5977,69 +6081,6 @@
    }
   },
   {
-   "v": "warrior-sakura",
-   "a": [],
-   "s": [
-    "hyuga-hanabi",
-    "kurenai-kimono",
-    "tsunade-mei"
-   ],
-   "nat": {
-    "warrior-sakura": "wind",
-    "hyuga-hanabi": "earth",
-    "kurenai-kimono": "fire",
-    "tsunade-mei": "earth"
-   },
-   "mainType": "physical",
-   "eq": {
-    "main": {
-     "gear": "gear-guard",
-     "acc": [
-      "acc-green",
-      "acc-green",
-      "acc-green",
-      "acc-green"
-     ]
-    },
-    "warrior-sakura": {
-     "gear": "gear-indora",
-     "acc": [
-      "acc-pain",
-      "acc-pain",
-      "acc-pain",
-      "acc-pain"
-     ]
-    },
-    "hyuga-hanabi": {
-     "gear": "gear-arcane",
-     "acc": [
-      "acc-guren",
-      "acc-guren",
-      "acc-guren",
-      "acc-guren"
-     ]
-    },
-    "kurenai-kimono": {
-     "gear": "gear-fate",
-     "acc": [
-      "acc-violet",
-      "acc-warlord",
-      "acc-crystalys",
-      "acc-deatbone"
-     ]
-    },
-    "tsunade-mei": {
-     "gear": "gear-yin-yang",
-     "acc": [
-      "acc-pain",
-      "acc-pain",
-      "acc-pain",
-      "acc-pain"
-     ]
-    }
-   }
-  },
-  {
    "v": "hinata-soccer",
    "a": [
     "sesshomaru",
@@ -6049,17 +6090,24 @@
     "xmas-rin"
    ],
    "nat": {
-    "sesshomaru": "thunder",
-    "naruto-six-tails-mode": "earth",
+    "sesshomaru": "water",
+    "naruto-six-tails-mode": "thunder",
     "xmas-rin": "thunder",
     "hinata-soccer": "water"
    },
-   "mainType": "physical",
+   "mainType": "magic",
    "eq": {
     "main": {
-     "gear": "gear-otsutsuki",
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
      "acc": [
-      "acc-mekansm",
+      "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell"
@@ -6134,25 +6182,25 @@
     "sesshomaru": 2,
     "naruto-six-tails-mode": 1,
     "xmas-rin": 1,
-    "hinata-soccer": 1
+    "hinata-soccer": 2
    }
   },
   {
    "v": "hinata-soccer",
    "a": [
-    "hayate-yugao",
-    "naruto-six-tails-mode"
+    "sesshomaru",
+    "gaara-one-tail"
    ],
    "s": [
     "xmas-rin"
    ],
    "nat": {
-    "naruto-six-tails-mode": "thunder",
-    "xmas-rin": "fire",
+    "sesshomaru": "earth",
+    "xmas-rin": "earth",
     "hinata-soccer": "wind",
-    "hayate-yugao": "thunder"
+    "gaara-one-tail": "thunder"
    },
-   "mainType": "physical",
+   "mainType": "magic",
    "eq": {
     "main": {
      "gear": [
@@ -6164,13 +6212,54 @@
       "gear-legendary"
      ],
      "acc": [
-      "acc-flamvell",
+      "acc-warlord",
       "acc-flamvell",
       "acc-flamvell",
       "acc-flamvell"
      ]
     },
-    "naruto-six-tails-mode": {
+    "sesshomaru": {
+     "gear": "gear-heroism",
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
+     ]
+    },
+    "xmas-rin": {
+     "gear": [
+      "gear-iron-will",
+      "gear-iron-will",
+      "gear-sand-burial",
+      "gear-sand-burial",
+      "gear-iron-will",
+      "gear-iron-will"
+     ],
+     "acc": [
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys",
+      "acc-crystalys"
+     ]
+    },
+    "hinata-soccer": {
+     "gear": [
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance",
+      "gear-radiance"
+     ],
+     "acc": [
+      "acc-sakura",
+      "acc-akatsuki",
+      "acc-arcane",
+      "acc-sakura"
+     ]
+    },
+    "gaara-one-tail": {
      "gear": [
       "gear-legendary",
       "gear-legendary",
@@ -6182,8 +6271,65 @@
      "acc": [
       "acc-radiance",
       "acc-radiance",
-      "acc-yaksa",
+      "acc-radiance",
       "acc-radiance"
+     ]
+    }
+   },
+   "aw": {
+    "sesshomaru": 2,
+    "naruto-six-tails-mode": 1,
+    "xmas-rin": 1,
+    "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "hinata-soccer",
+   "a": [
+    "sesshomaru",
+    "sasuke-taka"
+   ],
+   "s": [
+    "xmas-rin"
+   ],
+   "nat": {
+    "sesshomaru": "earth",
+    "xmas-rin": "thunder",
+    "hinata-soccer": "thunder",
+    "sasuke-taka": "earth"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": [
+      "gear-susano",
+      "gear-susano",
+      "gear-uchiha",
+      "gear-uchiha",
+      "gear-susano",
+      "gear-susano"
+     ],
+     "acc": [
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell",
+      "acc-flamvell"
+     ]
+    },
+    "sesshomaru": {
+     "gear": [
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5",
+      "gear-warlord-r5"
+     ],
+     "acc": [
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary",
+      "acc-legendary"
      ]
     },
     "xmas-rin": {
@@ -6218,20 +6364,20 @@
       "acc-sakura"
      ]
     },
-    "hayate-yugao": {
+    "sasuke-taka": {
      "gear": [
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5",
-      "gear-warlord-r5"
+      "gear-sunagakure",
+      "gear-sunagakure",
+      "gear-heroism",
+      "gear-heroism",
+      "gear-sunagakure",
+      "gear-sunagakure"
      ],
      "acc": [
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary",
-      "acc-legendary"
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance",
+      "acc-radiance"
      ]
     }
    },
@@ -6240,6 +6386,70 @@
     "naruto-six-tails-mode": 1,
     "xmas-rin": 1,
     "hinata-soccer": 2
+   }
+  },
+  {
+   "v": "kushina",
+   "a": [
+    "warlord-sakura"
+   ],
+   "s": [
+    "mui",
+    "pain-konan"
+   ],
+   "nat": {
+    "kushina": "fire",
+    "warlord-sakura": "water",
+    "mui": "water",
+    "pain-konan": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {
+    "main": {
+     "gear": "gear-arcane",
+     "acc": [
+      "acc-senju",
+      "acc-senju",
+      "acc-senju",
+      "acc-senju"
+     ]
+    },
+    "kushina": {
+     "gear": "gear-indora",
+     "acc": [
+      "acc-infernity",
+      "acc-infernity",
+      "acc-infernity",
+      "acc-infernity"
+     ]
+    },
+    "warlord-sakura": {
+     "gear": "gear-yin-yang",
+     "acc": [
+      "acc-senju",
+      "acc-senju",
+      "acc-senju",
+      "acc-senju"
+     ]
+    },
+    "mui": {
+     "gear": "gear-crystalys",
+     "acc": [
+      "acc-vylon",
+      "acc-vylon",
+      "acc-vylon",
+      "acc-vylon"
+     ]
+    },
+    "pain-konan": {
+     "gear": "gear-otsutsuki",
+     "acc": [
+      "acc-tarrasque",
+      "acc-tarrasque",
+      "acc-tarrasque",
+      "acc-tarrasque"
+     ]
+    }
    }
   }
  ],
