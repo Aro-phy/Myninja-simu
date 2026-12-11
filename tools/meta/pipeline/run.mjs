@@ -4,10 +4,12 @@ import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs
 import { execSync } from 'node:child_process';
 import { optimize, league, stopWorkers, score, core, stripEq } from './lib.mjs';
 import { search } from './search.mjs';
+import { classify, TYPE_BOOST } from './classify.mjs';
 import { describe, describeEq, byId } from '../common.mjs';
 
 const ROOT = new URL('../../../', import.meta.url).pathname;
-const DIR = `${ROOT}runs/ligue/`;
+const RUN = process.env.RUN || 'ligue';
+const DIR = `${ROOT}runs/${RUN}/`;
 const F = (x) => DIR + x;
 const load = (x) => JSON.parse(readFileSync(F(x), 'utf8'));
 const save = (x, v) => writeFileSync(F(x), JSON.stringify(v, null, 1));
@@ -45,7 +47,7 @@ async function pick16(scored, opps, exclude, k = 16) {
   }
   return out;
 }
-const fmtLeague = (list, L) => L.order.map((a, r) => `${String(r + 1).padStart(2)}. ${(100 * L.avg[r]).toFixed(1).padStart(5)} %  ${list[a].name} : ${describe(list[a])}`).join('\n');
+const fmtLeague = (list, L) => L.order.map((a, r) => `${String(r + 1).padStart(2)}. ${(100 * L.avg[r]).toFixed(1).padStart(5)} %  ${list[a].name}${list[a].type ? ' [' + list[a].type + ']' : ''} : ${describe(list[a])}`).join('\n');
 
 // ---------- étape 0 : stuff des formations types (contre les autres formations types)
 const input = JSON.parse(readFileSync(F('refs-input.json'), 'utf8'));
@@ -88,6 +90,18 @@ if (opt32.length < 32) {
   opt32 = await optStage('opt32.json', sel32, () => refs, { n: 8, passes: 1, seed: 3000 }, 'étape 3');
 }
 
+// ---------- étape 3 bis : types (tank / DPS / hybride) des 32
+let types;
+if (existsSync(F('types.json'))) types = load('types.json');
+else {
+  log('Étape 3 bis : classement tank / DPS / hybride');
+  types = classify(opt32, refs); save('types.json', types);
+  log('Types :\n' + types.map((t, i) => `${t.name} ${t.type} (score ${t.score}, abso−Dégâts ${t.f.airDr.toFixed(0)}, résist−taux ${t.f.resRate.toFixed(0)}, rounds ${t.f.rounds.toFixed(1)}, perte vitesse −5 % ${(100 * t.f.speedLoss).toFixed(0)} pts) : ${describe(opt32[i])}`).join('\n'));
+  push('Pipeline ligue : types des 32');
+}
+const typeOf = Object.fromEntries(types.map((t) => [t.name, t.type]));
+const boosted = (g) => ({ ...g, type: typeOf[g.name], boost: TYPE_BOOST[typeOf[g.name]] });
+
 // ---------- étape 4 : ligue à 32, 4 blocs de 8
 let L1;
 if (existsSync(F('ligue1.json'))) L1 = load('ligue1.json');
@@ -121,6 +135,9 @@ else {
   finalists = L2.order.slice(0, 8).map((a) => bopt[a]);
 }
 
+// ---------- étapes 7 et 8 : bonus de type (DPS : Dégâts +100 %, vitesse +0,5 % ; tank : Absorption +60 %, défense +30 % ;
+// hybride : Absorption et Dégâts +40 %)
+finalists = finalists.map(boosted);
 // ---------- étape 7 : stuff des 8 finalistes entre eux (2 passages)
 let opt8 = existsSync(F('opt8.json')) ? load('opt8.json') : [];
 if (opt8.length < 8) {
@@ -134,12 +151,12 @@ const L3 = league(opt8, 200, 80000); save('ligue-finale.json', L3);
 log('Ligue finale :\n' + fmtLeague(opt8, L3));
 const row = (g, id) => `| ${id === 'main' ? `Main (${g.mainType === 'magic' ? 'magique' : 'physique'})` : byId[id].name} | ${id === 'main' ? '—' : g.nat[id] + (g.aw?.[id] ? `, éveil ${g.aw[id]}` : '')} | ${describeEq(g, id)} |`;
 const md = [`# Résultats — pipeline ligue (${new Date().toISOString().slice(0, 10)})`, '',
-  'Méthode : docs/METHODE.md, « Pipeline ligue ». Ligue finale à 8 : 200 combats par duel, ±3 % de vitesse.', '',
-  ...L3.order.slice(0, 3).flatMap((a, r) => [`## ${r + 1}. ${opt8[a].name} — ${(100 * L3.avg[r]).toFixed(1)} %`, '', describe(opt8[a]), '',
+  'Méthode : docs/METHODE.md, « Pipeline ligue ». Ligue finale à 8 : 200 combats par duel, bonus de type (tank / DPS / hybride).', '',
+  ...L3.order.slice(0, 3).flatMap((a, r) => [`## ${r + 1}. ${opt8[a].name} (${opt8[a].type}) — ${(100 * L3.avg[r]).toFixed(1)} %`, '', describe(opt8[a]), '',
     '| Ninja | Nature / éveil | Stuff |', '|---|---|---|', ...['main', opt8[a].v, ...opt8[a].a, ...opt8[a].s].filter(Boolean).map((id) => row(opt8[a], id)), '',
     'Contre les autres finalistes : ' + L3.order.filter((b) => b !== a).map((b) => `${opt8[b].name} ${Math.round(100 * L3.M[a][b])} %`).join(', '), '']),
   '## Ligue finale', '', '```', fmtLeague(opt8, L3), '```', ''].join('\n');
-writeFileSync(`${ROOT}docs/RESULTATS.md`, md);
+writeFileSync(`${ROOT}docs/RESULTATS${RUN === 'ligue' ? '' : '-' + RUN}.md`, md);
 const day = new Date().toISOString().slice(0, 10);
 save('top3.json', L3.order.slice(0, 3).map((a, r) => ({ ...opt8[a], name: `Ligue ${day} n°${r + 1} (${opt8[a].name})` })));
 execSync(`node ${ROOT}tools/meta/genome-to-file.mjs ${F('top3.json')} ${ROOT}docs/formations`);

@@ -61,6 +61,13 @@ export function toTeam(g, name = 'F', statScale = null) {
   g.a.forEach((id, i) => members.push({ ninja: byId[id], pos: i + 1, stats: stats(id), nature: g.nat[id], natureLevel: 3, awakening: awk(g, id), equipment: eq(id) }));
   g.s.forEach((id, i) => members.push({ ninja: byId[id], pos: i, stats: stats(id), nature: g.nat[id], natureLevel: 3, awakening: awk(g, id), equipment: eq(id) }));
   if (ADJUST) focusStats(members);
+  // Bonus de type de formation (ligue finale) : défense et vitesse sur les stats, Dégâts / Absorption dans le moteur.
+  if (g.boost) for (const m of members) {
+    m.stats = { ...m.stats };
+    if (g.boost.def) { m.stats.pdef *= 1 + g.boost.def; m.stats.mdef *= 1 + g.boost.def; }
+    if (g.boost.speed) m.stats.speed *= 1 + g.boost.speed;
+    m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
+  }
   return { name, members };
 }
 

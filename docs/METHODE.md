@@ -136,3 +136,18 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
   (`RULES = { applyBaseLine: true, selfStatsInPanel: false }`).
 - **Simulateur normal** (stats saisies à la main depuis l'écran) : seuls les bonus qui s'activent (buff après un
   coup, etc.) et les stats hors écran (dégâts finaux, contrôle…) viennent du stuff.
+
+## 8. Types de formation et bonus de ligue finale (règle du joueur, 2026-12-11)
+
+- **Tank** : très défensive, Absorption élevée par rapport au taux de Dégâts, forte résistance au contrôle et peu de
+  taux de contrôle, dégâts souvent indirects (pénétration, DoT), gagne souvent en 4 rounds ou plus.
+  Ex. : anti-CC (Sesho éveil 2, Kakashi Kamui, Madara Moon, Sarada) ; Hidan & Kakuzu + Sesho + H&M + Orochimaru.
+- **DPS** : centrée dégâts et contrôle, la vitesse est essentielle (perd presque toujours sans), défend mal.
+  Ex. : Xmas Rin + Naruto 6 queues + T&S + Sesho éveil 1.
+- **Hybride** : compromis, mise sur la mitigation, peut investir en vitesse. Ex. : Hinata foot + Naruto 6 queues.
+- Classement automatique (tools/meta/pipeline/classify.mjs) après l'optimisation des 32 : score = Absorption − Dégâts,
+  résistance − taux de contrôle, rounds des victoires, part de dégâts indirects, moins la perte de victoires avec
+  −5 % de vitesse ; > +0,5 écart-type = tank, < −0,5 = DPS, sinon hybride.
+- **Bonus en ligue finale (étapes 7 et 8)**, en % du total : DPS taux de Dégâts +100 % et vitesse +0,5 % ;
+  tank Absorption +60 % et défense +30 % ; hybride Absorption +40 % et Dégâts +40 %.
+- Référence ajoutée : anti-CC du joueur (variante : main accessoires Sand Burial, Madara Moon Izanami), stuff fixe.

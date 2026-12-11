@@ -1,0 +1,51 @@
+// Classement des formations en tank / DPS / hybride (définitions du joueur, docs/METHODE.md § 8) :
+// tank = Absorption > taux de Dégâts, résistance au contrôle > taux de contrôle, dégâts indirects (pénétration, DoT),
+//        victoires longues (4 rounds et plus), peu dépendant de la vitesse ;
+// DPS  = l'inverse (Dégâts et contrôle, perd presque tout sans vitesse) ; hybride = entre les deux.
+import { simulate } from '../../../engine.js';
+import { toTeam, RULES, byId } from '../common.mjs';
+
+const mean = (a) => a.reduce((x, y) => x + y, 0) / (a.length || 1);
+const z = (a) => { const m = mean(a), s = Math.sqrt(mean(a.map((x) => (x - m) ** 2))) || 1; return a.map((x) => (x - m) / s); };
+// part des ninjas dont le kit (talents, compétence) fait des dégâts indirects
+const indirect = (g) => {
+  const ids = [g.v, ...g.a, ...g.s].filter(Boolean);
+  return mean(ids.map((id) => (/penetration|"dot"/.test(JSON.stringify(byId[id])) ? 1 : 0)));
+};
+
+function features(g, refs, n) {
+  const air = [], dr = [], res = [], rate = [];
+  let w = 0, wSlow = 0, wr = [], N = 0;
+  for (const [j, o] of refs.entries()) {
+    const ins = simulate(toTeam(g, 'A'), toTeam(o, 'B'), { rules: RULES, inspect: true }).filter((u) => u.team === 0);
+    air.push(mean(ins.map((u) => u.mods.air))); dr.push(mean(ins.map((u) => u.mods.dr)));
+    res.push(mean(ins.map((u) => u.mods.ccRes))); rate.push(mean(ins.map((u) => u.mods.ccRate)));
+    for (let i = 0; i < n; i++) {
+      for (const slow of [false, true]) {
+        const A = toTeam(g, 'A', slow ? { speed: 0.95 } : null), B = toTeam(o, 'B'), f = i % 2 === 0, seed = 7700 + 100 * j + i;
+        const r = f ? simulate(A, B, { seed, log: false, rules: RULES }) : simulate(B, A, { seed, log: false, rules: RULES });
+        const won = r.winner === (f ? 0 : 1);
+        if (slow) wSlow += won; else { w += won; if (won) wr.push(r.rounds); }
+      }
+      N++;
+    }
+  }
+  return { airDr: mean(air) - mean(dr), resRate: mean(res) - mean(rate), rounds: mean(wr), speedLoss: (w - wSlow) / N, indirect: indirect(g), win: w / N };
+}
+
+// Renvoie [{ name, type, score, f }] ; score > +0,5 écart-type = tank, < −0,5 = DPS, sinon hybride.
+export function classify(list, refs, n = 6) {
+  const F = list.map((g) => features(g, refs, n));
+  const za = z(F.map((f) => f.airDr)), zc = z(F.map((f) => f.resRate)), zr = z(F.map((f) => f.rounds)),
+    zs = z(F.map((f) => f.speedLoss)), zi = z(F.map((f) => f.indirect));
+  const T = F.map((_, i) => za[i] + zc[i] + zr[i] - zs[i] + 0.5 * zi[i]);
+  const zt = z(T);
+  return list.map((g, i) => ({ name: g.name, type: zt[i] > 0.5 ? 'tank' : zt[i] < -0.5 ? 'dps' : 'hybride', score: +zt[i].toFixed(2), f: F[i] }));
+}
+
+// Bonus de la ligue finale selon le type (règle du joueur)
+export const TYPE_BOOST = {
+  dps: { dr: 1.0, speed: 0.005 },
+  tank: { air: 0.6, def: 0.3 },
+  hybride: { air: 0.4, dr: 0.4 },
+};
