@@ -56,3 +56,9 @@ Contre les autres finalistes : E4 0 %, E1 0 %, E13 91 %, E3 100 %, E5 98 %, E7 1
  7.  15.2 %  E7 [dps] : Hinata (soccer) (thunder) + Perso principal (magique) + Sesshomaru (thunder) + Naruto [Six-Tails Mode] (earth) + Xmas Rin (thunder)
  8.   0.6 %  E8 [dps] : Hinata (soccer) (thunder) + Perso principal (physique) + Might Gai (Gate of Death) (thunder) + Naruto [Six-Tails Mode] (earth) + Xmas Rin (thunder)
 ```
+
+## Top 1 par catégorie
+
+- **DPS** : E4, 92,6 % en finale (voir § 1).
+- **Hybride** : E13, 57,6 % en finale (4e). Kashin Koji (terre, éveil 1, Legendary ×6 / Izanami ×4) ; main magique (Crystalys ×6 / Cursed ×1 + Amenohoko ×3) ; Sesshomaru (eau, éveil 2, Izanami ×6 / Warlord ×4) ; Orochimaru (eau, éveil 1, Iron Will ×6 / Izanami ×4) ; Nezuko (foudre, éveil 1, Izanami ×4 + Defiance ×2 / Crystalys ×4).
+- **Tank** : aucun en finale. Meilleur à la ligue 2 (étape 6, sans bonus de type) : S10, 65,9 % (9e). H&K (terre, Legendary ×6 / Senju + Moonlit + Mekansm ×2) ; main physique (Crystalys ×2 + Moonlit ×4 / Warlord ×4) ; Sesshomaru (terre, Legendary ×6 / Red ×3 + Green) ; X-mas Temari (feu, Pain ×6 / Moonlit ×4) ; Madara Moon (eau, Susano ×6 / Sand Burial ×4).
