@@ -414,5 +414,214 @@
   },
   "name": "E4",
   "optScore": 0.7232142857142857
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "kusanagi-kyo"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "kusanagi-kyo": "water",
+   "awaken-mitsuki": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren"
+    ],
+    "acc": [
+     "acc-cursed",
+     "acc-guren",
+     "acc-yin-yang",
+     "acc-guren"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-crystalys",
+     "acc-black-feather"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-gold",
+     "acc-gold",
+     "acc-gold",
+     "acc-gold"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-reanimated"
+    ]
+   }
+  },
+  "name": "E11",
+  "optScore": 0.6428571428571429
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "naruto-six-tails-mode": "earth",
+   "xmas-rin": "fire",
+   "hinata-soccer": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly"
+    ],
+    "acc": [
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 2
+  },
+  "name": "E3",
+  "optScore": 0.7589285714285714
  }
 ]
