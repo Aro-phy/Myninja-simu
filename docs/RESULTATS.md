@@ -65,3 +65,6 @@ moyenne **75,4 %** (E4 50, E3 50, E14 68, E11 75, S6 92, S1 87, S16 92, S10 92).
 Script : runs/ligue/test-naruto-rin-ts-sesho.mjs.
 Natures feu/terre (Sesho éveil 1), 16 combinaisons : écart ≤ 0,7 pt. Meilleur : **tout terre**, Sesho acc. Radiance ×8 → **75,7 %**
 (E4 50, E3 51, E14 67, E11 76, S6 92, S1 88, S16 92, S10 92). Naruto feu = pareil (75,7). Rin feu coûte ~0,3 pt. Script : runs/ligue/test-naruto-rin-ts-sesho-natures.mjs.
+Vitesse : Rin a exactement la même vitesse que les Rin des teams Hinata (E4, E3) → égalité. Bonus de vitesse sur Rin seule (adversaires ±3 %) :
++0,5 % → 79,9 % ; +1 % → 83,2 % (E4 63, E3 65) ; +2 % → 87,8 % (E4 77, E3 76) ; +3,5 % (toujours devant) → 91,6 % (E4 94, E3 88, E14 97).
+Script : runs/ligue/test-naruto-rin-ts-sesho-vitesse.mjs.
