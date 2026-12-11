@@ -1,0 +1,182 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Ligue 2026-12-11 n°3 (E14)",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "physique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Butterfly",
+    "Défense physique": "Butterfly",
+    "Attaque stratégique": "Butterfly",
+    "Défense stratégique": "Butterfly",
+    "Vitesse": "Butterfly",
+    "Puissance": "Butterfly"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Butterfly (6 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Demonic Light Whip",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Moonlit",
+    "Défense physique": "Moonlit",
+    "Attaque stratégique": "Moonlit",
+    "Défense stratégique": "Moonlit",
+    "Vitesse": "Moonlit",
+    "Puissance": "Moonlit"
+   },
+   "accessoires": {
+    "Force 1": "Tarrasque",
+    "Force 2": "Tarrasque",
+    "Chakra 1": "Warlord [R2]",
+    "Chakra 2": "Warlord [R2]",
+    "Agilité 1": "Tarrasque",
+    "Agilité 2": "Tarrasque",
+    "Puissance 1": "Tarrasque",
+    "Puissance 2": "Tarrasque"
+   },
+   "bonusActifs": [
+    "Moonlit (6 pièces)",
+    "Accessoires Tarrasque (6 pièces)",
+    "Accessoires Warlord [R2] (2 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Naruto [Six-Tails Mode]",
+   "id": "naruto-six-tails-mode",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Violent Nature",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Arcane",
+    "Défense physique": "Arcane",
+    "Attaque stratégique": "Moonlit",
+    "Défense stratégique": "Moonlit",
+    "Vitesse": "Arcane",
+    "Puissance": "Arcane"
+   },
+   "accessoires": {
+    "Force 1": "Legendary",
+    "Force 2": "Legendary",
+    "Chakra 1": "Legendary",
+    "Chakra 2": "Legendary",
+    "Agilité 1": "Legendary",
+    "Agilité 2": "Legendary",
+    "Puissance 1": "Legendary",
+    "Puissance 2": "Legendary"
+   },
+   "bonusActifs": [
+    "Arcane (4 pièces)",
+    "Moonlit (2 pièces)",
+    "Accessoires Legendary (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Shikamaru Nara",
+   "id": "shikamaru-nara",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Shadow Stitching",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Susano",
+    "Défense physique": "Susano",
+    "Attaque stratégique": "Susano",
+    "Défense stratégique": "Susano",
+    "Vitesse": "Susano",
+    "Puissance": "Susano"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Susano (6 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Tsunade & Sakura",
+   "id": "sakura-tsunade",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Yin Seal",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Sakura",
+    "Défense physique": "Sakura",
+    "Attaque stratégique": "Sakura",
+    "Défense stratégique": "Sakura",
+    "Vitesse": "Sakura",
+    "Puissance": "Sakura"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R1]",
+    "Force 2": "Warlord [R1]",
+    "Chakra 1": "Warlord [R1]",
+    "Chakra 2": "Warlord [R1]",
+    "Agilité 1": "Warlord [R1]",
+    "Agilité 2": "Warlord [R1]",
+    "Puissance 1": "Warlord [R1]",
+    "Puissance 2": "Warlord [R1]"
+   },
+   "bonusActifs": [
+    "Sakura (6 pièces)",
+    "Accessoires Warlord [R1] (8 pièces)"
+   ]
+  }
+ ]
+}

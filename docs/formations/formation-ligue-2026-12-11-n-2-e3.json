@@ -1,0 +1,180 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Ligue 2026-12-11 n°2 (E3)",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "V0",
+   "poste": "Avant-garde",
+   "ninja": "Hinata (soccer)",
+   "id": "hinata-soccer",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Twin Lion Strike",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Butterfly",
+    "Défense physique": "Butterfly",
+    "Attaque stratégique": "Butterfly",
+    "Défense stratégique": "Butterfly",
+    "Vitesse": "Butterfly",
+    "Puissance": "Butterfly"
+   },
+   "accessoires": {
+    "Force 1": "Sakura",
+    "Force 2": "Sakura",
+    "Chakra 1": "Sakura",
+    "Chakra 2": "Sakura",
+    "Agilité 1": "Sakura",
+    "Agilité 2": "Sakura",
+    "Puissance 1": "Sakura",
+    "Puissance 2": "Sakura"
+   },
+   "bonusActifs": [
+    "Butterfly (6 pièces)",
+    "Accessoires Sakura (8 pièces)"
+   ]
+  },
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "physique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Saint",
+    "Défense physique": "Saint",
+    "Attaque stratégique": "Saint",
+    "Défense stratégique": "Saint",
+    "Vitesse": "Saint",
+    "Puissance": "Saint"
+   },
+   "accessoires": {
+    "Force 1": "Flamvell",
+    "Force 2": "Flamvell",
+    "Chakra 1": "Flamvell",
+    "Chakra 2": "Flamvell",
+    "Agilité 1": "Flamvell",
+    "Agilité 2": "Flamvell",
+    "Puissance 1": "Flamvell",
+    "Puissance 2": "Flamvell"
+   },
+   "bonusActifs": [
+    "Saint (6 pièces)",
+    "Accessoires Flamvell (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Poison Claw",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Izanami",
+    "Défense physique": "Izanami",
+    "Attaque stratégique": "Izanami",
+    "Défense stratégique": "Izanami",
+    "Vitesse": "Izanami",
+    "Puissance": "Izanami"
+   },
+   "accessoires": {
+    "Force 1": "Legendary",
+    "Force 2": "Legendary",
+    "Chakra 1": "Legendary",
+    "Chakra 2": "Legendary",
+    "Agilité 1": "Legendary",
+    "Agilité 2": "Legendary",
+    "Puissance 1": "Legendary",
+    "Puissance 2": "Legendary"
+   },
+   "bonusActifs": [
+    "Izanami (6 pièces)",
+    "Accessoires Legendary (8 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Naruto [Six-Tails Mode]",
+   "id": "naruto-six-tails-mode",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Violent Nature",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Warlord [R5]",
+    "Défense physique": "Warlord [R5]",
+    "Attaque stratégique": "Warlord [R5]",
+    "Défense stratégique": "Warlord [R5]",
+    "Vitesse": "Warlord [R5]",
+    "Puissance": "Warlord [R5]"
+   },
+   "accessoires": {
+    "Force 1": "Radiance",
+    "Force 2": "Radiance",
+    "Chakra 1": "Radiance",
+    "Chakra 2": "Radiance",
+    "Agilité 1": "Radiance",
+    "Agilité 2": "Radiance",
+    "Puissance 1": "Radiance",
+    "Puissance 2": "Radiance"
+   },
+   "bonusActifs": [
+    "Warlord [R5] (6 pièces)",
+    "Accessoires Radiance (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Xmas Rin",
+   "id": "xmas-rin",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Holy Night's Prayer",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Susano",
+    "Défense physique": "Susano",
+    "Attaque stratégique": "Susano",
+    "Défense stratégique": "Susano",
+    "Vitesse": "Susano",
+    "Puissance": "Susano"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Susano (6 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  }
+ ]
+}
