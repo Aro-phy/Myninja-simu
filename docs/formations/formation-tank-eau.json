@@ -1,0 +1,182 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Tank eau",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Pain",
+    "Défense physique": "Pain",
+    "Attaque stratégique": "Pain",
+    "Défense stratégique": "Pain",
+    "Vitesse": "Pain",
+    "Puissance": "Pain"
+   },
+   "accessoires": {
+    "Force 1": "Sand Burial",
+    "Force 2": "Sand Burial",
+    "Chakra 1": "Sand Burial",
+    "Chakra 2": "Sand Burial",
+    "Agilité 1": "Sand Burial",
+    "Agilité 2": "Sand Burial",
+    "Puissance 1": "Sand Burial",
+    "Puissance 2": "Sand Burial"
+   },
+   "bonusActifs": [
+    "Pain (6 pièces)",
+    "Accessoires Sand Burial (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Shodai Hokage",
+   "id": "premier-hokage",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Éveil 1",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Legendary",
+    "Défense physique": "Legendary",
+    "Attaque stratégique": "Legendary",
+    "Défense stratégique": "Legendary",
+    "Vitesse": "Legendary",
+    "Puissance": "Legendary"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guard",
+    "Chakra 2": "Guard",
+    "Agilité 1": "Sand Burial",
+    "Agilité 2": "Sand Burial",
+    "Puissance 1": "Sand Burial",
+    "Puissance 2": "Sand Burial"
+   },
+   "bonusActifs": [
+    "Legendary (6 pièces)",
+    "Accessoires Guren (2 pièces)",
+    "Accessoires Guard (2 pièces)",
+    "Accessoires Sand Burial (4 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Poison Claw",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Legendary",
+    "Défense physique": "Legendary",
+    "Attaque stratégique": "Legendary",
+    "Défense stratégique": "Legendary",
+    "Vitesse": "Legendary",
+    "Puissance": "Legendary"
+   },
+   "accessoires": {
+    "Force 1": "Guard",
+    "Force 2": "Guard",
+    "Chakra 1": "Guard",
+    "Chakra 2": "Guard",
+    "Agilité 1": "Guard",
+    "Agilité 2": "Guard",
+    "Puissance 1": "Guard",
+    "Puissance 2": "Guard"
+   },
+   "bonusActifs": [
+    "Legendary (6 pièces)",
+    "Accessoires Guard (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Uchiha Sarada",
+   "id": "uchiha-sarada",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Sharingan",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Vylon",
+    "Défense physique": "Vylon",
+    "Attaque stratégique": "Vylon",
+    "Défense stratégique": "Vylon",
+    "Vitesse": "Vylon",
+    "Puissance": "Vylon"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guren",
+    "Chakra 2": "Guren",
+    "Agilité 1": "Guren",
+    "Agilité 2": "Guren",
+    "Puissance 1": "Guren",
+    "Puissance 2": "Guren"
+   },
+   "bonusActifs": [
+    "Vylon (6 pièces)",
+    "Accessoires Guren (8 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Kamado Nezuko",
+   "id": "kamado-nezuko",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Ghost",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Black Feather",
+    "Défense physique": "Black Feather",
+    "Attaque stratégique": "Black Feather",
+    "Défense stratégique": "Black Feather",
+    "Vitesse": "Black Feather",
+    "Puissance": "Black Feather"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guren",
+    "Chakra 2": "Guren",
+    "Agilité 1": "Guren",
+    "Agilité 2": "Guren",
+    "Puissance 1": "Guren",
+    "Puissance 2": "Guren"
+   },
+   "bonusActifs": [
+    "Black Feather (6 pièces)",
+    "Accessoires Guren (8 pièces)"
+   ]
+  }
+ ]
+}

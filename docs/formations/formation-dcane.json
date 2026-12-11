@@ -1,0 +1,272 @@
+{
+  "format": "myninja-formation",
+  "version": 1,
+  "formation": "Dcane",
+  "exportee": "2026-12-10",
+  "ninjas": [
+    {
+      "case": "A0",
+      "poste": "Attaquant",
+      "ninja": "Personnage principal",
+      "id": "main",
+      "typeAttaque": "physique",
+      "stats": {
+        "Vie": 90714808,
+        "Attaque": 11827881,
+        "Def Physique": 13008273,
+        "Def Magique": 8555397,
+        "Vitesse": 10063298,
+        "Furie initiale": 94,
+        "Dégâts %": 316,
+        "Absorption %": 333.5,
+        "Précision %": 318.7,
+        "Esquive %": 90,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 64.3,
+        "Tour Bonus %": 57.1,
+        "Aide %": 55.1
+      },
+      "equipement": {
+        "Attaque physique": "Meka",
+        "Défense physique": "Meka",
+        "Attaque stratégique": "Meka",
+        "Défense stratégique": "Meka",
+        "Vitesse": "Meka",
+        "Puissance": "Meka"
+      },
+      "accessoires": {
+        "Force 1": "Vylon",
+        "Force 2": "Vylon",
+        "Chakra 1": "Moonlit",
+        "Chakra 2": "Moonlit",
+        "Agilité 1": "Yaksa",
+        "Agilité 2": "Yaksa",
+        "Puissance 1": "Moonlit",
+        "Puissance 2": "Moonlit"
+      },
+      "bonusActifs": [
+        "Meka (6 pièces)",
+        "Accessoires Vylon (2 pièces)",
+        "Accessoires Moonlit (4 pièces)",
+        "Accessoires Yaksa (2 pièces)"
+      ]
+    },
+    {
+      "case": "A1",
+      "poste": "Attaquant",
+      "ninja": "Hashirama & Madara",
+      "id": "hashirama-madara",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Seal of Reconciliation",
+      "stats": {
+        "Vie": 82947736,
+        "Attaque": 38269280,
+        "Def Physique": 9797561,
+        "Def Magique": 588225,
+        "Vitesse": 14202883,
+        "Furie initiale": 106,
+        "Dégâts %": 401,
+        "Absorption %": 363.5,
+        "Précision %": 332,
+        "Esquive %": 7.2,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 48.5,
+        "Tour Bonus %": 51.1,
+        "Aide %": 59.1
+      },
+      "equipement": {
+        "Attaque physique": "Vylon",
+        "Défense physique": "Vylon",
+        "Attaque stratégique": "Vylon",
+        "Défense stratégique": "Vylon",
+        "Vitesse": "Vylon",
+        "Puissance": "Vylon"
+      },
+      "accessoires": {
+        "Force 1": "Pain",
+        "Force 2": "Pain",
+        "Chakra 1": "Mekansm",
+        "Chakra 2": "Mekansm",
+        "Agilité 1": "Ashura",
+        "Agilité 2": "Ashura",
+        "Puissance 1": "Arcane",
+        "Puissance 2": "Arcane"
+      },
+      "bonusActifs": [
+        "Vylon (6 pièces)",
+        "Accessoires Pain (2 pièces)",
+        "Accessoires Mekansm (2 pièces)",
+        "Accessoires Ashura (2 pièces)",
+        "Accessoires Arcane (2 pièces)"
+      ]
+    },
+    {
+      "case": "A2",
+      "poste": "Attaquant",
+      "ninja": "Shodai Hokage",
+      "id": "premier-hokage",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 3,
+      "eveilNom": "Éveil 3 (annule l'éveil 2)",
+      "stats": {
+        "Vie": 96051112,
+        "Attaque": 10350409,
+        "Def Physique": 13153340,
+        "Def Magique": 7841631,
+        "Vitesse": 11074267,
+        "Furie initiale": 104,
+        "Dégâts %": 386,
+        "Absorption %": 346.5,
+        "Précision %": 330.2,
+        "Esquive %": 66.7,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 4.7,
+        "Tour Bonus %": 58.1,
+        "Aide %": 50.1
+      },
+      "equipement": {
+        "Attaque physique": "Deatbone",
+        "Défense physique": "Deatbone",
+        "Attaque stratégique": "Uchiha",
+        "Défense stratégique": "Uchiha",
+        "Vitesse": "Sunagakure",
+        "Puissance": "Sunagakure"
+      },
+      "accessoires": {
+        "Force 1": "Guren",
+        "Force 2": "Guren",
+        "Chakra 1": "Sakura",
+        "Chakra 2": "Sakura",
+        "Agilité 1": "Moonlit",
+        "Agilité 2": "Moonlit",
+        "Puissance 1": "Vylon",
+        "Puissance 2": "Vylon"
+      },
+      "bonusActifs": [
+        "Deatbone (2 pièces)",
+        "Uchiha (2 pièces)",
+        "Sunagakure (2 pièces)",
+        "Accessoires Guren (2 pièces)",
+        "Accessoires Sakura (2 pièces)",
+        "Accessoires Moonlit (2 pièces)",
+        "Accessoires Vylon (2 pièces)"
+      ]
+    },
+    {
+      "case": "S0",
+      "poste": "Support",
+      "ninja": "Uchiha Sarada",
+      "id": "uchiha-sarada",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Sharingan",
+      "stats": {
+        "Vie": 90946376,
+        "Attaque": 11129753,
+        "Def Physique": 14479992,
+        "Def Magique": 25829002,
+        "Vitesse": 24179822,
+        "Furie initiale": 110,
+        "Dégâts %": 373,
+        "Absorption %": 330.5,
+        "Précision %": 366.3,
+        "Esquive %": 52.3,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 38.1,
+        "Aide %": 81.1
+      },
+      "equipement": {
+        "Attaque physique": "Pain",
+        "Défense physique": "Pain",
+        "Attaque stratégique": "Pain",
+        "Défense stratégique": "Pain",
+        "Vitesse": "Pain",
+        "Puissance": "Pain"
+      },
+      "accessoires": {
+        "Force 1": "Arcane",
+        "Force 2": "Arcane",
+        "Chakra 1": "Izanami",
+        "Chakra 2": "Izanami",
+        "Agilité 1": "Guard",
+        "Agilité 2": "Guard",
+        "Puissance 1": "Kirigakure",
+        "Puissance 2": "Kirigakure"
+      },
+      "bonusActifs": [
+        "Pain (6 pièces)",
+        "Accessoires Arcane (2 pièces)",
+        "Accessoires Izanami (2 pièces)",
+        "Accessoires Guard (2 pièces)",
+        "Accessoires Kirigakure (2 pièces)"
+      ]
+    },
+    {
+      "case": "S1",
+      "poste": "Support",
+      "ninja": "Uchiha Hikari",
+      "id": "uchiha-hikari",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Pupil Technique",
+      "stats": {
+        "Vie": 89153240,
+        "Attaque": 11379089,
+        "Def Physique": 5407477,
+        "Def Magique": 8346577,
+        "Vitesse": 15338571,
+        "Furie initiale": 106,
+        "Dégâts %": 317,
+        "Absorption %": 358.5,
+        "Précision %": 339.4,
+        "Esquive %": 6.1,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 67.1,
+        "Aide %": 58.1
+      },
+      "equipement": {
+        "Attaque physique": "Amegakure",
+        "Défense physique": "Amegakure",
+        "Attaque stratégique": "Longen",
+        "Défense stratégique": "Longen",
+        "Vitesse": "Saint",
+        "Puissance": "Saint"
+      },
+      "accessoires": {
+        "Force 1": "Summoning",
+        "Force 2": "Summoning",
+        "Chakra 1": "Vylon",
+        "Chakra 2": "Vylon",
+        "Agilité 1": "Vylon",
+        "Agilité 2": "Vylon",
+        "Puissance 1": "Indora",
+        "Puissance 2": "Indora"
+      },
+      "bonusActifs": [
+        "Amegakure (2 pièces)",
+        "Longen (2 pièces)",
+        "Saint (2 pièces)",
+        "Accessoires Summoning (2 pièces)",
+        "Accessoires Vylon (4 pièces)",
+        "Accessoires Indora (2 pièces)"
+      ]
+    }
+  ]
+}

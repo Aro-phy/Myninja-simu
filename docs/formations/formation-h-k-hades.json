@@ -1,0 +1,180 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "H&K + Hadès",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "V0",
+   "poste": "Avant-garde",
+   "ninja": "Hidan & Kakuzu",
+   "id": "hidan-kakuzu",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Power of Akatsuki",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Sarutobi",
+    "Défense physique": "Sarutobi",
+    "Attaque stratégique": "Sarutobi",
+    "Défense stratégique": "Sarutobi",
+    "Vitesse": "Sarutobi",
+    "Puissance": "Sarutobi"
+   },
+   "accessoires": {
+    "Force 1": "Legendary",
+    "Force 2": "Legendary",
+    "Chakra 1": "Legendary",
+    "Chakra 2": "Legendary",
+    "Agilité 1": "Legendary",
+    "Agilité 2": "Legendary",
+    "Puissance 1": "Legendary",
+    "Puissance 2": "Legendary"
+   },
+   "bonusActifs": [
+    "Sarutobi (6 pièces)",
+    "Accessoires Legendary (8 pièces)"
+   ]
+  },
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Pain",
+    "Défense physique": "Pain",
+    "Attaque stratégique": "Pain",
+    "Défense stratégique": "Pain",
+    "Vitesse": "Pain",
+    "Puissance": "Pain"
+   },
+   "accessoires": {
+    "Force 1": "Guard",
+    "Force 2": "Guard",
+    "Chakra 1": "Guard",
+    "Chakra 2": "Guard",
+    "Agilité 1": "Guard",
+    "Agilité 2": "Guard",
+    "Puissance 1": "Guard",
+    "Puissance 2": "Guard"
+   },
+   "bonusActifs": [
+    "Pain (6 pièces)",
+    "Accessoires Guard (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Hadès",
+   "id": "hades",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Éveil 1",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Senju",
+    "Défense physique": "Senju",
+    "Attaque stratégique": "Senju",
+    "Défense stratégique": "Senju",
+    "Vitesse": "Senju",
+    "Puissance": "Senju"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R1]",
+    "Force 2": "Warlord [R1]",
+    "Chakra 1": "Warlord [R1]",
+    "Chakra 2": "Warlord [R1]",
+    "Agilité 1": "Warlord [R1]",
+    "Agilité 2": "Warlord [R1]",
+    "Puissance 1": "Warlord [R1]",
+    "Puissance 2": "Warlord [R1]"
+   },
+   "bonusActifs": [
+    "Senju (6 pièces)",
+    "Accessoires Warlord [R1] (8 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Hashirama & Madara",
+   "id": "hashirama-madara",
+   "nature": "Vent",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Seal of Reconciliation",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Warlord [R5]",
+    "Défense physique": "Warlord [R5]",
+    "Attaque stratégique": "Warlord [R5]",
+    "Défense stratégique": "Warlord [R5]",
+    "Vitesse": "Warlord [R5]",
+    "Puissance": "Warlord [R5]"
+   },
+   "accessoires": {
+    "Force 1": "Yin-Yang",
+    "Force 2": "Yin-Yang",
+    "Chakra 1": "Yin-Yang",
+    "Chakra 2": "Yin-Yang",
+    "Agilité 1": "Yin-Yang",
+    "Agilité 2": "Yin-Yang",
+    "Puissance 1": "Yin-Yang",
+    "Puissance 2": "Yin-Yang"
+   },
+   "bonusActifs": [
+    "Warlord [R5] (6 pièces)",
+    "Accessoires Yin-Yang (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Orochimaru [Akatsuki]",
+   "id": "orochimaru-akatsuki",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Clone Technique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Pain",
+    "Défense physique": "Pain",
+    "Attaque stratégique": "Pain",
+    "Défense stratégique": "Pain",
+    "Vitesse": "Pain",
+    "Puissance": "Pain"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Pain (6 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  }
+ ]
+}

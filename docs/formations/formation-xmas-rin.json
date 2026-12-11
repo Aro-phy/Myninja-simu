@@ -1,0 +1,185 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Xmas Rin",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "V0",
+   "poste": "Avant-garde",
+   "ninja": "Hinata (soccer)",
+   "id": "hinata-soccer",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Twin Lion Fists",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Sakura",
+    "Défense physique": "Sakura",
+    "Attaque stratégique": "Sakura",
+    "Défense stratégique": "Sakura",
+    "Vitesse": "Sakura",
+    "Puissance": "Sakura"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R1]",
+    "Force 2": "Warlord [R1]",
+    "Chakra 1": "Sand Burial",
+    "Chakra 2": "Sand Burial",
+    "Agilité 1": "Warlord [R1]",
+    "Agilité 2": "Warlord [R1]",
+    "Puissance 1": "Heroism",
+    "Puissance 2": "Heroism"
+   },
+   "bonusActifs": [
+    "Sakura (6 pièces)",
+    "Accessoires Warlord [R1] (4 pièces)",
+    "Accessoires Sand Burial (2 pièces)",
+    "Accessoires Heroism (2 pièces)"
+   ]
+  },
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Cursed",
+    "Défense physique": "Cursed",
+    "Attaque stratégique": "Cursed",
+    "Défense stratégique": "Cursed",
+    "Vitesse": "Cursed",
+    "Puissance": "Cursed"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Sunfire",
+    "Chakra 2": "Sunfire",
+    "Agilité 1": "Sunfire",
+    "Agilité 2": "Sunfire",
+    "Puissance 1": "Deatbone",
+    "Puissance 2": "Deatbone"
+   },
+   "bonusActifs": [
+    "Cursed (6 pièces)",
+    "Accessoires Guren (2 pièces)",
+    "Accessoires Sunfire (4 pièces)",
+    "Accessoires Deatbone (2 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Poison Claw",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Warlord [R5]",
+    "Défense physique": "Warlord [R5]",
+    "Attaque stratégique": "Warlord [R5]",
+    "Défense stratégique": "Warlord [R5]",
+    "Vitesse": "Warlord [R5]",
+    "Puissance": "Warlord [R5]"
+   },
+   "accessoires": {
+    "Force 1": "Radiance",
+    "Force 2": "Radiance",
+    "Chakra 1": "Radiance",
+    "Chakra 2": "Radiance",
+    "Agilité 1": "Radiance",
+    "Agilité 2": "Radiance",
+    "Puissance 1": "Radiance",
+    "Puissance 2": "Radiance"
+   },
+   "bonusActifs": [
+    "Warlord [R5] (6 pièces)",
+    "Accessoires Radiance (8 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Naruto [Six-Tails Mode]",
+   "id": "naruto-six-tails-mode",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Violent Nature",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Moonlit",
+    "Défense physique": "Moonlit",
+    "Attaque stratégique": "Moonlit",
+    "Défense stratégique": "Moonlit",
+    "Vitesse": "Moonlit",
+    "Puissance": "Moonlit"
+   },
+   "accessoires": {
+    "Force 1": "Radiance",
+    "Force 2": "Radiance",
+    "Chakra 1": "Radiance",
+    "Chakra 2": "Radiance",
+    "Agilité 1": "Radiance",
+    "Agilité 2": "Radiance",
+    "Puissance 1": "Radiance",
+    "Puissance 2": "Radiance"
+   },
+   "bonusActifs": [
+    "Moonlit (6 pièces)",
+    "Accessoires Radiance (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Xmas Rin",
+   "id": "xmas-rin",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Holy Night's Prayer",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Iron Will",
+    "Défense physique": "Iron Will",
+    "Attaque stratégique": "Sand Burial",
+    "Défense stratégique": "Sand Burial",
+    "Vitesse": "Iron Will",
+    "Puissance": "Iron Will"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Iron Will (4 pièces)",
+    "Sand Burial (2 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  }
+ ]
+}

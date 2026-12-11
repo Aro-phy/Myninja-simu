@@ -1,0 +1,185 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Kashin Baryon",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "V0",
+   "poste": "Avant-garde",
+   "ninja": "Kashin Koji",
+   "id": "kashin-koji",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Sage Mode",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Legendary",
+    "Défense physique": "Legendary",
+    "Attaque stratégique": "Legendary",
+    "Défense stratégique": "Legendary",
+    "Vitesse": "Legendary",
+    "Puissance": "Legendary"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R2]",
+    "Force 2": "Warlord [R2]",
+    "Chakra 1": "Warlord [R2]",
+    "Chakra 2": "Warlord [R2]",
+    "Agilité 1": "Warlord [R2]",
+    "Agilité 2": "Warlord [R2]",
+    "Puissance 1": "Warlord [R2]",
+    "Puissance 2": "Warlord [R2]"
+   },
+   "bonusActifs": [
+    "Legendary (6 pièces)",
+    "Accessoires Warlord [R2] (8 pièces)"
+   ]
+  },
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Baryon",
+    "Défense physique": "Baryon",
+    "Attaque stratégique": "Branded",
+    "Défense stratégique": "Branded",
+    "Vitesse": "Baryon",
+    "Puissance": "Baryon"
+   },
+   "accessoires": {
+    "Force 1": "Cursed",
+    "Force 2": "Cursed",
+    "Chakra 1": "Hyuga",
+    "Chakra 2": "Hyuga",
+    "Agilité 1": "Uchiha",
+    "Agilité 2": "Uchiha",
+    "Puissance 1": "Baryon",
+    "Puissance 2": "Baryon"
+   },
+   "bonusActifs": [
+    "Baryon (4 pièces)",
+    "Branded (2 pièces)",
+    "Accessoires Cursed (2 pièces)",
+    "Accessoires Hyuga (2 pièces)",
+    "Accessoires Uchiha (2 pièces)",
+    "Accessoires Baryon (2 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Poison Claw",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Branded",
+    "Défense physique": "Branded",
+    "Attaque stratégique": "Branded",
+    "Défense stratégique": "Branded",
+    "Vitesse": "Branded",
+    "Puissance": "Branded"
+   },
+   "accessoires": {
+    "Force 1": "Moonlit",
+    "Force 2": "Moonlit",
+    "Chakra 1": "Moonlit",
+    "Chakra 2": "Moonlit",
+    "Agilité 1": "Moonlit",
+    "Agilité 2": "Moonlit",
+    "Puissance 1": "Moonlit",
+    "Puissance 2": "Moonlit"
+   },
+   "bonusActifs": [
+    "Branded (6 pièces)",
+    "Accessoires Moonlit (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Orochimaru [Akatsuki]",
+   "id": "orochimaru-akatsuki",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Clone Technique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Black Feather",
+    "Défense physique": "Black Feather",
+    "Attaque stratégique": "Black Feather",
+    "Défense stratégique": "Black Feather",
+    "Vitesse": "Black Feather",
+    "Puissance": "Black Feather"
+   },
+   "accessoires": {
+    "Force 1": "Black Feather",
+    "Force 2": "Black Feather",
+    "Chakra 1": "Black Feather",
+    "Chakra 2": "Black Feather",
+    "Agilité 1": "Black Feather",
+    "Agilité 2": "Black Feather",
+    "Puissance 1": "Black Feather",
+    "Puissance 2": "Black Feather"
+   },
+   "bonusActifs": [
+    "Black Feather (6 pièces)",
+    "Accessoires Black Feather (8 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Kamado Nezuko",
+   "id": "kamado-nezuko",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Ghost",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Izanami",
+    "Défense physique": "Izanami",
+    "Attaque stratégique": "Sand Burial",
+    "Défense stratégique": "Sand Burial",
+    "Vitesse": "Izanami",
+    "Puissance": "Izanami"
+   },
+   "accessoires": {
+    "Force 1": "Crystalys",
+    "Force 2": "Crystalys",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Crystalys",
+    "Agilité 2": "Crystalys",
+    "Puissance 1": "Crystalys",
+    "Puissance 2": "Crystalys"
+   },
+   "bonusActifs": [
+    "Izanami (4 pièces)",
+    "Sand Burial (2 pièces)",
+    "Accessoires Crystalys (8 pièces)"
+   ]
+  }
+ ]
+}

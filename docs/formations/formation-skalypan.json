@@ -1,0 +1,261 @@
+{
+  "format": "myninja-formation",
+  "version": 1,
+  "formation": "Skalypan",
+  "exportee": "2026-12-10",
+  "ninjas": [
+    {
+      "case": "A0",
+      "poste": "Attaquant",
+      "ninja": "Personnage principal",
+      "id": "main",
+      "typeAttaque": "magique",
+      "stats": {
+        "Vie": 92328896,
+        "Attaque": 9795980,
+        "Def Physique": 29292136,
+        "Def Magique": 38997668,
+        "Vitesse": 13021616,
+        "Furie initiale": 50,
+        "Dégâts %": 342,
+        "Absorption %": 274.6,
+        "Précision %": 291.4,
+        "Esquive %": 24.7,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 79.8,
+        "Tour Bonus %": 36.1,
+        "Aide %": 35.6
+      },
+      "equipement": {
+        "Attaque physique": "Pain",
+        "Défense physique": "Pain",
+        "Attaque stratégique": "Pain",
+        "Défense stratégique": "Pain",
+        "Vitesse": "Pain",
+        "Puissance": "Pain"
+      },
+      "accessoires": {
+        "Force 1": "Flamvell",
+        "Force 2": "Flamvell",
+        "Chakra 1": "Flamvell",
+        "Chakra 2": "Flamvell",
+        "Agilité 1": "Flamvell",
+        "Agilité 2": "Flamvell",
+        "Puissance 1": "Flamvell",
+        "Puissance 2": "Flamvell"
+      },
+      "bonusActifs": [
+        "Pain (6 pièces)",
+        "Accessoires Flamvell (8 pièces)"
+      ]
+    },
+    {
+      "case": "A1",
+      "poste": "Attaquant",
+      "ninja": "Hashirama & Madara",
+      "id": "hashirama-madara",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Seal of Reconciliation",
+      "stats": {
+        "Vie": 75271688,
+        "Attaque": 27335854,
+        "Def Physique": 13690092,
+        "Def Magique": 8280378,
+        "Vitesse": 16981528,
+        "Furie initiale": 100,
+        "Dégâts %": 387,
+        "Absorption %": 345.6,
+        "Précision %": 331.2,
+        "Esquive %": 10.7,
+        "Critique %": 35.4,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 36.1,
+        "Aide %": 42.6
+      },
+      "equipement": {
+        "Attaque physique": "Vylon",
+        "Défense physique": "Vylon",
+        "Attaque stratégique": "Vylon",
+        "Défense stratégique": "Vylon",
+        "Vitesse": "Vylon",
+        "Puissance": "Vylon"
+      },
+      "accessoires": {
+        "Force 1": "Sange",
+        "Force 2": "Sange",
+        "Chakra 1": "Mekansm",
+        "Chakra 2": "Mekansm",
+        "Agilité 1": "Arcane",
+        "Agilité 2": "Arcane",
+        "Puissance 1": "Defiance",
+        "Puissance 2": "Defiance"
+      },
+      "bonusActifs": [
+        "Vylon (6 pièces)",
+        "Accessoires Sange (2 pièces)",
+        "Accessoires Mekansm (2 pièces)",
+        "Accessoires Arcane (2 pièces)",
+        "Accessoires Defiance (2 pièces)"
+      ]
+    },
+    {
+      "case": "A2",
+      "poste": "Attaquant",
+      "ninja": "Shodai Hokage",
+      "id": "premier-hokage",
+      "nature": "Terre",
+      "niveauNature": 3,
+      "eveil": 3,
+      "eveilNom": "Éveil 3 (annule l'éveil 2)",
+      "stats": {
+        "Vie": 172874816,
+        "Attaque": 20970576,
+        "Def Physique": 29921104,
+        "Def Magique": 17858588,
+        "Vitesse": 17205918,
+        "Furie initiale": 100,
+        "Dégâts %": 364,
+        "Absorption %": 272.6,
+        "Précision %": 338.4,
+        "Esquive %": 13.4,
+        "Critique %": 90,
+        "Contre %": 0,
+        "Attaque S %": 90,
+        "Bloquage %": 6.4,
+        "Tour Bonus %": 36.1,
+        "Aide %": 43.6
+      },
+      "equipement": {
+        "Attaque physique": "Pain",
+        "Défense physique": "Pain",
+        "Attaque stratégique": "Pain",
+        "Défense stratégique": "Pain",
+        "Vitesse": "Pain",
+        "Puissance": "Pain"
+      },
+      "accessoires": {
+        "Force 1": "Pain",
+        "Force 2": "Pain",
+        "Chakra 1": "Sunfire",
+        "Chakra 2": "Sunfire",
+        "Agilité 1": "Moonlit",
+        "Agilité 2": "Moonlit",
+        "Puissance 1": "Moonlit",
+        "Puissance 2": "Moonlit"
+      },
+      "bonusActifs": [
+        "Pain (6 pièces)",
+        "Accessoires Pain (2 pièces)",
+        "Accessoires Sunfire (2 pièces)",
+        "Accessoires Moonlit (4 pièces)"
+      ]
+    },
+    {
+      "case": "S0",
+      "poste": "Support",
+      "ninja": "Uchiha Sarada",
+      "id": "uchiha-sarada",
+      "nature": "Foudre",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Sharingan",
+      "stats": {
+        "Vie": 105941512,
+        "Attaque": 13715390,
+        "Def Physique": 5384584,
+        "Def Magique": 8530956,
+        "Vitesse": 25714858,
+        "Furie initiale": 100,
+        "Dégâts %": 330,
+        "Absorption %": 388.1,
+        "Précision %": 324.6,
+        "Esquive %": 45.9,
+        "Critique %": 90,
+        "Contre %": 0,
+        "Attaque S %": 90,
+        "Bloquage %": 33.3,
+        "Tour Bonus %": 83.1,
+        "Aide %": 51.1
+      },
+      "equipement": {
+        "Attaque physique": "Infernity",
+        "Défense physique": "Infernity",
+        "Attaque stratégique": "Infernity",
+        "Défense stratégique": "Infernity",
+        "Vitesse": "Infernity",
+        "Puissance": "Infernity"
+      },
+      "accessoires": {
+        "Force 1": "Black Feather",
+        "Force 2": "Black Feather",
+        "Chakra 1": "Black Feather",
+        "Chakra 2": "Black Feather",
+        "Agilité 1": "Yaksa",
+        "Agilité 2": "Yaksa",
+        "Puissance 1": "Black Feather",
+        "Puissance 2": "Black Feather"
+      },
+      "bonusActifs": [
+        "Infernity (6 pièces)",
+        "Accessoires Black Feather (6 pièces)",
+        "Accessoires Yaksa (2 pièces)"
+      ]
+    },
+    {
+      "case": "S1",
+      "poste": "Support",
+      "ninja": "Uzumaki Menma",
+      "id": "uzumaki-menma",
+      "nature": "Terre",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Kumen Sowaka",
+      "stats": {
+        "Vie": 139656272,
+        "Attaque": 12402791,
+        "Def Physique": 10455001,
+        "Def Magique": 17029720,
+        "Vitesse": 19566648,
+        "Furie initiale": 100,
+        "Dégâts %": 318,
+        "Absorption %": 328.1,
+        "Précision %": 318,
+        "Esquive %": 40.3,
+        "Critique %": 79.7,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 69.9,
+        "Tour Bonus %": 60.1,
+        "Aide %": 46.6
+      },
+      "equipement": {
+        "Attaque physique": "Meka",
+        "Défense physique": "Meka",
+        "Attaque stratégique": "Meka",
+        "Défense stratégique": "Meka",
+        "Vitesse": "Meka",
+        "Puissance": "Meka"
+      },
+      "accessoires": {
+        "Force 1": "Sakura",
+        "Force 2": "Sakura",
+        "Chakra 1": "Sakura",
+        "Chakra 2": "Sakura",
+        "Agilité 1": "Sakura",
+        "Agilité 2": "Sakura",
+        "Puissance 1": "Sakura",
+        "Puissance 2": "Sakura"
+      },
+      "bonusActifs": [
+        "Meka (6 pièces)",
+        "Accessoires Sakura (8 pièces)"
+      ]
+    }
+  ]
+}

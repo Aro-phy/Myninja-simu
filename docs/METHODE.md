@@ -36,9 +36,24 @@ ou tout calcul de stats.** Quand une nouvelle règle est donnée ou corrigée, l
 
 La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de test communes à tous.
 
-- Stats brutes par poste (`BASE_RAW`), moins un palier d'ancienneté tous les 6 ninjas du même poste (ordre de sortie
-  `RELEASES`, à compléter à chaque nouveau ninja) : −500 Force/Chakra/Agilité et −5 000 PV par palier.
-- Type DPS (+1 000 agilité) ou tank (+10 000 PV) d'après les talents (`ninjaType`).
+- **Stats brutes de départ** (`BASE_RAW`, établies avec le joueur, ninja le plus récent de son poste) :
+
+  | Poste | Force | Chakra | Agilité | PV |
+  |---|---|---|---|---|
+  | Support | 22 000 | 44 000 | 44 500 | 440 000 |
+  | Attaquant (et main) | 46 000 | 22 500 | 43 500 | 430 000 |
+  | Avant-garde | 46 000 | 22 500 | 43 500 | 460 000 |
+
+  Ex. Shikamaru (support récent, DPS) : Chakra 44 000, Agilité 45 500 (44 500 + 1 000).
+- **Ancienneté** : un palier tous les 6 ninjas du même poste, du plus récent au plus ancien (ordre de sortie `RELEASES`,
+  donné par le joueur, **à compléter à chaque nouveau ninja**) : −500 Force/Chakra/Agilité et −5 000 PV par palier.
+- **Type** (`ninjaType`, d'après les bonus de groupe des talents + bonus de contrôle personnels) :
+  - DPS (contrôle / offensif) = taux de contrôle allié + (ou résistance au contrôle ennemie −) **et** attaque ou ignore
+    défense alliée + **et** Dégâts / dégâts finaux alliés + (ou Absorption ennemie −) → **+1 000 Agilité** ;
+  - tank = taux de contrôle ennemi − (ou résistance au contrôle alliée +) **et** défense alliée + (ou attaque ennemie −)
+    **et** Absorption alliée + (ou Dégâts ennemis −) → **+10 000 PV** ;
+  - les deux → les deux bonus ; sinon hybride (aucun bonus).
+- Stats brutes de l'équipement : `equip-raw.js` / `tools/meta/raw-equipment.mjs` (relevées dans les vidéos).
 - Conversion : vitesse = 2 × agilité + pièce vitesse ; attaque = 2 × Force (ou Chakra pour les supports et le main
   magique) + pièce attaque ; PV × `HP_SCALE` (4,7).
 - `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 ;
@@ -69,7 +84,11 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - **Formation tank** (définition du joueur) : faite de ninjas aux caractéristiques tank (Hidan & Kakuzu, Orochimaru,
   Danzo, Sesshomaru éveil 2…). Elle ne gagne pas forcément aux PV.
 
-## 5. Confidentialité
+## 5. Formations types et résultats
 
-Le jeu est compétitif. Ce dépôt est public : les formations du joueur, ses analyses et ses stats personnelles n'y vont
-que si le joueur le demande explicitement et que le dépôt est privé. Sinon elles restent hors du dépôt.
+- `docs/formations/` : formations types (fichiers « Télécharger » du simulateur). Elles servent de références :
+  `REF_DIR=docs/formations node tools/meta/search.mjs …`. Un génome de la recherche se convertit avec
+  `node tools/meta/genome-to-file.mjs genomes.json docs/formations`.
+- `docs/RESULTATS.md` : derniers résultats (classement, meilleures formations), mis à jour après chaque recherche.
+- Le joueur accepte que tout soit sur ce dépôt (le jeu n'est pas assez suivi pour que ce soit un risque) : y pousser
+  formations, résultats et méthode, pour ne plus rien perdre quand la machine est remise à zéro.

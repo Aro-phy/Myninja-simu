@@ -1,0 +1,180 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Tank H&K",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "V0",
+   "poste": "Avant-garde",
+   "ninja": "Hidan & Kakuzu",
+   "id": "hidan-kakuzu",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Power of Akatsuki",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Moonlit",
+    "Défense physique": "Moonlit",
+    "Attaque stratégique": "Moonlit",
+    "Défense stratégique": "Moonlit",
+    "Vitesse": "Moonlit",
+    "Puissance": "Moonlit"
+   },
+   "accessoires": {
+    "Force 1": null,
+    "Force 2": null,
+    "Chakra 1": null,
+    "Chakra 2": null,
+    "Agilité 1": null,
+    "Agilité 2": null,
+    "Puissance 1": null,
+    "Puissance 2": null
+   },
+   "bonusActifs": [
+    "Moonlit (6 pièces)"
+   ]
+  },
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Sange",
+    "Défense physique": "Sange",
+    "Attaque stratégique": "Sange",
+    "Défense stratégique": "Sange",
+    "Vitesse": "Sange",
+    "Puissance": "Sange"
+   },
+   "accessoires": {
+    "Force 1": "Sand Burial",
+    "Force 2": "Sand Burial",
+    "Chakra 1": "Sand Burial",
+    "Chakra 2": "Sand Burial",
+    "Agilité 1": "Sand Burial",
+    "Agilité 2": "Sand Burial",
+    "Puissance 1": "Sand Burial",
+    "Puissance 2": "Sand Burial"
+   },
+   "bonusActifs": [
+    "Sange (6 pièces)",
+    "Accessoires Sand Burial (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 2,
+   "eveilNom": "Poison Claw",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Devout",
+    "Défense physique": "Devout",
+    "Attaque stratégique": "Devout",
+    "Défense stratégique": "Devout",
+    "Vitesse": "Devout",
+    "Puissance": "Devout"
+   },
+   "accessoires": {
+    "Force 1": "Cursed",
+    "Force 2": "Cursed",
+    "Chakra 1": "Guard",
+    "Chakra 2": "Guard",
+    "Agilité 1": "Guard",
+    "Agilité 2": "Guard",
+    "Puissance 1": "Guard",
+    "Puissance 2": "Guard"
+   },
+   "bonusActifs": [
+    "Devout (6 pièces)",
+    "Accessoires Cursed (2 pièces)",
+    "Accessoires Guard (6 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Hokage candidate Danzo",
+   "id": "danzo-root-hokage",
+   "nature": "Terre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Raging Eye",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Izanami",
+    "Défense physique": "Izanami",
+    "Attaque stratégique": "Izanami",
+    "Défense stratégique": "Izanami",
+    "Vitesse": "Izanami",
+    "Puissance": "Izanami"
+   },
+   "accessoires": {
+    "Force 1": "Izanami",
+    "Force 2": "Izanami",
+    "Chakra 1": "Izanami",
+    "Chakra 2": "Izanami",
+    "Agilité 1": "Izanami",
+    "Agilité 2": "Izanami",
+    "Puissance 1": "Izanami",
+    "Puissance 2": "Izanami"
+   },
+   "bonusActifs": [
+    "Izanami (6 pièces)",
+    "Accessoires Izanami (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Orochimaru [Akatsuki]",
+   "id": "orochimaru-akatsuki",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Clone Technique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Flamvell",
+    "Défense physique": "Flamvell",
+    "Attaque stratégique": "Flamvell",
+    "Défense stratégique": "Flamvell",
+    "Vitesse": "Flamvell",
+    "Puissance": "Flamvell"
+   },
+   "accessoires": {
+    "Force 1": "Izanami",
+    "Force 2": "Izanami",
+    "Chakra 1": "Izanami",
+    "Chakra 2": "Izanami",
+    "Agilité 1": "Izanami",
+    "Agilité 2": "Izanami",
+    "Puissance 1": "Izanami",
+    "Puissance 2": "Izanami"
+   },
+   "bonusActifs": [
+    "Flamvell (6 pièces)",
+    "Accessoires Izanami (8 pièces)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+  "format": "myninja-formation",
+  "version": 1,
+  "formation": "Hashirama",
+  "exportee": "2026-12-10",
+  "ninjas": [
+    {
+      "case": "A0",
+      "poste": "Attaquant",
+      "ninja": "Personnage principal",
+      "id": "main",
+      "typeAttaque": "physique",
+      "stats": {
+        "Vie": 35426112,
+        "Attaque": 20421598,
+        "Def Physique": 14297106,
+        "Def Magique": 12359314,
+        "Vitesse": 12027139,
+        "Furie initiale": 50,
+        "Dégâts %": 406.3,
+        "Absorption %": 287.4,
+        "Précision %": 336.9,
+        "Esquive %": 189.1,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 82,
+        "Aide %": 57
+      },
+      "equipement": {
+        "Attaque physique": "Kirigakure",
+        "Défense physique": "Kirigakure",
+        "Attaque stratégique": "Kirigakure",
+        "Défense stratégique": "Kirigakure",
+        "Vitesse": "Kirigakure",
+        "Puissance": "Kirigakure"
+      },
+      "accessoires": {
+        "Force 1": "Corruptor",
+        "Force 2": "Corruptor",
+        "Chakra 1": "Warlord [R1]",
+        "Chakra 2": "Warlord [R1]",
+        "Agilité 1": "Darkmantle",
+        "Agilité 2": "Darkmantle",
+        "Puissance 1": "Pain",
+        "Puissance 2": "Pain"
+      },
+      "bonusActifs": [
+        "Kirigakure (6 pièces)",
+        "Accessoires Corruptor (2 pièces)",
+        "Accessoires Warlord [R1] (2 pièces)",
+        "Accessoires Darkmantle (2 pièces)",
+        "Accessoires Pain (2 pièces)"
+      ]
+    },
+    {
+      "case": "A1",
+      "poste": "Attaquant",
+      "ninja": "Kusanagi Kyo",
+      "id": "kusanagi-kyo",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 2,
+      "eveilNom": "Sin Chant",
+      "stats": {
+        "Vie": 147722624,
+        "Attaque": 18657510,
+        "Def Physique": 15685503,
+        "Def Magique": 11017115,
+        "Vitesse": 13460933,
+        "Furie initiale": 100,
+        "Dégâts %": 416.3,
+        "Absorption %": 326.4,
+        "Précision %": 360.1,
+        "Esquive %": 145.7,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 62,
+        "Aide %": 43
+      },
+      "equipement": {
+        "Attaque physique": "Meka",
+        "Défense physique": "Meka",
+        "Attaque stratégique": "Meka",
+        "Défense stratégique": "Meka",
+        "Vitesse": "Meka",
+        "Puissance": "Meka"
+      },
+      "accessoires": {
+        "Force 1": "Mekansm",
+        "Force 2": "Mekansm",
+        "Chakra 1": "Yaksa",
+        "Chakra 2": "Yaksa",
+        "Agilité 1": "Kumogakure",
+        "Agilité 2": "Kumogakure",
+        "Puissance 1": "Guren",
+        "Puissance 2": "Guren"
+      },
+      "bonusActifs": [
+        "Meka (6 pièces)",
+        "Accessoires Mekansm (2 pièces)",
+        "Accessoires Yaksa (2 pièces)",
+        "Accessoires Kumogakure (2 pièces)",
+        "Accessoires Guren (2 pièces)"
+      ]
+    },
+    {
+      "case": "A2",
+      "poste": "Attaquant",
+      "ninja": "Hayate & Yugao",
+      "id": "hayate-yugao",
+      "nature": "Non activé",
+      "niveauNature": 1,
+      "eveil": 1,
+      "eveilNom": "Éveil 1",
+      "stats": {
+        "Vie": 54284432,
+        "Attaque": 31550456,
+        "Def Physique": 10357747,
+        "Def Magique": 6791604,
+        "Vitesse": 13209002,
+        "Furie initiale": 99,
+        "Dégâts %": 428.8,
+        "Absorption %": 273.4,
+        "Précision %": 362,
+        "Esquive %": 138,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 72.5,
+        "Aide %": 51
+      },
+      "equipement": {
+        "Attaque physique": "Uchiha",
+        "Défense physique": "Uchiha",
+        "Attaque stratégique": "Uchiha",
+        "Défense stratégique": "Uchiha",
+        "Vitesse": "Uchiha",
+        "Puissance": "Uchiha"
+      },
+      "accessoires": {
+        "Force 1": "Kumogakure",
+        "Force 2": "Kumogakure",
+        "Chakra 1": "Kumogakure",
+        "Chakra 2": "Kumogakure",
+        "Agilité 1": "Sunagakure",
+        "Agilité 2": "Sunagakure",
+        "Puissance 1": "Kumogakure",
+        "Puissance 2": "Kumogakure"
+      },
+      "bonusActifs": [
+        "Uchiha (6 pièces)",
+        "Accessoires Kumogakure (6 pièces)",
+        "Accessoires Sunagakure (2 pièces)"
+      ]
+    },
+    {
+      "case": "S0",
+      "poste": "Support",
+      "ninja": "Mitarashi Anko",
+      "id": "mitarashi-anko",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Double Snake Killing",
+      "stats": {
+        "Vie": 64657360,
+        "Attaque": 18775672,
+        "Def Physique": 6282670,
+        "Def Magique": 9153085,
+        "Vitesse": 25181812,
+        "Furie initiale": 105,
+        "Dégâts %": 334.3,
+        "Absorption %": 306.9,
+        "Précision %": 321.3,
+        "Esquive %": 156,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 95,
+        "Aide %": 51.5
+      },
+      "equipement": {
+        "Attaque physique": "Infernity",
+        "Défense physique": "Infernity",
+        "Attaque stratégique": "Infernity",
+        "Défense stratégique": "Infernity",
+        "Vitesse": "Infernity",
+        "Puissance": "Infernity"
+      },
+      "accessoires": {
+        "Force 1": "Pain",
+        "Force 2": "Pain",
+        "Chakra 1": "Pain",
+        "Chakra 2": "Pain",
+        "Agilité 1": "Pain",
+        "Agilité 2": "Pain",
+        "Puissance 1": "Black Feather",
+        "Puissance 2": "Black Feather"
+      },
+      "bonusActifs": [
+        "Infernity (6 pièces)",
+        "Accessoires Pain (6 pièces)",
+        "Accessoires Black Feather (2 pièces)"
+      ]
+    },
+    {
+      "case": "S1",
+      "poste": "Support",
+      "ninja": "Uchiha Sarada",
+      "id": "uchiha-sarada",
+      "nature": "Eau",
+      "niveauNature": 3,
+      "eveil": 1,
+      "eveilNom": "Sharingan",
+      "stats": {
+        "Vie": 81502576,
+        "Attaque": 12641142,
+        "Def Physique": 6101383,
+        "Def Magique": 7601828,
+        "Vitesse": 15156390,
+        "Furie initiale": 101,
+        "Dégâts %": 394.4,
+        "Absorption %": 393.2,
+        "Précision %": 283,
+        "Esquive %": 94,
+        "Critique %": 90,
+        "Contre %": 90,
+        "Attaque S %": 90,
+        "Bloquage %": 90,
+        "Tour Bonus %": 87,
+        "Aide %": 71.5
+      },
+      "equipement": {
+        "Attaque physique": "Amegakure",
+        "Défense physique": "Amegakure",
+        "Attaque stratégique": "Amegakure",
+        "Défense stratégique": "Amegakure",
+        "Vitesse": "Kumogakure",
+        "Puissance": "Kumogakure"
+      },
+      "accessoires": {
+        "Force 1": "Pain",
+        "Force 2": "Pain",
+        "Chakra 1": "Pain",
+        "Chakra 2": "Pain",
+        "Agilité 1": "Sunfire",
+        "Agilité 2": "Sunfire",
+        "Puissance 1": null,
+        "Puissance 2": null
+      },
+      "bonusActifs": [
+        "Amegakure (4 pièces)",
+        "Kumogakure (2 pièces)",
+        "Accessoires Pain (4 pièces)",
+        "Accessoires Sunfire (2 pièces)"
+      ]
+    }
+  ]
+}
