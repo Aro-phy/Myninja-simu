@@ -623,5 +623,210 @@
   },
   "name": "E3",
   "optScore": 0.7589285714285714
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "hashirama-madara"
+  ],
+  "s": [
+   "pain-d-ete"
+  ],
+  "nat": {
+   "hidan-kakuzu": "fire",
+   "pain-d-ete": "fire",
+   "sesshomaru": "water",
+   "hashirama-madara": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green"
+    ],
+    "acc": [
+     "acc-uchiha",
+     "acc-uchiha",
+     "acc-uchiha",
+     "acc-uchiha"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance",
+     "gear-radiance"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-senju",
+     "acc-izanami",
+     "acc-senju"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-green",
+     "acc-warlord",
+     "acc-izanami"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "pain-d-ete": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "name": "S1",
+  "optScore": 0.4107142857142857
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "premier-hokage"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "hidan-kakuzu": "earth",
+   "orochimaru-akatsuki": "fire",
+   "premier-hokage": "water",
+   "kamado-nezuko": "thunder"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-deatbone",
+     "gear-deatbone",
+     "gear-deatbone",
+     "gear-deatbone",
+     "gear-deatbone",
+     "gear-deatbone"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-warlord-r2",
+     "acc-amegakure"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-moonlit",
+     "acc-indora",
+     "acc-guren"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-yaksa",
+     "acc-flamvell",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "name": "S10",
+  "optScore": 0.29464285714285715
  }
 ]
