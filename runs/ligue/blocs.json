@@ -1448,5 +1448,210 @@
   },
   "name": "E4",
   "optScore": 0.7857142857142857
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "hashirama-madara"
+  ],
+  "s": [
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "hidan-kakuzu": "fire",
+   "sesshomaru": "water",
+   "hashirama-madara": "earth",
+   "uchiha-sarada": "fire"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-defiance",
+     "acc-defiance",
+     "acc-izanami",
+     "acc-defiance"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "name": "S4",
+  "optScore": 0.6547619047619049
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "premier-hokage"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "hidan-kakuzu": "wind",
+   "premier-hokage": "fire",
+   "kamado-nezuko": "wind",
+   "awaken-mitsuki": "earth"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-flamvell",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-moonlit"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "name": "S9",
+  "optScore": 0.2857142857142857
  }
 ]
