@@ -2078,5 +2078,220 @@
   },
   "name": "E8",
   "optScore": 0.5952380952380951
+ },
+ {
+  "v": "kashin-koji",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "orochimaru-akatsuki",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "sesshomaru": "water",
+   "orochimaru-akatsuki": "water",
+   "kamado-nezuko": "thunder",
+   "kashin-koji": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-kumogakure",
+     "gear-kumogakure",
+     "gear-kumogakure",
+     "gear-kumogakure",
+     "gear-kumogakure",
+     "gear-kumogakure"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "kashin-koji": {
+    "gear": [
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-amenohoko",
+     "acc-warlord-r2",
+     "acc-amenohoko"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "orochimaru-akatsuki": 1,
+   "kamado-nezuko": 1,
+   "kashin-koji": 1
+  },
+  "name": "E16",
+  "optScore": 0.4761904761904762
+ },
+ {
+  "v": null,
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "xmas-rin",
+   "pain-d-ete"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "naruto-six-tails-mode": "earth",
+   "xmas-rin": "thunder",
+   "pain-d-ete": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure"
+    ],
+    "acc": [
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "pain-d-ete": {
+    "gear": [
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint"
+    ],
+    "acc": [
+     "acc-iron-will",
+     "acc-iron-will",
+     "acc-iron-will",
+     "acc-iron-will"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 1
+  },
+  "name": "E12",
+  "optScore": 0.5714285714285714
  }
 ]
