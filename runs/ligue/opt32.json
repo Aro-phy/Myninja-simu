@@ -1427,5 +1427,206 @@
   },
   "name": "S14",
   "optScore": 0.8333333333333334
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "premier-hokage"
+  ],
+  "s": [
+   "uzumaki-menma",
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "hidan-kakuzu": "water",
+   "orochimaru-akatsuki": "earth",
+   "premier-hokage": "fire",
+   "uzumaki-menma": "wind"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-senju",
+     "acc-guren",
+     "acc-amegakure"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-red",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "uzumaki-menma": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "name": "S15",
+  "optScore": 0.6944444444444444
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [],
+  "s": [
+   "awaken-mitsuki",
+   "orochimaru-akatsuki",
+   "madara-moon-eyes"
+  ],
+  "nat": {
+   "awaken-mitsuki": "thunder",
+   "orochimaru-akatsuki": "fire",
+   "hidan-kakuzu": "earth",
+   "madara-moon-eyes": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-longen",
+     "gear-longen",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-senju",
+     "acc-senju"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-amegakure",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   }
+  },
+  "name": "S16",
+  "optScore": 0.8333333333333334
  }
 ]
