@@ -820,7 +820,9 @@ export function simulate(teamA, teamB, opts = {}) {
     startOfTurn(u);
     if (u.alive && !over()) {
       const hard = u.effects.find((e) => e.flags?.cc === 'hard');
+      u.turns = (u.turns || 0) + 1;
       if (hard) {
+        u.ccTurns = (u.ccTurns || 0) + 1;
         L('info', `${who(u)} est sous ${hard.name} et ne peut pas agir.`, { actor: u.uid });
         if (u.effects.some((e) => e.flags?.chaos)) {
           L('action', `${who(u)} est sous Chaos et s'attaque lui-même.`, { actor: u.uid });
@@ -867,7 +869,7 @@ export function simulate(teamA, teamB, opts = {}) {
     hpLeft,
     rounds: round,
     log,
-    units: units.map((u) => ({ uid: u.uid, team: u.team, name: u.name, role: u.role, hp: u.hp, maxHp: u.maxHp, alive: u.alive, fury: u.fury, dmgDone: u.dmgDone || 0 })),
+    units: units.map((u) => ({ uid: u.uid, team: u.team, name: u.name, role: u.role, hp: u.hp, maxHp: u.maxHp, alive: u.alive, fury: u.fury, dmgDone: u.dmgDone || 0, turns: u.turns || 0, ccTurns: u.ccTurns || 0 })),
   };
 }
 

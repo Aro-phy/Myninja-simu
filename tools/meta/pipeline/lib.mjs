@@ -15,11 +15,11 @@ function pool() {
 }
 export const stopWorkers = () => workers && Promise.all(workers.map((w) => w.terminate()));
 // taux de victoire de cand contre chaque formation de opps (n combats chacun)
-export const rates = (cand, opps, n, seed) => new Promise((res, rej) => {
-  const ws = pool(); const id = jid++; pend.set(id, { res, rej }); ws[rr++ % ws.length].postMessage({ id, cand, pool: opps, n, seed });
+export const rates = (cand, opps, n, seed, metric) => new Promise((res, rej) => {
+  const ws = pool(); const id = jid++; pend.set(id, { res, rej }); ws[rr++ % ws.length].postMessage({ id, cand, pool: opps, n, seed, metric });
 });
 const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
-export const score = (cand, opps, n, seed) => rates(cand, opps, n, seed).then(mean);
+export const score = (cand, opps, n, seed, metric) => rates(cand, opps, n, seed, metric).then(mean);
 
 // sets qui ont un effet en combat (les autres ne changent que des stats d'écran déjà couvertes)
 const PLAIN = ['hp', 'atk', 'patk', 'matk', 'def', 'pdef', 'mdef', 'dr', 'air', 'hit', 'dodge', 'crit', 'antiCrit', 'sAtk', 'block', 'punch', 'extraTurn', 'aid', 'speed'];
@@ -45,14 +45,14 @@ export const stripEq = (g) => ({ ...structuredClone(g), eq: {} });
 // 1) sets complets : chaque set ×6 en équipement, chaque set ×8 en accessoires ;
 // 2) paires : chaque paire de cases d'équipement (3) et chaque paire d'accessoires (4) essaie les TOP meilleurs sets de 1).
 // Un changement est gardé s'il gagne plus de EPS. Le main essaie aussi magique / physique.
-export async function optimize(g0, opps, { n = 8, passes = 1, seed = 4242, top = 8, eps = 0.002, log = null } = {}) {
+export async function optimize(g0, opps, { n = 8, passes = 1, seed = 4242, top = 8, eps = 0.002, log = null, metric } = {}) {
   const g = normEq(structuredClone(g0));
   // ninja sans stuff : départ Pain ×6 / Warlord ×8 (sinon, contre des adversaires équipés, tout est à 0 % et rien ne bouge)
   for (const id of ninjas(g)) {
     if (g.eq[id].gear.every((x) => !x)) g.eq[id].gear = Array(6).fill('gear-pain');
     if (g.eq[id].acc.every((x) => !x)) g.eq[id].acc = Array(4).fill('acc-warlord');
   }
-  const ev = (c) => score(c, opps, n, seed);
+  const ev = (c) => score(c, opps, n, seed, metric);
   let best = await ev(g);
   const start = best;
   const tryAll = async (variants) => {
