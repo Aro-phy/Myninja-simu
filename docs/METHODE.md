@@ -1,0 +1,75 @@
+# Méthode, règles de stats et conventions
+
+Ce fichier garde tout ce qui a été établi avec le joueur. **À lire avant toute recherche, tout ajout de ninja
+ou tout calcul de stats.** Quand une nouvelle règle est donnée ou corrigée, l'écrire ici dans la même session.
+
+## 1. Saisie des ninjas (data)
+
+- **Bonus « Increases self force / agility / chakra by X % »** (souvent avec PV) : Force, Agilité et Chakra sont
+  **déjà dans les stats d'entrée** (tous les ninjas ont ce type de bonus). **Ne jamais les ajouter**, ni dans le
+  moteur ni dans le modèle de stats de la recherche. Seul le bonus de **PV** est saisi en talent (`self(m('hp', X))`),
+  comme pour tous les ninjas qui l'ont.
+- « Born with X % speed, Y % damage rate, Z % avoid injury rate » → `base: { speed, dr, air }`.
+- Un éveil 2 qui remplace l'éveil 1 : le noter dans la fiche (le niveau d'éveil est choisi par formation).
+- Statuts : *Sticky acid* est dissipable (seuls *Incinerate* et *Burn* ne le sont pas : `UNCLEANSABLE_DOTS`).
+- « Decrease CC rate » sur un équipement = résistance au contrôle (`ccRes`) pour le porteur.
+- Accessoires : le bonus des 8 pièces ne s'applique qu'une fois. *Weaken enemy defense* (ex. Tarrasque) n'est pas
+  de l'ignore défense : il est opposé par `immuneWeakenDef` / `weakenAtk`, pas par la résistance à l'ignore défense.
+- Ids trompeurs : Sange = `acc-green`, équipement Summoning = `gear-red`, accessoires Truth-Seeking = `acc-akatsuki`.
+
+## 2. Vitesse
+
+- **Vitesse de combat = vitesse × (1 + somme des talents de vitesse d'équipe de tous les alliés en %)**. Les talents
+  d'équipe (ex. +120 %) s'additionnent. Pour savoir qui joue en premier entre deux formations, comparer
+  `vitesse × (1 + somme des talents)`.
+- Les miroirs se décident sur la vitesse brute : 0,5 % d'écart suffit à gagner presque 100 %.
+- **Modèle du jeu (vérifié exactement par le joueur en jeu)** :
+  - Agilité = X × (1 + somme des % des jades) + Y ; Y = agilité donnée par le stuff, **non multipliée** par les jades.
+  - Agilité → vitesse PvE : × 2,208 (= 1,92 × 1,15).
+  - Ailes : multiplient la vitesse **PvE seulement** (+10 % ailes 7 jours, +12 % ailes 15 jours).
+  - PvP : un bonus fixe s'ajoute **après** les ailes (il n'est pas multiplié par elles).
+  - Jades d'agilité : niv. 8 = 66 %, 9 = 70 %, 10 = 75 %, puis +5 % par niveau. Coût en King's Stones pour atteindre
+    le niveau : 9 = 386, 10 = 579, 11 = 608, 12 = 638, 13 = 670, 14 = 703, 15 = 739. 100 King's Stones = 6 500 or.
+- Réponses de calcul : quand le joueur demande un gain, donner **le gain seulement**, pas la stat totale.
+
+## 3. Stats de test de la recherche (`tools/meta/ninja-stats.mjs`, `common.mjs`)
+
+La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de test communes à tous.
+
+- Stats brutes par poste (`BASE_RAW`), moins un palier d'ancienneté tous les 6 ninjas du même poste (ordre de sortie
+  `RELEASES`, à compléter à chaque nouveau ninja) : −500 Force/Chakra/Agilité et −5 000 PV par palier.
+- Type DPS (+1 000 agilité) ou tank (+10 000 PV) d'après les talents (`ninjaType`).
+- Conversion : vitesse = 2 × agilité + pièce vitesse ; attaque = 2 × Force (ou Chakra pour les supports et le main
+  magique) + pièce attaque ; PV × `HP_SCALE` (4,7).
+- `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 ;
+  le ninja à la plus forte attaque +5 % attaque et +5 Dégâts, les autres −5 % et −5.
+- Le main utilise l'agilité de base d'un attaquant (43 500) alors qu'en jeu elle est de 0. Connu, volontairement
+  pas corrigé (les vraies stats sont saisies à la main dans le simulateur).
+- Les fichiers de formation importés comme références gardent ninjas, natures, éveils et stuff, **pas leurs stats** :
+  ils reçoivent les mêmes stats de test que tout le monde. Leur stuff doit donc être optimisé avant de les comparer.
+
+## 4. Méthode de comparaison et de recherche
+
+- **Tout duel** : ±3 % de vitesse aléatoire sur l'adversaire à chaque combat, moitié des combats de chaque côté.
+- **Références** (`REF_DIR`) : formations types de vrais joueurs + nos formations. Une référence donnée sans stuff
+  (composition seule) : natures via `bestNatures`, puis optimisation rapide du stuff (chaque ninja essaie chaque set
+  d'équipement ×6 puis chaque set d'accessoires ×8, deux passages, main magique/physique testé).
+- **Recherche génétique** (`search.mjs`, `MODE=meta`) : candidats jugés uniquement contre les références ;
+  ~120 générations, population 64, 12 combats par adversaire. Option `FORCE=id` pour imposer un ninja.
+- **Vérification obligatoire** après une recherche : les meilleures candidates contre les références (60 combats),
+  puis **tournoi complet** toutes formations contre toutes (40 combats par duel), avec classement et matrice.
+- **Règle stricte de garde** (optimisation d'une formation complète) : garder un changement si les victoires montent
+  de plus de 1 point sans ajouter plus de 0,3 round, ou si elles se maintiennent (à −0,3 point) avec au moins
+  0,05 round de moins.
+- **Optimisation en cascade** (méthode du joueur) : retirer le ninja de contrôle (ou le plus rapide) puis, en cumulé,
+  les attaquants par attaque, des deux côtés, jusqu'à main contre main ; régler les ninjas restants contre l'adversaire
+  réduit ; valider sur les formations complètes (garder si mieux, sinon revenir) ; finir par une optimisation classique
+  restreinte au stuff trouvé.
+- « Battre » une formation = au moins 70/30, pas du 50/50.
+- **Formation tank** (définition du joueur) : faite de ninjas aux caractéristiques tank (Hidan & Kakuzu, Orochimaru,
+  Danzo, Sesshomaru éveil 2…). Elle ne gagne pas forcément aux PV.
+
+## 5. Confidentialité
+
+Le jeu est compétitif. Ce dépôt est public : les formations du joueur, ses analyses et ses stats personnelles n'y vont
+que si le joueur le demande explicitement et que le dépôt est privé. Sinon elles restent hors du dépôt.

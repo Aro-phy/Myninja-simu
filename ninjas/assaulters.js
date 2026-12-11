@@ -35,9 +35,8 @@ export const ASSAULTERS = [
   // ---------- Haut niveau (vitesse d'équipe 118 %) ----------
   {
     id: 'sesshomaru', name: 'Sesshomaru', role: A, gender: 'male', base: { speed: 88, dr: 80, air: 80 },
-    // « Increases self force, agility, and hp by 60% » : PV en combat ; Force et Agilité sont des stats de base
-    // (déjà dans les stats saisies), reprises par la recherche via rawBonus.
-    rawBonus: { force: 60, agility: 60 },
+    // « Increases self force, agility, and hp by 60% » : seuls les PV comptent en combat ; Force et Agilité sont
+    // déjà dans les stats d'entrée (tous les ninjas ont ce bonus), à ne jamais ajouter (voir docs/METHODE.md).
     talents: [
       self(m('hp', 60)),
       allies(m('speed', 120), m('dr', 30), m('hp', 40), m('atk', 33)),

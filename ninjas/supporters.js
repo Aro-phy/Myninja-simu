@@ -40,8 +40,8 @@ const curseAll = st(ENEMIES, 'curseFixation', 2, { chance: 90 });
 export const SUPPORTERS = [
   {
     id: 'xmas-rin', name: 'Xmas Rin', role: S, gender: 'female', base: { speed: 94, dr: 80, air: 80 },
-    // « Increases self Agility, Chakra, and HP by 60% » : PV en combat ; Agilité/Chakra via rawBonus (recherche).
-    rawBonus: { agility: 60, chakra: 60 },
+    // « Increases self Agility, Chakra, and HP by 60% » : seuls les PV comptent en combat ; Agilité et Chakra sont
+    // déjà dans les stats d'entrée (tous les ninjas ont ce bonus), à ne jamais ajouter (voir docs/METHODE.md).
     talents: [
       self(m('hp', 60)),
       self(m('ccRate', 10)),
