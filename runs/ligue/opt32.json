@@ -3121,5 +3121,214 @@
   },
   "name": "E14",
   "optScore": 0.6944444444444444
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "kakashi-kamui"
+  ],
+  "s": [
+   "madara-moon-eyes",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "madara-moon-eyes": "earth",
+   "uchiha-sarada": "earth",
+   "hashirama-madara": "earth",
+   "kakashi-kamui": "earth"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-defiance"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kakashi-kamui": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-defiance",
+     "gear-defiance",
+     "gear-red",
+     "gear-red",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity"
+    ],
+    "acc": [
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura"
+    ]
+   }
+  },
+  "name": "E15",
+  "optScore": 0.7222222222222222
+ },
+ {
+  "v": "kashin-koji",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "orochimaru-akatsuki",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "sesshomaru": "water",
+   "orochimaru-akatsuki": "water",
+   "kamado-nezuko": "thunder",
+   "kashin-koji": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-pain",
+     "gear-pain",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-branded",
+     "gear-branded",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "kashin-koji": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "orochimaru-akatsuki": 1,
+   "kamado-nezuko": 1,
+   "kashin-koji": 1
+  },
+  "name": "E16",
+  "optScore": 0.9513888888888888
  }
 ]
