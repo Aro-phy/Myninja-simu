@@ -11,3 +11,7 @@ Score = ½ survie (victoire = 20 rounds) + ½ (1 − part des tours sous contrô
 - **Moyenne** : victoires 48.5 %, rounds 13.50, tours sous contrôle 16.0 %
 
 Stuff : anticc-opt.json
+
+## Variante joueur (main accessoires Sand Burial, Madara Moon équipement Izanami ×6), 400 combats contre la team CC
+- final   : victoires 48,5 %, rounds 13,5, tours sous contrôle 16,0 %
+- variante: victoires 52,3 %, rounds 13,1, tours sous contrôle 17,6 % (anticc-variante-joueur.json)
