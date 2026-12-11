@@ -98,3 +98,25 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - `docs/RESULTATS.md` : derniers résultats (classement, meilleures formations), mis à jour après chaque recherche.
 - Le joueur accepte que tout soit sur ce dépôt (le jeu n'est pas assez suivi pour que ce soit un risque) : y pousser
   formations, résultats et méthode, pour ne plus rien perdre quand la machine est remise à zéro.
+
+## 6. Pipeline ligue (méthode standard de recherche, demandée par le joueur)
+
+`node tools/meta/pipeline/run.mjs` — état dans `runs/ligue/`, poussé sur GitHub à chaque étape ; en cas de coupure
+(la machine est remise à zéro environ toutes les 2 h), relancer la même commande : il reprend où il s'était arrêté.
+
+0. Stuff des formations types (`runs/ligue/refs-input.json`) optimisé contre les autres formations types
+   (sauf celles dont le joueur a donné le stuff exact, `opt: false`).
+1. Recherche génétique **sans équipement des deux côtés** (60 générations, 64 formations, 10 combats) → 16 meilleures
+   compositions distinctes (réévaluées à graines fixes).
+2. Recherche génétique **avec équipement** (le stuff des formations testées mute, paires comprises) → 16 autres.
+3. Stuff des 32 optimisé contre les formations types (8 combats par référence).
+4. Ligue à 32 (40 combats par duel) → 4 blocs de 8. Si les 8 premières battent chacune des 24 autres à 70 % ou plus
+   (sur-domination), on saute 5 et 6.
+5. Stuff de chaque formation optimisé contre les 7 autres de son bloc (12 combats).
+6. Nouvelle ligue à 32 → les 8 meilleures.
+7. Stuff des 8 optimisé entre elles (2 passages, 16 combats).
+8. Ligue finale à 8 (200 combats par duel) → top 3 dans `docs/RESULTATS.md` et `docs/formations/`.
+
+**Optimisation du stuff (sets mélangés autorisés)** : pour chaque ninja, chaque set complet (équipement ×6,
+accessoires ×8), puis chaque paire de cases d'équipement (3 paires) et chaque paire d'accessoires (4 paires) essaie
+les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord ×8. Le main essaie magique et physique.
