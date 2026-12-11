@@ -2445,5 +2445,209 @@
   },
   "name": "E8",
   "optScore": 0.8194444444444444
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "madara-moon-eyes",
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "madara-moon-eyes": "water",
+   "kamado-nezuko": "water",
+   "awaken-mitsuki": "fire",
+   "hashirama-madara": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-flamvell",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-defiance",
+     "acc-guren",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "name": "E9",
+  "optScore": 0.9097222222222222
+ },
+ {
+  "v": null,
+  "a": [
+   "hiruko-sasori",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "mitarashi-anko",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "mitarashi-anko": "fire",
+   "sakura-tsunade": "wind",
+   "naruto-six-tails-mode": "fire",
+   "hiruko-sasori": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-violet",
+     "acc-violet",
+     "acc-violet",
+     "acc-violet"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-infernity"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "hiruko-sasori": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "name": "E10",
+  "optScore": 0.8819444444444444
  }
 ]
