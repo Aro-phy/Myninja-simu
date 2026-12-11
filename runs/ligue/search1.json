@@ -1,0 +1,2200 @@
+{
+ "gen": 10,
+ "pop": [
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "reanimated-hidan"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "reanimated-hidan": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "kakashi-kamui": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "reanimated-hidan"
+   ],
+   "nat": {
+    "sai-knight": "fire",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "reanimated-hidan": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "thunder",
+    "kakashi-kamui": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "kakashi-kamui": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [
+    "danzo-root-hokage"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "water",
+    "kurenai-kimono": "water",
+    "danzo-root-hokage": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "orochimaru-akatsuki": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "kurenai-kimono": "earth",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "wind",
+    "kurenai-kimono": "earth",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "sai-knight": "fire",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "orochimaru-akatsuki": "fire"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "legende-madara": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "legende-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "xmas-temari": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "xmas-temari": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uchiha-hikari",
+    "madara-moon-eyes"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "fire",
+    "madara-moon-eyes": "water",
+    "uchiha-hikari": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "xmas-temari": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "fire",
+    "indra-ashura": "fire",
+    "xmas-temari": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uchiha-hikari",
+    "indra-ashura"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "fire",
+    "uchiha-hikari": "thunder",
+    "indra-ashura": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "danzo-root-hokage"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "xmas-temari": "water",
+    "danzo-root-hokage": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hanzo",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "thunder",
+    "kakashi-kamui": "water",
+    "hanzo": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "wind",
+    "kurenai-kimono": "earth",
+    "hidan-kakuzu": "earth",
+    "naruto-six-tails-mode": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "naruto-sasuke"
+   ],
+   "nat": {
+    "sai-knight": "fire",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "naruto-sasuke": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sage-jugo",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "thunder",
+    "kakashi-kamui": "water",
+    "sage-jugo": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "hagoromo-hamura",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "indra-ashura": "fire",
+    "xmas-temari": "water",
+    "hagoromo-hamura": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "kakuzu-jiongu",
+   "a": [
+    "tenten-cheongsam",
+    "naruto-six-tails-mode"
+   ],
+   "s": [
+    "kamado-nezuko"
+   ],
+   "nat": {
+    "kakuzu-jiongu": "water",
+    "tenten-cheongsam": "earth",
+    "naruto-six-tails-mode": "wind",
+    "kamado-nezuko": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "fire",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "legende-madara": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "neji-ying-yang",
+    "orochimaru-akatsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "kurenai-kimono": "fire",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "neji-ying-yang": "wind"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "wind",
+    "kakashi-kamui": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "indra-ashura",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "kakashi-kamui": "earth",
+    "indra-ashura": "thunder"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "madara-obito",
+   "a": [
+    "danzo-root-hokage"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "water",
+    "kurenai-kimono": "water",
+    "danzo-root-hokage": "earth",
+    "madara-obito": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "haku-xmas"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "haku-xmas": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "orochimaru-boruto",
+    "uchiha-hikari",
+    "madara-moon-eyes"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "madara-moon-eyes": "water",
+    "uchiha-hikari": "thunder",
+    "orochimaru-boruto": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "legende-madara": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "armored-jiraiya"
+   ],
+   "s": [
+    "uchiha-sarada",
+    "sasuke-sakura"
+   ],
+   "nat": {
+    "karin-guyver": "earth",
+    "armored-jiraiya": "thunder",
+    "uchiha-sarada": "earth",
+    "sasuke-sakura": "wind"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "pain-konan",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "indra-ashura": "fire",
+    "xmas-temari": "water",
+    "pain-konan": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "naruto-hinata"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "otsutsuki-ashura"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "hidan-kakuzu": "earth",
+    "otsutsuki-ashura": "fire",
+    "naruto-hinata": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "guren",
+   "a": [
+    "danzo-root-hokage"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "water",
+    "kurenai-kimono": "water",
+    "danzo-root-hokage": "earth",
+    "guren": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "yugao-uzuki"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "yugao-uzuki": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "karin-guyver",
+   "a": [
+    "gai-rock-lee",
+    "hidan-kakuzu-assaulter"
+   ],
+   "s": [
+    "susanoo-itachi-sasuke"
+   ],
+   "nat": {
+    "karin-guyver": "thunder",
+    "gai-rock-lee": "earth",
+    "hidan-kakuzu-assaulter": "wind",
+    "susanoo-itachi-sasuke": "wind"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "obito",
+   "a": [
+    "danzo-root-hokage"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "awaken-mitsuki": "water",
+    "kurenai-kimono": "water",
+    "danzo-root-hokage": "earth",
+    "obito": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "hyuga-hanabi",
+    "uchiha-hikari",
+    "madara-moon-eyes"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "madara-moon-eyes": "water",
+    "uchiha-hikari": "thunder",
+    "hyuga-hanabi": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "naruto-baryon"
+   ],
+   "nat": {
+    "awaken-mitsuki": "wind",
+    "orochimaru-akatsuki": "fire",
+    "hidan-kakuzu": "earth",
+    "naruto-baryon": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "water",
+    "indra-ashura": "fire",
+    "xmas-temari": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "kakashi-kamui": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "kakashi-obito"
+   ],
+   "nat": {
+    "sai-knight": "fire",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "thunder",
+    "kakashi-obito": "fire"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "otsutsuki-ashura"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "kakashi-kamui": "water",
+    "otsutsuki-ashura": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "momoshiki-awaken"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "momoshiki-awaken": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "boruto",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "deidara-sasori"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "deidara-sasori": "water",
+    "boruto": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "kusanagi-kyo"
+   ],
+   "s": [
+    "hinata-the-last",
+    "terumi-mei-d-ete",
+    "shikamaru-nara"
+   ],
+   "nat": {
+    "kusanagi-kyo": "earth",
+    "hinata-the-last": "earth",
+    "terumi-mei-d-ete": "wind",
+    "shikamaru-nara": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "boa-hancock",
+   "a": [
+    "hashirama-madara",
+    "itachi-susano"
+   ],
+   "s": [
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "boa-hancock": "earth",
+    "hashirama-madara": "water",
+    "itachi-susano": "fire",
+    "kurenai-kimono": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "pain-konan"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "pain-konan": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "pain-d-ete",
+    "orochimaru-akatsuki",
+    "mui"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "orochimaru-akatsuki": "thunder",
+    "mui": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "naruto-sasuke",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "sai-knight": "fire",
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "naruto-sasuke": "earth"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "shikamaru-nara"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "shikamaru-nara": "water"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uzumaki-menma",
+    "orochimaru-akatsuki"
+   ],
+   "nat": {
+    "sai-knight": "water",
+    "awaken-mitsuki": "thunder",
+    "uzumaki-menma": "earth",
+    "orochimaru-akatsuki": "fire"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "otsutsuki-kaguya"
+   ],
+   "s": [
+    "deidara-sasori",
+    "otsutsuki-isshiki",
+    "kurenai-kimono"
+   ],
+   "nat": {
+    "otsutsuki-kaguya": "earth",
+    "deidara-sasori": "thunder",
+    "otsutsuki-isshiki": "earth",
+    "kurenai-kimono": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "hiruko"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "indra-ashura": "fire",
+    "xmas-temari": "water",
+    "hiruko": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "otsutsuki-kinshiki"
+   ],
+   "nat": {
+    "hidan-kakuzu": "water",
+    "pain-d-ete": "thunder",
+    "kakashi-kamui": "water",
+    "otsutsuki-kinshiki": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "sai-knight",
+   "a": [],
+   "s": [
+    "uchiha-hikari",
+    "indra-ashura",
+    "xmas-temari"
+   ],
+   "nat": {
+    "sai-knight": "earth",
+    "indra-ashura": "fire",
+    "xmas-temari": "water",
+    "uchiha-hikari": "thunder"
+   },
+   "mainType": "physical",
+   "eq": {}
+  },
+  {
+   "v": "nagato-itachi",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "orochimaru-akatsuki",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "orochimaru-akatsuki": "fire",
+    "legende-madara": "earth",
+    "nagato-itachi": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [],
+   "s": [
+    "pain-d-ete",
+    "sakura-uchiha",
+    "naruto-baryon"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "thunder",
+    "naruto-baryon": "water",
+    "sakura-uchiha": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "kushina",
+   "a": [],
+   "s": [
+    "awaken-mitsuki",
+    "uchiha-hikari",
+    "madara-moon-eyes"
+   ],
+   "nat": {
+    "awaken-mitsuki": "fire",
+    "madara-moon-eyes": "water",
+    "uchiha-hikari": "thunder",
+    "kushina": "water"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": "hidan-kakuzu",
+   "a": [
+    "kakashi-kamui"
+   ],
+   "s": [
+    "pain-d-ete",
+    "natsu-dragneel"
+   ],
+   "nat": {
+    "hidan-kakuzu": "thunder",
+    "pain-d-ete": "thunder",
+    "kakashi-kamui": "water",
+    "natsu-dragneel": "earth"
+   },
+   "mainType": "magic",
+   "eq": {}
+  },
+  {
+   "v": null,
+   "a": [
+    "gaara-one-tail"
+   ],
+   "s": [
+    "awaken-mitsuki",
+    "pain-konan",
+    "legende-madara"
+   ],
+   "nat": {
+    "awaken-mitsuki": "thunder",
+    "legende-madara": "earth",
+    "gaara-one-tail": "earth",
+    "pain-konan": "fire"
+   },
+   "mainType": "magic",
+   "eq": {}
+  }
+ ],
+ "scored": [
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "orochimaru-akatsuki",
+     "reanimated-hidan"
+    ],
+    "nat": {
+     "awaken-mitsuki": "thunder",
+     "orochimaru-akatsuki": "fire",
+     "hidan-kakuzu": "earth",
+     "reanimated-hidan": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.7611111111111112
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [
+     "kakashi-kamui"
+    ],
+    "s": [
+     "pain-d-ete",
+     "orochimaru-akatsuki"
+    ],
+    "nat": {
+     "hidan-kakuzu": "thunder",
+     "pain-d-ete": "thunder",
+     "orochimaru-akatsuki": "fire",
+     "kakashi-kamui": "water"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.7277777777777777
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "uzumaki-menma",
+     "reanimated-hidan"
+    ],
+    "nat": {
+     "sai-knight": "fire",
+     "awaken-mitsuki": "thunder",
+     "uzumaki-menma": "earth",
+     "reanimated-hidan": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.7111111111111111
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "danzo-root-hokage"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "water",
+     "kurenai-kimono": "water",
+     "danzo-root-hokage": "earth"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.6888888888888889
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "uzumaki-menma",
+     "orochimaru-akatsuki"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "thunder",
+     "uzumaki-menma": "earth",
+     "orochimaru-akatsuki": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.6
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "orochimaru-akatsuki",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "earth",
+     "orochimaru-akatsuki": "fire",
+     "hidan-kakuzu": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.5888888888888889
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "orochimaru-akatsuki",
+     "legende-madara"
+    ],
+    "nat": {
+     "awaken-mitsuki": "thunder",
+     "orochimaru-akatsuki": "fire",
+     "hidan-kakuzu": "earth",
+     "legende-madara": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.4833333333333333
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "indra-ashura",
+     "xmas-temari"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "indra-ashura": "fire",
+     "xmas-temari": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.46111111111111114
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "pain-d-ete",
+     "orochimaru-akatsuki",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "pain-d-ete": "thunder",
+     "terumi-mei-d-ete": "water",
+     "orochimaru-akatsuki": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.4499999999999999
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "uchiha-hikari",
+     "madara-moon-eyes"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "fire",
+     "madara-moon-eyes": "water",
+     "uchiha-hikari": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.4277777777777778
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "uzumaki-menma",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "earth",
+     "kurenai-kimono": "water",
+     "uzumaki-menma": "earth"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.40555555555555556
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "orochimaru-akatsuki",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "earth",
+     "orochimaru-akatsuki": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.4
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "reanimated-hidan",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "water",
+     "reanimated-hidan": "wind"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.3944444444444445
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "hayate-yugao",
+     "uchiha-mikoto"
+    ],
+    "s": [
+     "xmas-rin",
+     "natsu-dragneel"
+    ],
+    "nat": {
+     "hayate-yugao": "earth",
+     "xmas-rin": "earth",
+     "natsu-dragneel": "fire",
+     "uchiha-mikoto": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.39444444444444443
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "xmas-temari",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "water",
+     "xmas-temari": "wind"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.37777777777777777
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "hayate-yugao"
+    ],
+    "s": [
+     "xmas-rin",
+     "natsu-dragneel",
+     "kabuto-sage-dragon"
+    ],
+    "nat": {
+     "hayate-yugao": "earth",
+     "xmas-rin": "earth",
+     "natsu-dragneel": "fire",
+     "kabuto-sage-dragon": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.35555555555555557
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "orochimaru-boruto",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "water",
+     "orochimaru-boruto": "wind"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.3388888888888889
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "shikamaru-nara",
+     "orochimaru-akatsuki",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "terumi-mei-d-ete": "water",
+     "orochimaru-akatsuki": "fire",
+     "shikamaru-nara": "thunder"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.3277777777777778
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "terumi-mei-d-ete",
+     "madara-moon-eyes"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "thunder",
+     "terumi-mei-d-ete": "earth",
+     "madara-moon-eyes": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.3055555555555556
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "cyber-naruto"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "kamado-nezuko"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "fire",
+     "kamado-nezuko": "earth",
+     "cyber-naruto": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.27222222222222225
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "terumi-mei-d-ete",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "water",
+     "terumi-mei-d-ete": "earth"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.2722222222222222
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "pain-d-ete",
+     "natsu-dragneel",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "pain-d-ete": "water",
+     "terumi-mei-d-ete": "water",
+     "natsu-dragneel": "fire"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.2666666666666666
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "indra-ashura",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "water",
+     "awaken-mitsuki": "thunder",
+     "indra-ashura": "fire",
+     "kurenai-kimono": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.2555555555555556
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "7-tails-fuu"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kurenai-kimono": "water",
+     "7-tails-fuu": "fire"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.25
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "uchiha-sarada",
+     "natsu-dragneel",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "terumi-mei-d-ete": "water",
+     "natsu-dragneel": "fire",
+     "uchiha-sarada": "thunder"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.25
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "urashiki-otsutsuki",
+     "naruto-six-tails-mode"
+    ],
+    "s": [
+     "otsutsuki-isshiki",
+     "shikamaru-nara"
+    ],
+    "nat": {
+     "urashiki-otsutsuki": "wind",
+     "naruto-six-tails-mode": "water",
+     "otsutsuki-isshiki": "thunder",
+     "shikamaru-nara": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.22777777777777775
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "naruto-six-tails-mode"
+    ],
+    "s": [
+     "otsutsuki-isshiki",
+     "shikamaru-nara",
+     "mitsuki"
+    ],
+    "nat": {
+     "naruto-six-tails-mode": "water",
+     "otsutsuki-isshiki": "thunder",
+     "shikamaru-nara": "thunder",
+     "mitsuki": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.2111111111111111
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "pain-d-ete",
+     "mui",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "pain-d-ete": "thunder",
+     "mui": "fire",
+     "terumi-mei-d-ete": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.19999999999999998
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "7-tails-fuu"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "terumi-mei-d-ete": "earth",
+     "7-tails-fuu": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.18333333333333335
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [
+     "cyber-naruto",
+     "7-tails-fuu"
+    ],
+    "s": [
+     "legende-madara"
+    ],
+    "nat": {
+     "hidan-kakuzu": "fire",
+     "7-tails-fuu": "earth",
+     "legende-madara": "earth",
+     "cyber-naruto": "thunder"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.1388888888888889
+  },
+  {
+   "g": {
+    "v": "hokage7-sasuke",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "indra-ashura",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "awaken-mitsuki": "thunder",
+     "indra-ashura": "earth",
+     "kurenai-kimono": "water",
+     "hokage7-sasuke": "earth"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.10555555555555557
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "kisame-samehada"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "kamado-nezuko"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "kisame-samehada": "water",
+     "kamado-nezuko": "earth"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.10555555555555556
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "indra-ashura",
+     "mui",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "mui": "fire",
+     "terumi-mei-d-ete": "fire",
+     "indra-ashura": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.1
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "sasuke-taka"
+    ],
+    "s": [
+     "pain-d-ete",
+     "terumi-mei-d-ete",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sasuke-taka": "water",
+     "pain-d-ete": "fire",
+     "kurenai-kimono": "thunder",
+     "terumi-mei-d-ete": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.09999999999999999
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [
+     "gai-rock-lee",
+     "7-tails-fuu"
+    ],
+    "s": [
+     "legende-madara"
+    ],
+    "nat": {
+     "hidan-kakuzu": "wind",
+     "gai-rock-lee": "fire",
+     "7-tails-fuu": "earth",
+     "legende-madara": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.09444444444444444
+  },
+  {
+   "g": {
+    "v": "karin-guyver",
+    "a": [
+     "gai-porte-de-la-mort"
+    ],
+    "s": [
+     "kurenai-kimono",
+     "mitarashi-anko"
+    ],
+    "nat": {
+     "karin-guyver": "thunder",
+     "kurenai-kimono": "water",
+     "gai-porte-de-la-mort": "water",
+     "mitarashi-anko": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.08888888888888889
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [],
+    "s": [
+     "susanoo-itachi-sasuke",
+     "indra-ashura",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "indra-ashura": "earth",
+     "kurenai-kimono": "water",
+     "susanoo-itachi-sasuke": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.08333333333333333
+  },
+  {
+   "g": {
+    "v": "hidan-kakuzu",
+    "a": [],
+    "s": [
+     "kabuto-sage-dragon",
+     "mui",
+     "terumi-mei-d-ete"
+    ],
+    "nat": {
+     "hidan-kakuzu": "water",
+     "mui": "fire",
+     "terumi-mei-d-ete": "fire",
+     "kabuto-sage-dragon": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.07777777777777778
+  },
+  {
+   "g": {
+    "v": "sai-knight",
+    "a": [
+     "kisame-samehada"
+    ],
+    "s": [
+     "awaken-mitsuki",
+     "indra-ashura"
+    ],
+    "nat": {
+     "sai-knight": "earth",
+     "awaken-mitsuki": "thunder",
+     "indra-ashura": "earth",
+     "kisame-samehada": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.05555555555555555
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "sasuke-taka"
+    ],
+    "s": [
+     "pain-d-ete",
+     "sasuke-sakura",
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "sasuke-taka": "water",
+     "pain-d-ete": "wind",
+     "sasuke-sakura": "fire",
+     "kurenai-kimono": "thunder"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.03888888888888889
+  },
+  {
+   "g": {
+    "v": "pain-animal",
+    "a": [],
+    "s": [
+     "awaken-mitsuki",
+     "uzumaki-naruko",
+     "xmas-temari"
+    ],
+    "nat": {
+     "pain-animal": "fire",
+     "awaken-mitsuki": "thunder",
+     "uzumaki-naruko": "water",
+     "xmas-temari": "thunder"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.03333333333333334
+  },
+  {
+   "g": {
+    "v": "han",
+    "a": [
+     "kakashi-gai",
+     "premier-hokage"
+    ],
+    "s": [
+     "kurenai-kimono"
+    ],
+    "nat": {
+     "han": "fire",
+     "kakashi-gai": "earth",
+     "premier-hokage": "water",
+     "kurenai-kimono": "earth"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.03333333333333333
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "hotaru"
+    ],
+    "s": [
+     "otsutsuki-isshiki",
+     "9-tails-minato",
+     "xmas-temari"
+    ],
+    "nat": {
+     "hotaru": "wind",
+     "otsutsuki-isshiki": "fire",
+     "9-tails-minato": "wind",
+     "xmas-temari": "thunder"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.03333333333333333
+  },
+  {
+   "g": {
+    "v": "karin-guyver",
+    "a": [
+     "hashirama-madara"
+    ],
+    "s": [
+     "snow-sakura",
+     "susanoo-itachi-sasuke"
+    ],
+    "nat": {
+     "karin-guyver": "water",
+     "hashirama-madara": "water",
+     "snow-sakura": "thunder",
+     "susanoo-itachi-sasuke": "wind"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.022222222222222223
+  },
+  {
+   "g": {
+    "v": "karin-guyver",
+    "a": [
+     "asura-naruto"
+    ],
+    "s": [
+     "kurenai-kimono",
+     "uchiha-sarada"
+    ],
+    "nat": {
+     "karin-guyver": "thunder",
+     "asura-naruto": "water",
+     "kurenai-kimono": "water",
+     "uchiha-sarada": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.005555555555555556
+  },
+  {
+   "g": {
+    "v": null,
+    "a": [
+     "roshi"
+    ],
+    "s": [
+     "uzumaki-naruko",
+     "sasuke-sakura",
+     "pain-naraka"
+    ],
+    "nat": {
+     "roshi": "earth",
+     "uzumaki-naruko": "fire",
+     "sasuke-sakura": "water",
+     "pain-naraka": "fire"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.005555555555555556
+  },
+  {
+   "g": {
+    "v": "han",
+    "a": [
+     "warlord-sakura",
+     "naruto-six-tails-mode"
+    ],
+    "s": [
+     "tayuya-cursed"
+    ],
+    "nat": {
+     "han": "water",
+     "warlord-sakura": "thunder",
+     "naruto-six-tails-mode": "thunder",
+     "tayuya-cursed": "wind"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0.005555555555555556
+  },
+  {
+   "g": {
+    "v": "madara-obito",
+    "a": [
+     "human-path-pain"
+    ],
+    "s": [
+     "hyuga-hanabi",
+     "kabuto-sage-dragon"
+    ],
+    "nat": {
+     "madara-obito": "water",
+     "human-path-pain": "wind",
+     "hyuga-hanabi": "fire",
+     "kabuto-sage-dragon": "water"
+    },
+    "mainType": "physical",
+    "eq": {}
+   },
+   "s": 0.005555555555555556
+  },
+  {
+   "g": {
+    "v": "orochimaru-rashomon",
+    "a": [
+     "urashiki-otsutsuki"
+    ],
+    "s": [
+     "tayuya-cursed",
+     "susanoo-itachi-sasuke"
+    ],
+    "nat": {
+     "orochimaru-rashomon": "fire",
+     "urashiki-otsutsuki": "earth",
+     "tayuya-cursed": "earth",
+     "susanoo-itachi-sasuke": "water"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0
+  },
+  {
+   "g": {
+    "v": "boruto",
+    "a": [
+     "variable-sakura"
+    ],
+    "s": [
+     "uzumaki-naruko",
+     "shikamaru-nara"
+    ],
+    "nat": {
+     "boruto": "fire",
+     "variable-sakura": "water",
+     "uzumaki-naruko": "thunder",
+     "shikamaru-nara": "fire"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0
+  },
+  {
+   "g": {
+    "v": "guren",
+    "a": [],
+    "s": [
+     "neji-ying-yang",
+     "hinata-princess",
+     "mitsuki"
+    ],
+    "nat": {
+     "guren": "fire",
+     "neji-ying-yang": "fire",
+     "hinata-princess": "thunder",
+     "mitsuki": "water"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0
+  },
+  {
+   "g": {
+    "v": "boa-hancock",
+    "a": [
+     "otsutsuki-hamura",
+     "orochimaru-kabuto"
+    ],
+    "s": [
+     "hyuga-hanabi"
+    ],
+    "nat": {
+     "boa-hancock": "thunder",
+     "otsutsuki-hamura": "wind",
+     "orochimaru-kabuto": "water",
+     "hyuga-hanabi": "water"
+    },
+    "mainType": "magic",
+    "eq": {}
+   },
+   "s": 0
+  }
+ ]
+}
