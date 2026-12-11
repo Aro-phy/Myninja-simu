@@ -3,11 +3,11 @@
 Score = ½ survie (victoire = 20 rounds) + ½ (1 − part des tours sous contrôle), contre la team CC du joueur (Naruto 6 queues, Xmas Rin, T&S, Sesshomaru) uniquement.
 
 ### Départ (stuff donné)
-- Joueur CC (Naruto Rin T&S Sesho) : victoires 6 %, rounds 5.9, tours sous contrôle 56 %
-- **Moyenne** : victoires 6.3 %, rounds 5.87, tours sous contrôle 55.9 %
+- Joueur CC (Naruto Rin T&S Sesho) : victoires 32 %, rounds 13.9, tours sous contrôle 15 %
+- **Moyenne** : victoires 31.5 %, rounds 13.94, tours sous contrôle 14.9 %
 
 ### Après optimisation « tenir »
-- Joueur CC (Naruto Rin T&S Sesho) : victoires 7 %, rounds 14.6, tours sous contrôle 19 %
-- **Moyenne** : victoires 7.0 %, rounds 14.65, tours sous contrôle 19.0 %
+- Joueur CC (Naruto Rin T&S Sesho) : victoires 49 %, rounds 13.5, tours sous contrôle 16 %
+- **Moyenne** : victoires 48.5 %, rounds 13.50, tours sous contrôle 16.0 %
 
 Stuff : anticc-opt.json

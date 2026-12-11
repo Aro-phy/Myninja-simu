@@ -22,21 +22,37 @@
  "eq": {
   "main": {
    "gear": [
-    "gear-pain",
-    "gear-pain",
-    "gear-pain",
-    "gear-pain",
-    "gear-pain",
-    "gear-pain"
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell"
    ],
    "acc": [
-    "acc-amegakure",
-    "acc-amegakure",
-    "acc-amegakure",
-    "acc-amegakure"
+    "acc-arcane",
+    "acc-arcane",
+    "acc-arcane",
+    "acc-arcane"
    ]
   },
   "sesshomaru": {
+   "gear": [
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary"
+   ],
+   "acc": [
+    "acc-arcane",
+    "acc-arcane",
+    "acc-izanami",
+    "acc-red"
+   ]
+  },
+  "kakashi-kamui": {
    "gear": [
     "gear-legendary",
     "gear-legendary",
@@ -52,52 +68,36 @@
     "acc-izanami"
    ]
   },
-  "kakashi-kamui": {
-   "gear": [
-    "gear-deatbone",
-    "gear-deatbone",
-    "gear-deatbone",
-    "gear-deatbone",
-    "gear-deatbone",
-    "gear-deatbone"
-   ],
-   "acc": [
-    "acc-flamvell",
-    "acc-flamvell",
-    "acc-flamvell",
-    "acc-warlord"
-   ]
-  },
   "madara-moon-eyes": {
    "gear": [
-    "gear-red",
-    "gear-red",
+    "gear-guren",
+    "gear-guren",
     "gear-red",
     "gear-red",
     "gear-red",
     "gear-red"
    ],
    "acc": [
+    "acc-warlord",
+    "acc-defiance",
     "acc-izanami",
-    "acc-izanami",
-    "acc-izanami",
-    "acc-izanami"
+    "acc-red"
    ]
   },
   "uchiha-sarada": {
    "gear": [
-    "gear-red",
-    "gear-red",
-    "gear-infernity",
-    "gear-infernity",
-    "gear-infernity",
-    "gear-infernity"
+    "gear-meka",
+    "gear-meka",
+    "gear-meka",
+    "gear-meka",
+    "gear-meka",
+    "gear-meka"
    ],
    "acc": [
-    "acc-butterfly",
-    "acc-vylon",
-    "acc-warlord",
-    "acc-red"
+    "acc-sakura",
+    "acc-sakura",
+    "acc-sakura",
+    "acc-sakura"
    ]
   }
  }
