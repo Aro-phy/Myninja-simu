@@ -90,6 +90,8 @@ export function ninjaType(id) {
 export function testStats(id, eq, mainType = 'physical', common = {}) {
   const role = id === 'main' ? 'assaulter' : byId[id].role;
   const r = { ...BASE_RAW[role] };
+  // main : stats de base = celles d'un ninja / 3 (règle du joueur)
+  if (id === 'main') for (const k of ['force', 'chakra', 'agility', 'hp']) r[k] = Math.round(r[k] / 3);
   if (id !== 'main') {
     const step = ageStep(id);
     for (const k of ['force', 'chakra', 'agility']) r[k] -= 500 * step;

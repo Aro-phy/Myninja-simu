@@ -68,3 +68,5 @@ Natures feu/terre (Sesho éveil 1), 16 combinaisons : écart ≤ 0,7 pt. Meilleu
 Vitesse : Rin a exactement la même vitesse que les Rin des teams Hinata (E4, E3) → égalité. Bonus de vitesse sur Rin seule (adversaires ±3 %) :
 +0,5 % → 79,9 % ; +1 % → 83,2 % (E4 63, E3 65) ; +2 % → 87,8 % (E4 77, E3 76) ; +3,5 % (toujours devant) → 91,6 % (E4 94, E3 88, E14 97).
 Script : runs/ligue/test-naruto-rin-ts-sesho-vitesse.mjs.
+Après correction main = ninja / 3 : +0 % → 75,8 ; +0,5 % → 80,1 ; +1 % → 83,3 ; +2 % → 87,9 ; +3,5 % → 91,7 % (quasi inchangé).
+⚠ Le classement du pipeline ci-dessus a été calculé avec l'ancien main (stats de base ×3) : à refaire.

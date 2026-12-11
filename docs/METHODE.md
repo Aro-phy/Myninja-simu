@@ -64,8 +64,9 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
   magique) + pièce attaque ; PV × `HP_SCALE` (4,7).
 - `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 ;
   le ninja à la plus forte attaque +5 % attaque et +5 Dégâts, les autres −5 % et −5.
-- Le main utilise l'agilité de base d'un attaquant (43 500) alors qu'en jeu elle est de 0. Connu, volontairement
-  pas corrigé (les vraies stats sont saisies à la main dans le simulateur).
+- **Main : stats de base = celles d'un ninja (attaquant) / 3** (règle du joueur, 2026-12-11) : Force 15 333,
+  Chakra 7 500, Agilité 14 500, PV 143 333 ; le stuff s'ajoute normalement. Tous les résultats calculés avant
+  (pipeline ligue du 2026-12-11 compris) donnaient au main 3× trop de stats de base.
 - Les fichiers de formation importés comme références gardent ninjas, natures, éveils et stuff, **pas leurs stats** :
   ils reçoivent les mêmes stats de test que tout le monde. Leur stuff doit donc être optimisé avant de les comparer.
 
