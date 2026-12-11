@@ -203,5 +203,105 @@
   },
   "name": "S7",
   "optScore": 0.7738095238095237
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [],
+  "s": [
+   "awaken-mitsuki",
+   "orochimaru-akatsuki",
+   "madara-moon-eyes"
+  ],
+  "nat": {
+   "awaken-mitsuki": "thunder",
+   "orochimaru-akatsuki": "fire",
+   "hidan-kakuzu": "earth",
+   "madara-moon-eyes": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-hallowed",
+     "gear-hallowed",
+     "gear-hallowed",
+     "gear-hallowed",
+     "gear-hallowed",
+     "gear-hallowed"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-senju",
+     "acc-senju"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   }
+  },
+  "name": "S16",
+  "optScore": 0.880952380952381
  }
 ]
