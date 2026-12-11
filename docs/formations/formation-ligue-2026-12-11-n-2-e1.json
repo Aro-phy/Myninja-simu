@@ -1,0 +1,182 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Ligue 2026-12-11 n°2 (E1)",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Pain",
+    "Défense physique": "Pain",
+    "Attaque stratégique": "Pain",
+    "Défense stratégique": "Pain",
+    "Vitesse": "Pain",
+    "Puissance": "Pain"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guren",
+    "Chakra 2": "Guren",
+    "Agilité 1": "Guren",
+    "Agilité 2": "Guren",
+    "Puissance 1": "Guren",
+    "Puissance 2": "Guren"
+   },
+   "bonusActifs": [
+    "Pain (6 pièces)",
+    "Accessoires Guren (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Sesshomaru",
+   "id": "sesshomaru",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Demonic Light Whip",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Moonlit",
+    "Défense physique": "Moonlit",
+    "Attaque stratégique": "Moonlit",
+    "Défense stratégique": "Moonlit",
+    "Vitesse": "Moonlit",
+    "Puissance": "Moonlit"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R2]",
+    "Force 2": "Warlord [R2]",
+    "Chakra 1": "Warlord [R2]",
+    "Chakra 2": "Warlord [R2]",
+    "Agilité 1": "Warlord [R2]",
+    "Agilité 2": "Warlord [R2]",
+    "Puissance 1": "Warlord [R2]",
+    "Puissance 2": "Warlord [R2]"
+   },
+   "bonusActifs": [
+    "Moonlit (6 pièces)",
+    "Accessoires Warlord [R2] (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Xmas Rin",
+   "id": "xmas-rin",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Holy Night's Prayer",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Yin-Yang",
+    "Défense physique": "Yin-Yang",
+    "Attaque stratégique": "Yin-Yang",
+    "Défense stratégique": "Yin-Yang",
+    "Vitesse": "Yin-Yang",
+    "Puissance": "Yin-Yang"
+   },
+   "accessoires": {
+    "Force 1": "Moonlit",
+    "Force 2": "Moonlit",
+    "Chakra 1": "Moonlit",
+    "Chakra 2": "Moonlit",
+    "Agilité 1": "Moonlit",
+    "Agilité 2": "Moonlit",
+    "Puissance 1": "Moonlit",
+    "Puissance 2": "Moonlit"
+   },
+   "bonusActifs": [
+    "Yin-Yang (6 pièces)",
+    "Accessoires Moonlit (8 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Kamado Nezuko",
+   "id": "kamado-nezuko",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Ghost",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Susano",
+    "Défense physique": "Susano",
+    "Attaque stratégique": "Susano",
+    "Défense stratégique": "Susano",
+    "Vitesse": "Susano",
+    "Puissance": "Susano"
+   },
+   "accessoires": {
+    "Force 1": "Pain",
+    "Force 2": "Pain",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Warlord [R2]",
+    "Agilité 2": "Warlord [R2]",
+    "Puissance 1": "Warlord [R2]",
+    "Puissance 2": "Warlord [R2]"
+   },
+   "bonusActifs": [
+    "Susano (6 pièces)",
+    "Accessoires Pain (2 pièces)",
+    "Accessoires Crystalys (2 pièces)",
+    "Accessoires Warlord [R2] (4 pièces)"
+   ]
+  },
+  {
+   "case": "S2",
+   "poste": "Support",
+   "ninja": "Legend Madara",
+   "id": "legende-madara",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Susano",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Vylon",
+    "Défense physique": "Vylon",
+    "Attaque stratégique": "Vylon",
+    "Défense stratégique": "Vylon",
+    "Vitesse": "Vylon",
+    "Puissance": "Vylon"
+   },
+   "accessoires": {
+    "Force 1": "Yin-Yang",
+    "Force 2": "Yin-Yang",
+    "Chakra 1": "Yin-Yang",
+    "Chakra 2": "Yin-Yang",
+    "Agilité 1": "Yin-Yang",
+    "Agilité 2": "Yin-Yang",
+    "Puissance 1": "Yin-Yang",
+    "Puissance 2": "Yin-Yang"
+   },
+   "bonusActifs": [
+    "Vylon (6 pièces)",
+    "Accessoires Yin-Yang (8 pièces)"
+   ]
+  }
+ ]
+}

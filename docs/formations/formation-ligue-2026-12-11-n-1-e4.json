@@ -5,151 +5,11 @@
  "exportee": "2026-12-11",
  "ninjas": [
   {
-   "case": "V0",
-   "poste": "Avant-garde",
-   "ninja": "Hinata (soccer)",
-   "id": "hinata-soccer",
-   "nature": "Feu",
-   "niveauNature": 3,
-   "eveil": 2,
-   "eveilNom": "Twin Lion Strike",
-   "stats": {
-    "Attaque": 0
-   },
-   "equipement": {
-    "Attaque physique": "Pain",
-    "Défense physique": "Pain",
-    "Attaque stratégique": "Pain",
-    "Défense stratégique": "Pain",
-    "Vitesse": "Pain",
-    "Puissance": "Pain"
-   },
-   "accessoires": {
-    "Force 1": "Sakura",
-    "Force 2": "Sakura",
-    "Chakra 1": "Sakura",
-    "Chakra 2": "Sakura",
-    "Agilité 1": "Sakura",
-    "Agilité 2": "Sakura",
-    "Puissance 1": "Sakura",
-    "Puissance 2": "Sakura"
-   },
-   "bonusActifs": [
-    "Pain (6 pièces)",
-    "Accessoires Sakura (8 pièces)"
-   ]
-  },
-  {
    "case": "A0",
    "poste": "Attaquant",
    "ninja": "Personnage principal",
    "id": "main",
-   "typeAttaque": "physique",
-   "stats": {
-    "Attaque": 0
-   },
-   "equipement": {
-    "Attaque physique": "Amenohoko",
-    "Défense physique": "Amenohoko",
-    "Attaque stratégique": "Amenohoko",
-    "Défense stratégique": "Amenohoko",
-    "Vitesse": "Amenohoko",
-    "Puissance": "Amenohoko"
-   },
-   "accessoires": {
-    "Force 1": "Warlord [R1]",
-    "Force 2": "Warlord [R1]",
-    "Chakra 1": "Warlord [R1]",
-    "Chakra 2": "Warlord [R1]",
-    "Agilité 1": "Warlord [R1]",
-    "Agilité 2": "Warlord [R1]",
-    "Puissance 1": "Warlord [R1]",
-    "Puissance 2": "Warlord [R1]"
-   },
-   "bonusActifs": [
-    "Amenohoko (6 pièces)",
-    "Accessoires Warlord [R1] (8 pièces)"
-   ]
-  },
-  {
-   "case": "A1",
-   "poste": "Attaquant",
-   "ninja": "Sesshomaru",
-   "id": "sesshomaru",
-   "nature": "Terre",
-   "niveauNature": 3,
-   "eveil": 2,
-   "eveilNom": "Poison Claw",
-   "stats": {
-    "Attaque": 0
-   },
-   "equipement": {
-    "Attaque physique": "Izanami",
-    "Défense physique": "Izanami",
-    "Attaque stratégique": "Izanami",
-    "Défense stratégique": "Izanami",
-    "Vitesse": "Izanami",
-    "Puissance": "Izanami"
-   },
-   "accessoires": {
-    "Force 1": "Legendary",
-    "Force 2": "Legendary",
-    "Chakra 1": "Legendary",
-    "Chakra 2": "Legendary",
-    "Agilité 1": "Legendary",
-    "Agilité 2": "Legendary",
-    "Puissance 1": "Legendary",
-    "Puissance 2": "Legendary"
-   },
-   "bonusActifs": [
-    "Izanami (6 pièces)",
-    "Accessoires Legendary (8 pièces)"
-   ]
-  },
-  {
-   "case": "A2",
-   "poste": "Attaquant",
-   "ninja": "Might Gai (Gate of Death)",
-   "id": "gai-porte-de-la-mort",
-   "nature": "Terre",
-   "niveauNature": 3,
-   "eveil": 1,
-   "eveilNom": "Morning Peacock",
-   "stats": {
-    "Attaque": 0
-   },
-   "equipement": {
-    "Attaque physique": "Tarrasque",
-    "Défense physique": "Tarrasque",
-    "Attaque stratégique": "Tarrasque",
-    "Défense stratégique": "Tarrasque",
-    "Vitesse": "Tarrasque",
-    "Puissance": "Tarrasque"
-   },
-   "accessoires": {
-    "Force 1": "Baryon",
-    "Force 2": "Baryon",
-    "Chakra 1": "Baryon",
-    "Chakra 2": "Baryon",
-    "Agilité 1": "Baryon",
-    "Agilité 2": "Baryon",
-    "Puissance 1": "Baryon",
-    "Puissance 2": "Baryon"
-   },
-   "bonusActifs": [
-    "Tarrasque (6 pièces)",
-    "Accessoires Baryon (8 pièces)"
-   ]
-  },
-  {
-   "case": "S0",
-   "poste": "Support",
-   "ninja": "Xmas Rin",
-   "id": "xmas-rin",
-   "nature": "Foudre",
-   "niveauNature": 3,
-   "eveil": 1,
-   "eveilNom": "Holy Night's Prayer",
+   "typeAttaque": "magique",
    "stats": {
     "Attaque": 0
    },
@@ -162,18 +22,163 @@
     "Puissance": "Susano"
    },
    "accessoires": {
-    "Force 1": "Crystalys",
-    "Force 2": "Crystalys",
-    "Chakra 1": "Crystalys",
-    "Chakra 2": "Crystalys",
-    "Agilité 1": "Crystalys",
-    "Agilité 2": "Crystalys",
-    "Puissance 1": "Crystalys",
-    "Puissance 2": "Crystalys"
+    "Force 1": "Reanimated",
+    "Force 2": "Reanimated",
+    "Chakra 1": "Reanimated",
+    "Chakra 2": "Reanimated",
+    "Agilité 1": "Reanimated",
+    "Agilité 2": "Reanimated",
+    "Puissance 1": "Reanimated",
+    "Puissance 2": "Reanimated"
    },
    "bonusActifs": [
     "Susano (6 pièces)",
-    "Accessoires Crystalys (8 pièces)"
+    "Accessoires Reanimated (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Might Gai (Gate of Death)",
+   "id": "gai-porte-de-la-mort",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Morning Peacock",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Vylon",
+    "Défense physique": "Vylon",
+    "Attaque stratégique": "Vylon",
+    "Défense stratégique": "Vylon",
+    "Vitesse": "Vylon",
+    "Puissance": "Vylon"
+   },
+   "accessoires": {
+    "Force 1": "Summoning",
+    "Force 2": "Summoning",
+    "Chakra 1": "Summoning",
+    "Chakra 2": "Summoning",
+    "Agilité 1": "Summoning",
+    "Agilité 2": "Summoning",
+    "Puissance 1": "Summoning",
+    "Puissance 2": "Summoning"
+   },
+   "bonusActifs": [
+    "Vylon (6 pièces)",
+    "Accessoires Summoning (8 pièces)"
+   ]
+  },
+  {
+   "case": "A2",
+   "poste": "Attaquant",
+   "ninja": "Naruto [Six-Tails Mode]",
+   "id": "naruto-six-tails-mode",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Violent Nature",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Butterfly",
+    "Défense physique": "Butterfly",
+    "Attaque stratégique": "Butterfly",
+    "Défense stratégique": "Butterfly",
+    "Vitesse": "Butterfly",
+    "Puissance": "Butterfly"
+   },
+   "accessoires": {
+    "Force 1": "Legendary",
+    "Force 2": "Legendary",
+    "Chakra 1": "Legendary",
+    "Chakra 2": "Legendary",
+    "Agilité 1": "Legendary",
+    "Agilité 2": "Legendary",
+    "Puissance 1": "Legendary",
+    "Puissance 2": "Legendary"
+   },
+   "bonusActifs": [
+    "Butterfly (6 pièces)",
+    "Accessoires Legendary (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Shikamaru Nara",
+   "id": "shikamaru-nara",
+   "nature": "Feu",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Shadow Stitching",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Susano",
+    "Défense physique": "Susano",
+    "Attaque stratégique": "Susano",
+    "Défense stratégique": "Susano",
+    "Vitesse": "Susano",
+    "Puissance": "Susano"
+   },
+   "accessoires": {
+    "Force 1": "Pain",
+    "Force 2": "Pain",
+    "Chakra 1": "Crystalys",
+    "Chakra 2": "Crystalys",
+    "Agilité 1": "Warlord [R2]",
+    "Agilité 2": "Warlord [R2]",
+    "Puissance 1": "Black Feather",
+    "Puissance 2": "Black Feather"
+   },
+   "bonusActifs": [
+    "Susano (6 pièces)",
+    "Accessoires Pain (2 pièces)",
+    "Accessoires Crystalys (2 pièces)",
+    "Accessoires Warlord [R2] (2 pièces)",
+    "Accessoires Black Feather (2 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Tsunade & Sakura",
+   "id": "sakura-tsunade",
+   "nature": "Foudre",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Yin Seal",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Sakura",
+    "Défense physique": "Sakura",
+    "Attaque stratégique": "Sakura",
+    "Défense stratégique": "Sakura",
+    "Vitesse": "Sakura",
+    "Puissance": "Sakura"
+   },
+   "accessoires": {
+    "Force 1": "Warlord [R1]",
+    "Force 2": "Warlord [R1]",
+    "Chakra 1": "Yin-Yang",
+    "Chakra 2": "Yin-Yang",
+    "Agilité 1": "Warlord [R1]",
+    "Agilité 2": "Warlord [R1]",
+    "Puissance 1": "Hyuga",
+    "Puissance 2": "Hyuga"
+   },
+   "bonusActifs": [
+    "Sakura (6 pièces)",
+    "Accessoires Warlord [R1] (4 pièces)",
+    "Accessoires Yin-Yang (2 pièces)",
+    "Accessoires Hyuga (2 pièces)"
    ]
   }
  ]

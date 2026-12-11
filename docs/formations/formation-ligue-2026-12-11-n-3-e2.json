@@ -1,0 +1,182 @@
+{
+ "format": "myninja-formation",
+ "version": 1,
+ "formation": "Ligue 2026-12-11 n°3 (E2)",
+ "exportee": "2026-12-11",
+ "ninjas": [
+  {
+   "case": "A0",
+   "poste": "Attaquant",
+   "ninja": "Personnage principal",
+   "id": "main",
+   "typeAttaque": "magique",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Crystalys",
+    "Défense physique": "Crystalys",
+    "Attaque stratégique": "Crystalys",
+    "Défense stratégique": "Crystalys",
+    "Vitesse": "Crystalys",
+    "Puissance": "Crystalys"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guren",
+    "Chakra 2": "Guren",
+    "Agilité 1": "Guren",
+    "Agilité 2": "Guren",
+    "Puissance 1": "Guren",
+    "Puissance 2": "Guren"
+   },
+   "bonusActifs": [
+    "Crystalys (6 pièces)",
+    "Accessoires Guren (8 pièces)"
+   ]
+  },
+  {
+   "case": "A1",
+   "poste": "Attaquant",
+   "ninja": "Hashirama & Madara",
+   "id": "hashirama-madara",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Seal of Reconciliation",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Izanami",
+    "Défense physique": "Izanami",
+    "Attaque stratégique": "Izanami",
+    "Défense stratégique": "Izanami",
+    "Vitesse": "Izanami",
+    "Puissance": "Izanami"
+   },
+   "accessoires": {
+    "Force 1": "Truth-Seeking",
+    "Force 2": "Truth-Seeking",
+    "Chakra 1": "Truth-Seeking",
+    "Chakra 2": "Truth-Seeking",
+    "Agilité 1": "Truth-Seeking",
+    "Agilité 2": "Truth-Seeking",
+    "Puissance 1": "Truth-Seeking",
+    "Puissance 2": "Truth-Seeking"
+   },
+   "bonusActifs": [
+    "Izanami (6 pièces)",
+    "Accessoires Truth-Seeking (8 pièces)"
+   ]
+  },
+  {
+   "case": "S0",
+   "poste": "Support",
+   "ninja": "Xmas Rin",
+   "id": "xmas-rin",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Holy Night's Prayer",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Warlord [R4]",
+    "Défense physique": "Warlord [R4]",
+    "Attaque stratégique": "Warlord [R4]",
+    "Défense stratégique": "Warlord [R4]",
+    "Vitesse": "Warlord [R4]",
+    "Puissance": "Warlord [R4]"
+   },
+   "accessoires": {
+    "Force 1": "Amenohoko",
+    "Force 2": "Amenohoko",
+    "Chakra 1": "Amenohoko",
+    "Chakra 2": "Amenohoko",
+    "Agilité 1": "Amenohoko",
+    "Agilité 2": "Amenohoko",
+    "Puissance 1": "Amenohoko",
+    "Puissance 2": "Amenohoko"
+   },
+   "bonusActifs": [
+    "Warlord [R4] (6 pièces)",
+    "Accessoires Amenohoko (8 pièces)"
+   ]
+  },
+  {
+   "case": "S1",
+   "poste": "Support",
+   "ninja": "Kamado Nezuko",
+   "id": "kamado-nezuko",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Ghost",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Susano",
+    "Défense physique": "Susano",
+    "Attaque stratégique": "Susano",
+    "Défense stratégique": "Susano",
+    "Vitesse": "Susano",
+    "Puissance": "Susano"
+   },
+   "accessoires": {
+    "Force 1": "Pain",
+    "Force 2": "Pain",
+    "Chakra 1": "Black Feather",
+    "Chakra 2": "Black Feather",
+    "Agilité 1": "Warlord [R2]",
+    "Agilité 2": "Warlord [R2]",
+    "Puissance 1": "Warlord [R2]",
+    "Puissance 2": "Warlord [R2]"
+   },
+   "bonusActifs": [
+    "Susano (6 pièces)",
+    "Accessoires Pain (2 pièces)",
+    "Accessoires Black Feather (2 pièces)",
+    "Accessoires Warlord [R2] (4 pièces)"
+   ]
+  },
+  {
+   "case": "S2",
+   "poste": "Support",
+   "ninja": "Legend Madara",
+   "id": "legende-madara",
+   "nature": "Eau",
+   "niveauNature": 3,
+   "eveil": 1,
+   "eveilNom": "Complete Susano",
+   "stats": {
+    "Attaque": 0
+   },
+   "equipement": {
+    "Attaque physique": "Vylon",
+    "Défense physique": "Vylon",
+    "Attaque stratégique": "Vylon",
+    "Défense stratégique": "Vylon",
+    "Vitesse": "Vylon",
+    "Puissance": "Vylon"
+   },
+   "accessoires": {
+    "Force 1": "Guren",
+    "Force 2": "Guren",
+    "Chakra 1": "Guren",
+    "Chakra 2": "Guren",
+    "Agilité 1": "Guren",
+    "Agilité 2": "Guren",
+    "Puissance 1": "Guren",
+    "Puissance 2": "Guren"
+   },
+   "bonusActifs": [
+    "Vylon (6 pièces)",
+    "Accessoires Guren (8 pièces)"
+   ]
+  }
+ ]
+}
