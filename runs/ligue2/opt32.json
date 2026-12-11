@@ -1412,5 +1412,206 @@
   },
   "name": "S14",
   "optScore": 0.5972222222222222
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "awaken-mitsuki",
+   "reanimated-hidan"
+  ],
+  "nat": {
+   "awaken-mitsuki": "thunder",
+   "hidan-kakuzu": "fire",
+   "danzo-root-hokage": "fire",
+   "reanimated-hidan": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-infernity",
+     "acc-infernity",
+     "acc-infernity",
+     "acc-infernity"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-yaksa",
+     "gear-yaksa",
+     "gear-yaksa",
+     "gear-yaksa",
+     "gear-yaksa",
+     "gear-yaksa"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "reanimated-hidan": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   }
+  },
+  "name": "S15",
+  "optScore": 0.6388888888888888
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [],
+  "s": [
+   "awaken-mitsuki",
+   "xmas-temari",
+   "madara-moon-eyes"
+  ],
+  "nat": {
+   "awaken-mitsuki": "fire",
+   "hidan-kakuzu": "earth",
+   "xmas-temari": "fire",
+   "madara-moon-eyes": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-baryon",
+     "acc-amenohoko"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "xmas-temari": {
+    "gear": [
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance"
+    ],
+    "acc": [
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-arcane",
+     "acc-guard",
+     "acc-arcane"
+    ]
+   }
+  },
+  "name": "S16",
+  "optScore": 0.6805555555555556
  }
 ]
