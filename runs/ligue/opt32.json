@@ -1017,5 +1017,213 @@
   },
   "name": "S10",
   "optScore": 0.7708333333333334
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "awaken-mitsuki",
+   "reanimated-hidan"
+  ],
+  "nat": {
+   "awaken-mitsuki": "fire",
+   "hidan-kakuzu": "fire",
+   "reanimated-hidan": "earth",
+   "sesshomaru": "wind"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-sakura",
+     "acc-kirigakure",
+     "acc-kirigakure"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "reanimated-hidan": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-susano",
+     "gear-susano",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "name": "S11",
+  "optScore": 0.7986111111111112
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "awaken-mitsuki",
+   "xmas-temari"
+  ],
+  "nat": {
+   "awaken-mitsuki": "earth",
+   "hidan-kakuzu": "water",
+   "sesshomaru": "wind",
+   "xmas-temari": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-yin-yang",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-yin-yang",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "xmas-temari": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yaksa",
+     "acc-yaksa",
+     "acc-warlord"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "name": "S12",
+  "optScore": 0.7708333333333334
  }
 ]
