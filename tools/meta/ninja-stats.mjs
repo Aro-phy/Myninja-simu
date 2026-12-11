@@ -27,13 +27,19 @@ const BASE_RAW = {
   vanguard: { force: 46000, chakra: 22500, agility: 43500, hp: 460000 },
 };
 
-// Ancienneté : tous les 6 ninjas du même poste (du plus récent au plus ancien), −500 Force/Chakra/Agilité et −5 000 PV.
+// Ancienneté : paliers de 6 ninjas du même poste, fixés une fois pour toutes dans l'ordre de sortie (un ninja ne change
+// jamais de palier). Palier 0 = le groupe de référence, dont le plus récent est ANCHOR ; chaque palier plus ancien :
+// −500 Force/Chakra/Agilité et −5 000 PV. Les ninjas sortis après ANCHOR forment de nouveaux paliers de 6 : +500 (et
+// +5 000 PV) pour les 6 premiers, +1 000 pour les 6 suivants, etc. (palier négatif).
 // Les ninjas absents de la liste sont plus anciens que tous ceux de la liste : un palier de plus que le plus ancien.
+const ANCHOR = { supporter: 'orochimaru-akatsuki', assaulter: 'sasuke-taka', vanguard: 'hidan-kakuzu' };
 export function ageStep(id) {
   const role = byId[id].role;
-  const listed = RELEASES.filter((x) => byId[x]?.role === role).reverse(); // du plus récent au plus ancien
+  const listed = RELEASES.filter((x) => byId[x]?.role === role); // du plus ancien au plus récent
+  const a = listed.indexOf(ANCHOR[role]);
   const i = listed.indexOf(id);
-  return i >= 0 ? Math.floor(i / 6) : Math.floor((listed.length - 1) / 6) + 1;
+  if (i < 0) return Math.floor(a / 6) + 1;
+  return i <= a ? Math.floor((a - i) / 6) : -(Math.floor((i - a - 1) / 6) + 1);
 }
 
 // Type d'après les bonus de groupe des talents (alliés ou ennemis, sans les effets déclenchés), plus les bonus de

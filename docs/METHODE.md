@@ -45,8 +45,14 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
   | Avant-garde | 46 000 | 22 500 | 43 500 | 460 000 |
 
   Ex. Shikamaru (support récent, DPS) : Chakra 44 000, Agilité 45 500 (44 500 + 1 000).
-- **Ancienneté** : un palier tous les 6 ninjas du même poste, du plus récent au plus ancien (ordre de sortie `RELEASES`,
-  donné par le joueur, **à compléter à chaque nouveau ninja**) : −500 Force/Chakra/Agilité et −5 000 PV par palier.
+- **Ancienneté** (ordre de sortie `RELEASES`, donné par le joueur, **à compléter à chaque nouveau ninja**) : paliers
+  de 6 ninjas du même poste, **fixes** (un nouveau ninja ne décale jamais les autres).
+  - Palier 0 = groupe de référence (valeurs du tableau), le plus récent étant `ANCHOR` (supports : Orochimaru Akatsuki,
+    avec T&S, Madara Moon, Shikamaru, Xmas Temari, Natsu ; attaquants : Sasuke Taka ; avant-gardes : Hidan & Kakuzu).
+  - Chaque palier plus ancien : −500 Force/Chakra/Agilité et −5 000 PV.
+  - Les ninjas sortis après `ANCHOR` ouvrent un nouveau palier : +500 (+5 000 PV) pour les 6 premiers, puis +1 000
+    pour les 6 suivants, etc. Ex. Xmas Rin, seule dans son palier : 45 000 d'agilité de base (46 000 avec le +1 000 de
+    ninja DPS) ; les 5 prochains supports la rejoindront à 45 000, le 7e ouvrira le palier à 45 500.
 - **Type** (`ninjaType`, d'après les bonus de groupe des talents + bonus de contrôle personnels) :
   - DPS (contrôle / offensif) = taux de contrôle allié + (ou résistance au contrôle ennemie −) **et** attaque ou ignore
     défense alliée + **et** Dégâts / dégâts finaux alliés + (ou Absorption ennemie −) → **+1 000 Agilité** ;
