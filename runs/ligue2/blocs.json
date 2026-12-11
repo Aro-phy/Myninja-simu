@@ -1843,5 +1843,207 @@
   },
   "name": "E8",
   "optScore": 0.8571428571428571
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "sasuke-taka"
+  ],
+  "s": [
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "awaken-mitsuki": "water",
+   "hidan-kakuzu": "thunder",
+   "sesshomaru": "fire",
+   "sasuke-taka": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-legendary",
+     "acc-izanami",
+     "acc-baryon"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "sasuke-taka": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-green"
+    ]
+   }
+  },
+  "name": "S8",
+  "optScore": 0.7380952380952381
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "xmas-temari"
+  ],
+  "nat": {
+   "hidan-kakuzu": "thunder",
+   "sesshomaru": "fire",
+   "danzo-root-hokage": "earth",
+   "xmas-temari": "thunder"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-gold",
+     "acc-gold",
+     "acc-gold",
+     "acc-gold"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "xmas-temari": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   }
+  },
+  "name": "S5",
+  "optScore": 0.5833333333333334
  }
 ]
