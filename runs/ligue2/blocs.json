@@ -403,5 +403,212 @@
   },
   "name": "S7",
   "optScore": 0.8214285714285714
+ },
+ {
+  "v": null,
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "xmas-rin": "water",
+   "legende-madara": "water",
+   "sesshomaru": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 1
+  },
+  "name": "E1",
+  "optScore": 0.7380952380952381
+ },
+ {
+  "v": null,
+  "a": [
+   "gai-porte-de-la-mort",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "mitarashi-anko",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "mitarashi-anko": "fire",
+   "gai-porte-de-la-mort": "earth",
+   "sakura-tsunade": "earth",
+   "naruto-six-tails-mode": "fire"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura",
+     "acc-sakura"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-iron-will",
+     "acc-akatsuki",
+     "acc-sand-burial",
+     "acc-akatsuki"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-devout",
+     "acc-black-feather"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang"
+    ],
+    "acc": [
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   }
+  },
+  "name": "E6",
+  "optScore": 0.49999999999999994
  }
 ]
