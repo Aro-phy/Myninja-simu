@@ -1,0 +1,1619 @@
+[
+ {
+  "v": null,
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "xmas-rin": "water",
+   "legende-madara": "water",
+   "sesshomaru": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-warlord-r2",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": "gear-sakura",
+    "acc": [
+     "acc-vylon",
+     "acc-vylon",
+     "acc-vylon",
+     "acc-vylon"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "sesshomaru": {
+    "gear": "gear-warlord",
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 1
+  },
+  "name": "E1"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "xmas-rin": "water",
+   "legende-madara": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-radiance",
+     "gear-radiance",
+     "gear-branded",
+     "gear-branded",
+     "gear-radiance",
+     "gear-radiance"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": "gear-sakura",
+    "acc": [
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   }
+  },
+  "name": "E2"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "natsu-dragneel"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "xmas-rin": "water",
+   "natsu-dragneel": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-otsutsuki",
+     "acc-warlord-r2",
+     "acc-corruptor",
+     "acc-warlord-r2"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": "gear-yaksa",
+    "acc": [
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko",
+     "acc-amenohoko"
+    ]
+   },
+   "natsu-dragneel": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   }
+  },
+  "aw": {
+   "natsu-dragneel": 2
+  },
+  "name": "E3"
+ },
+ {
+  "v": null,
+  "a": [
+   "gai-porte-de-la-mort",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "shikamaru-nara",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "gai-porte-de-la-mort": "fire",
+   "sakura-tsunade": "thunder",
+   "naruto-six-tails-mode": "fire",
+   "shikamaru-nara": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-kumogakure",
+     "gear-kumogakure",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-hyuga"
+    ]
+   },
+   "shikamaru-nara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-crystalys"
+    ]
+   }
+  },
+  "name": "E4"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "awaken-mitsuki": "water",
+   "hashirama-madara": "water",
+   "xmas-rin": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": "gear-sunfire",
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-guren",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-guren"
+    ]
+   }
+  },
+  "name": "E5"
+ },
+ {
+  "v": null,
+  "a": [
+   "gai-porte-de-la-mort",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "mitarashi-anko",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "mitarashi-anko": "fire",
+   "gai-porte-de-la-mort": "earth",
+   "sakura-tsunade": "earth",
+   "naruto-six-tails-mode": "fire"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-crystalys"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-hyuga"
+    ]
+   }
+  },
+  "name": "E6"
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "naruto-six-tails-mode": "earth",
+   "xmas-rin": "thunder",
+   "hinata-soccer": "thunder"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-guard",
+     "gear-guard",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 1
+  },
+  "name": "E7"
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "gai-porte-de-la-mort",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "naruto-six-tails-mode": "earth",
+   "xmas-rin": "thunder",
+   "hinata-soccer": "thunder",
+   "gai-porte-de-la-mort": "thunder"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-guard",
+     "gear-guard",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko",
+     "gear-amenohoko"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-guard",
+     "acc-guard",
+     "acc-guard",
+     "acc-guard"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 1
+  },
+  "name": "E8"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "madara-moon-eyes",
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "madara-moon-eyes": "water",
+   "kamado-nezuko": "water",
+   "awaken-mitsuki": "fire",
+   "hashirama-madara": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-guren"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-guren",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "name": "E9"
+ },
+ {
+  "v": null,
+  "a": [
+   "hiruko-sasori",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "mitarashi-anko",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "mitarashi-anko": "fire",
+   "sakura-tsunade": "wind",
+   "naruto-six-tails-mode": "fire",
+   "hiruko-sasori": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-indora"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly",
+     "gear-butterfly"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-crystalys"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-infernity",
+     "acc-infernity",
+     "acc-infernity",
+     "acc-infernity"
+    ]
+   },
+   "hiruko-sasori": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "name": "E10"
+ },
+ {
+  "v": null,
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "shikamaru-nara",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "sesshomaru": "earth",
+   "naruto-six-tails-mode": "thunder",
+   "shikamaru-nara": "earth",
+   "sakura-tsunade": "earth"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque"
+    ],
+    "acc": [
+     "acc-bloodfang",
+     "acc-pain",
+     "acc-butterfly",
+     "acc-vylon"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-sunfire",
+     "gear-sunfire",
+     "gear-sunfire",
+     "gear-sunfire",
+     "gear-sunfire",
+     "gear-sunfire"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "shikamaru-nara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 1,
+   "naruto-six-tails-mode": 1,
+   "shikamaru-nara": 1,
+   "sakura-tsunade": 1
+  },
+  "name": "E11"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "sesshomaru"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "hashirama-madara": "water",
+   "kamado-nezuko": "water",
+   "sesshomaru": "water",
+   "uchiha-sarada": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-sand-burial",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "name": "E12"
+ },
+ {
+  "v": "kashin-koji",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "orochimaru-akatsuki",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "sesshomaru": "water",
+   "orochimaru-akatsuki": "water",
+   "kamado-nezuko": "thunder",
+   "kashin-koji": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-gold",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "kashin-koji": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "orochimaru-akatsuki": 1,
+   "kamado-nezuko": 1,
+   "kashin-koji": 1
+  },
+  "name": "E13"
+ },
+ {
+  "v": null,
+  "a": [
+   "danzo-root-hokage",
+   "gai-porte-de-la-mort"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "fire",
+   "danzo-root-hokage": "fire",
+   "legende-madara": "fire",
+   "gai-porte-de-la-mort": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-defiance",
+     "acc-defiance",
+     "acc-defiance",
+     "acc-defiance"
+    ]
+   }
+  },
+  "name": "E14"
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "kusanagi-kyo"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "kusanagi-kyo": "water",
+   "awaken-mitsuki": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren",
+     "gear-guren"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "name": "E15"
+ },
+ {
+  "v": null,
+  "a": [
+   "premier-hokage",
+   "sesshomaru"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "premier-hokage": "water",
+   "sesshomaru": "water",
+   "uchiha-sarada": "water",
+   "kamado-nezuko": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-guard",
+     "acc-guard",
+     "acc-guard",
+     "acc-guard"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-infernity",
+     "gear-infernity",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "aw": {
+   "premier-hokage": 1,
+   "sesshomaru": 2,
+   "uchiha-sarada": 1,
+   "kamado-nezuko": 1
+  },
+  "name": "E16"
+ }
+]
