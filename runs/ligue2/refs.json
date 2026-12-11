@@ -215,5 +215,222 @@
   },
   "opt": true,
   "optScore": 0.892156862745098
+ },
+ {
+  "name": "Hashirama",
+  "v": null,
+  "a": [
+   "kusanagi-kyo",
+   "hayate-yugao"
+  ],
+  "s": [
+   "mitarashi-anko",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "kusanagi-kyo": "water",
+   "hayate-yugao": "water",
+   "mitarashi-anko": "water",
+   "uchiha-sarada": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure",
+     "gear-kirigakure"
+    ],
+    "acc": [
+     "acc-corruptor",
+     "acc-warlord",
+     "acc-darkmantle",
+     "acc-pain"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   },
+   "hayate-yugao": {
+    "gear": [
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha"
+    ],
+    "acc": [
+     "acc-kumogakure",
+     "acc-kumogakure",
+     "acc-sunagakure",
+     "acc-kumogakure"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-pain",
+     "acc-sunfire",
+     null
+    ]
+   }
+  },
+  "aw": {
+   "kusanagi-kyo": 2,
+   "hayate-yugao": 1,
+   "mitarashi-anko": 1,
+   "uchiha-sarada": 1
+  },
+  "opt": true,
+  "optScore": 0.5196078431372549
+ },
+ {
+  "name": "Kashin Baryon",
+  "v": "kashin-koji",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "orochimaru-akatsuki",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "sesshomaru": "water",
+   "orochimaru-akatsuki": "water",
+   "kamado-nezuko": "thunder",
+   "kashin-koji": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki",
+     "gear-akatsuki"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-gold",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather",
+     "acc-black-feather"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-sand-burial",
+     "gear-sand-burial",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "kashin-koji": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "orochimaru-akatsuki": 1,
+   "kamado-nezuko": 1,
+   "kashin-koji": 1
+  },
+  "opt": true,
+  "optScore": 0.9019607843137254
  }
 ]
