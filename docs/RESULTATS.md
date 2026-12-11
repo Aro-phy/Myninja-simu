@@ -63,3 +63,5 @@ Main physique Butterfly ×6 / Crystalys ×8 ; Naruto (foudre) 4 Arcane + 2 Moonl
 T&S (terre) Sakura / Warlord R1 ; Sesshomaru (terre) Moonlit, accessoires optimisés → **Radiance ×8**. 200 combats par duel contre les 8 finalistes :
 moyenne **75,4 %** (E4 50, E3 50, E14 68, E11 75, S6 92, S1 87, S16 92, S10 92). Moonlit ou Amegakure, éveil 1 ou 2 de Sesshomaru : pas de différence.
 Script : runs/ligue/test-naruto-rin-ts-sesho.mjs.
+Natures feu/terre (Sesho éveil 1), 16 combinaisons : écart ≤ 0,7 pt. Meilleur : **tout terre**, Sesho acc. Radiance ×8 → **75,7 %**
+(E4 50, E3 51, E14 67, E11 76, S6 92, S1 88, S16 92, S10 92). Naruto feu = pareil (75,7). Rin feu coûte ~0,3 pt. Script : runs/ligue/test-naruto-rin-ts-sesho-natures.mjs.
