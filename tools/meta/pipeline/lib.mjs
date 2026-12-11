@@ -93,7 +93,7 @@ export function league(list, n = 40, seed = 90000) {
   for (let a = 0; a < list.length; a++) for (let b = a + 1; b < list.length; b++) {
     let w = 0;
     for (let i = 0; i < n; i++) {
-      const s = seed + 131 * a + 977 * b + i, jit = 0.03 * (2 * mulberry32(s * 7 + 1)() - 1);
+      const s = seed + 131 * a + 977 * b + i, jit = 0;
       const B = { ...O[b], members: O[b].members.map((m) => ({ ...m, stats: { ...m.stats, speed: m.stats.speed * (1 + jit) } })) };
       const f = i % 2 === 0;
       const r = f ? simulate(T[a], B, { seed: s, log: false, rules: RULES }) : simulate(B, T[a], { seed: s, log: false, rules: RULES });

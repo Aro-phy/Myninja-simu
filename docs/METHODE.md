@@ -123,3 +123,16 @@ accessoires ×8), puis chaque paire de cases d'équipement (3 paires) et chaque 
 les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord ×8. Le main essaie magique et physique.
 
 **Exécution cloud** : le conteneur s'éteint dès qu'aucune tâche de fond Claude ne tourne (un `nohup` seul ne suffit pas). Lancer le pipeline en `nohup` + une tâche Bash de fond (timeout max 2 h) qui boucle tant que `pipeline/run.mjs` tourne, et la relancer à chaque fin. L'avancement est poussé toutes les 2 formations ; la reprise se fait depuis runs/ligue.
+
+## 7. Contrôles, vitesse, stats d'équipement (règles du joueur, 2026-12-11)
+
+- **Contrôle** : chance de poser = chance de la compétence + taux de contrôle du lanceur − résistance au contrôle
+  de la cible (≥ 100 → sûr). Tous les bonus comptent (talents, éveils, natures, alliés, Susano, Crystalys…).
+  Corrigé dans le moteur : un groupe « ensemble » (ex. Freeze + Curse Fixation de Xmas Rin, 90 %) faisait un seul
+  jet à 90 % sans taux ni résistance ; c'est maintenant un jet par cible avec taux − résistance.
+- **Pas de variation de vitesse adverse** (ancien ±3 % supprimé) : en PvP la vitesse adverse est connue quasi exactement.
+- **Recherche de formations** : toutes les stats des équipements et accessoires comptent (PV, attaque, défense %,
+  absorption, taux de dégâts, dégâts finaux, contrôle…), car les stats de base saisies sont sans stuff
+  (`RULES = { applyBaseLine: true, selfStatsInPanel: false }`).
+- **Simulateur normal** (stats saisies à la main depuis l'écran) : seuls les bonus qui s'activent (buff après un
+  coup, etc.) et les stats hors écran (dégâts finaux, contrôle…) viennent du stuff.

@@ -591,6 +591,19 @@ export function simulate(teamA, teamB, opts = {}) {
   function runEffects(owner, effects, ctx = {}) {
     for (const eff of effects || []) {
       if (eff.oneOf) { // un seul des groupes d'effets, tiré au hasard (pondéré par `weights`)
+        // Groupe « ensemble » contenant un contrôle (ex. Freeze + Curse Fixation de Xmas Rin) : un jet par cible,
+        // chance + taux de contrôle du lanceur − résistance de la cible ; si réussi, tout le groupe s'applique à cette cible.
+        const grp = eff.oneOf.length === 1 ? eff.oneOf[0] : null;
+        if (grp && eff.chance != null && eff.chance < 100 && grp.some((e) => e.status && STATUSES[e.status]?.type === 'cc')
+          && grp.every((e) => e.to === grp[0].to && e.to !== 'target' && e.to !== 'attacker')) {
+          for (const t of R(grp[0].to, owner)) {
+            if (!t || !t.alive) continue;
+            const p = eff.chance + (t.team !== owner.team ? stat(owner, 'ccRate') - stat(t, 'ccRes') : 0);
+            if (p < 100 && !roll(Math.max(0, p) / 100)) { L('info', `${who(t)} résiste aux contrôles.`, { target: t.uid }); continue; }
+            runEffects(owner, grp.map((e) => ({ ...e, to: 'target', chance: undefined, forced: true })), { ...ctx, hit: [t] });
+          }
+          continue;
+        }
         if (eff.chance != null && eff.chance < 100 && !roll(eff.chance / 100)) continue;
         const w = eff.weights || eff.oneOf.map(() => 1);
         let r = rng() * w.reduce((a, b) => a + b, 0), i = 0;
@@ -608,7 +621,7 @@ export function simulate(teamA, teamB, opts = {}) {
         if (eff.status && STATUSES[eff.status]?.type !== 'buff' && t.immune.has(eff.status)) { L('info', `${who(t)} est immunisé à ${STATUSES[eff.status]?.name || eff.status}.`, { target: t.uid }); continue; }
         const isCc = eff.status && STATUSES[eff.status]?.type === 'cc';
         let p = eff.chance ?? 100;
-        if (isCc && t.team !== owner.team) p += stat(owner, 'ccRate') - stat(t, 'ccRes');
+        if (isCc && t.team !== owner.team && !eff.forced) p += stat(owner, 'ccRate') - stat(t, 'ccRes');
         if (p < 100 && !roll(Math.max(0, p) / 100)) {
           if (isCc) L('info', `${who(t)} résiste à ${STATUSES[eff.status].name}.`, { target: t.uid });
           continue;
