@@ -1,0 +1,104 @@
+{
+ "name": "Anti-CC joueur",
+ "v": null,
+ "a": [
+  "sesshomaru",
+  "kakashi-kamui"
+ ],
+ "s": [
+  "madara-moon-eyes",
+  "uchiha-sarada"
+ ],
+ "mainType": "physical",
+ "nat": {
+  "sesshomaru": "earth",
+  "kakashi-kamui": "earth",
+  "madara-moon-eyes": "earth",
+  "uchiha-sarada": "earth"
+ },
+ "aw": {
+  "sesshomaru": 2
+ },
+ "eq": {
+  "main": {
+   "gear": [
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell",
+    "gear-flamvell"
+   ],
+   "acc": [
+    "acc-sand-burial",
+    "acc-sand-burial",
+    "acc-sand-burial",
+    "acc-sand-burial"
+   ]
+  },
+  "sesshomaru": {
+   "gear": [
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary",
+    "gear-legendary"
+   ],
+   "acc": [
+    "acc-arcane",
+    "acc-arcane",
+    "acc-izanami",
+    "acc-red"
+   ]
+  },
+  "kakashi-kamui": {
+   "gear": [
+    "gear-vylon",
+    "gear-vylon",
+    "gear-vylon",
+    "gear-vylon",
+    "gear-vylon",
+    "gear-vylon"
+   ],
+   "acc": [
+    "acc-izanami",
+    "acc-izanami",
+    "acc-izanami",
+    "acc-izanami"
+   ]
+  },
+  "madara-moon-eyes": {
+   "gear": [
+    "gear-izanami",
+    "gear-izanami",
+    "gear-izanami",
+    "gear-izanami",
+    "gear-izanami",
+    "gear-izanami"
+   ],
+   "acc": [
+    "acc-warlord",
+    "acc-defiance",
+    "acc-izanami",
+    "acc-red"
+   ]
+  },
+  "uchiha-sarada": {
+   "gear": [
+    "gear-infernity",
+    "gear-infernity",
+    "gear-infernity",
+    "gear-infernity",
+    "gear-infernity",
+    "gear-infernity"
+   ],
+   "acc": [
+    "acc-crystalys",
+    "acc-crystalys",
+    "acc-crystalys",
+    "acc-crystalys"
+   ]
+  }
+ }
+}
