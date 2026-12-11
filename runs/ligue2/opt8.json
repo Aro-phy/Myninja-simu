@@ -653,5 +653,115 @@
    "air": 40,
    "dr": 40
   }
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "xmas-rin",
+   "kamado-nezuko",
+   "natsu-dragneel"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "xmas-rin": "water",
+   "natsu-dragneel": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-gold",
+     "acc-gold",
+     "acc-gold",
+     "acc-gold"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki"
+    ]
+   },
+   "natsu-dragneel": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   }
+  },
+  "aw": {
+   "natsu-dragneel": 2
+  },
+  "name": "E3",
+  "optScore": 0.5803571428571429,
+  "type": "hybride",
+  "boost": {
+   "air": 40,
+   "dr": 40
+  }
  }
 ]
