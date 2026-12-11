@@ -303,5 +303,112 @@
   },
   "name": "S16",
   "optScore": 0.880952380952381
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "danzo-root-hokage": "earth",
+   "orochimaru-akatsuki": "fire",
+   "hidan-kakuzu": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-baryon",
+     "gear-baryon",
+     "gear-baryon",
+     "gear-baryon"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-gold",
+     "acc-gold",
+     "acc-gold",
+     "acc-gold"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will",
+     "gear-iron-will"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-warlord-r2"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-violet",
+     "acc-amenohoko",
+     "acc-violet",
+     "acc-butterfly"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "danzo-root-hokage": 1,
+   "orochimaru-akatsuki": 1,
+   "hidan-kakuzu": 1
+  },
+  "name": "E6",
+  "optScore": 0.8571428571428571
  }
 ]
