@@ -142,7 +142,7 @@ function makeUnit(member, team, index) {
   return {
     uid: `${team}-${index}`,
     team,
-    boost: member.boost || null, // bonus de type de formation (ligue finale) : { dr: 1, air: 0.6 } = +100 % / +60 % du total
+    boost: member.boost || null, // bonus de type de formation (ligue finale) : { dr: 100, air: 60 } = +100 / +60 points
     ninja: n,
     kit,
     name: member.label || n.name,
@@ -379,9 +379,9 @@ export function simulate(teamA, teamB, opts = {}) {
       addPassive(u, { stat: 'atk', value: NATURE_BOOST.atk, kind: 'talent', source: 'nature' });
     }
   }
-  // Bonus de type de formation (ligue finale, docs/METHODE.md) : +X % du taux de Dégâts / de l'Absorption totaux.
+  // Bonus de type de formation (ligue finale, docs/METHODE.md) : +X points de taux de Dégâts / d'Absorption.
   for (const u of units) for (const k of ['dr', 'air']) {
-    if (u.boost?.[k]) addPassive(u, { stat: k, value: modSum(u, k) * u.boost[k], kind: 'talent', source: 'type de formation' });
+    if (u.boost?.[k]) addPassive(u, { stat: k, value: u.boost[k], kind: 'talent', source: 'type de formation' });
   }
   for (const u of units) {
     u.maxHp = (u.stats.hp || 1) * (1 + modSum(u, 'hp') / 100);

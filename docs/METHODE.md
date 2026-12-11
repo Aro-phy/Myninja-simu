@@ -148,6 +148,6 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
 - Classement automatique (tools/meta/pipeline/classify.mjs) après l'optimisation des 32 : score = Absorption − Dégâts,
   résistance − taux de contrôle, rounds des victoires, part de dégâts indirects, moins la perte de victoires avec
   −5 % de vitesse ; > +0,5 écart-type = tank, < −0,5 = DPS, sinon hybride.
-- **Bonus en ligue finale (étapes 7 et 8)**, en % du total : DPS taux de Dégâts +100 % et vitesse +0,5 % ;
-  tank Absorption +60 % et défense +30 % ; hybride Absorption +40 % et Dégâts +40 %.
+- **Bonus en ligue finale (étapes 7 et 8)** : DPS taux de Dégâts **+100 points** et vitesse +0,5 % ;
+  tank Absorption **+60 points** et défense **+30 % de la stat actuelle** ; hybride Absorption et Dégâts **+40 points**.
 - Référence ajoutée : anti-CC du joueur (variante : main accessoires Sand Burial, Madara Moon Izanami), stuff fixe.

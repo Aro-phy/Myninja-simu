@@ -43,9 +43,9 @@ export function classify(list, refs, n = 6) {
   return list.map((g, i) => ({ name: g.name, type: zt[i] > 0.5 ? 'tank' : zt[i] < -0.5 ? 'dps' : 'hybride', score: +zt[i].toFixed(2), f: F[i] }));
 }
 
-// Bonus de la ligue finale selon le type (règle du joueur)
+// Bonus de la ligue finale selon le type (règle du joueur) : dr / air en points, def et speed en % de la stat actuelle
 export const TYPE_BOOST = {
-  dps: { dr: 1.0, speed: 0.005 },
-  tank: { air: 0.6, def: 0.3 },
-  hybride: { air: 0.4, dr: 0.4 },
+  dps: { dr: 100, speed: 0.005 },
+  tank: { air: 60, def: 0.3 },
+  hybride: { air: 40, dr: 40 },
 };
