@@ -120,3 +120,5 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 **Optimisation du stuff (sets mélangés autorisés)** : pour chaque ninja, chaque set complet (équipement ×6,
 accessoires ×8), puis chaque paire de cases d'équipement (3 paires) et chaque paire d'accessoires (4 paires) essaie
 les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord ×8. Le main essaie magique et physique.
+
+**Exécution cloud** : le conteneur s'éteint dès qu'aucune tâche de fond Claude ne tourne (un `nohup` seul ne suffit pas). Lancer le pipeline en `nohup` + une tâche Bash de fond (timeout max 2 h) qui boucle tant que `pipeline/run.mjs` tourne, et la relancer à chaque fin. L'avancement est poussé toutes les 2 formations ; la reprise se fait depuis runs/ligue.
