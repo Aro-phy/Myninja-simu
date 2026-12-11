@@ -56,3 +56,10 @@ Contre les autres finalistes : E4 40 %, E3 44 %, E11 67 %, S6 92 %, S1 68 %, S16
  7.  27.9 %  S16 : Hidan & Kakuzu (earth) + Perso principal (magique) + Awakened Mitsuki (thunder) + Orochimaru [Akatsuki] (fire) + Uchiha Madara (Moon's Eye) (earth)
  8.  20.6 %  S10 : Hidan & Kakuzu (earth) + Perso principal (physique) + Shodai Hokage (water) + Kamado Nezuko (thunder) + Orochimaru [Akatsuki] (fire)
 ```
+
+## Test joueur : Naruto 6 queues + Xmas Rin + T&S + Sesshomaru (2026-12-11)
+
+Main physique Butterfly ×6 / Crystalys ×8 ; Naruto (foudre) 4 Arcane + 2 Moonlit (ou 2 Amegakure), acc. Tarrasque ; Rin (foudre) Susano / Crystalys ;
+T&S (terre) Sakura / Warlord R1 ; Sesshomaru (terre) Moonlit, accessoires optimisés → **Radiance ×8**. 200 combats par duel contre les 8 finalistes :
+moyenne **75,4 %** (E4 50, E3 50, E14 68, E11 75, S6 92, S1 87, S16 92, S10 92). Moonlit ou Amegakure, éveil 1 ou 2 de Sesshomaru : pas de différence.
+Script : runs/ligue/test-naruto-rin-ts-sesho.mjs.
