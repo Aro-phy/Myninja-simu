@@ -327,5 +327,117 @@
    "dr": 100,
    "speed": 0.005
   }
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "naruto-six-tails-mode": "earth",
+   "xmas-rin": "thunder",
+   "hinata-soccer": "thunder"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-iron-will"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-devout",
+     "gear-devout",
+     "gear-devout",
+     "gear-devout",
+     "gear-devout",
+     "gear-devout"
+    ],
+    "acc": [
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque",
+     "acc-tarrasque"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys",
+     "gear-crystalys"
+    ],
+    "acc": [
+     "acc-ashura",
+     "acc-indora",
+     "acc-indora",
+     "acc-sarutobi"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 1
+  },
+  "name": "E7",
+  "optScore": 0.1875,
+  "type": "dps",
+  "boost": {
+   "dr": 100,
+   "speed": 0.005
+  }
  }
 ]
