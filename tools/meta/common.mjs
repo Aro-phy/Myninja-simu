@@ -68,7 +68,8 @@ export function toTeam(g, name = 'F', statScale = null) {
     if (g.boost.speed) m.stats.speed *= 1 + g.boost.speed;
     m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
   }
-  return { name, members };
+  // type de formation (tank / dps / hybride) : sert à la règle des 20 rounds tank contre DPS (engine.js)
+  return { name, members, type: g.type || null };
 }
 
 // En jeu, les joueurs concentrent leurs ressources : la vitesse sur le support de contrôle, l'attaque sur leur

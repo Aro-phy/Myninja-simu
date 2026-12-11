@@ -101,6 +101,8 @@ else {
 }
 const typeOf = Object.fromEntries(types.map((t) => [t.name, t.type]));
 const boosted = (g) => ({ ...g, type: typeOf[g.name], boost: TYPE_BOOST[typeOf[g.name]] });
+// le type sert dès l'étape 4 (règle des 20 rounds tank contre DPS) ; les bonus de stats seulement aux étapes 7 et 8
+opt32 = opt32.map((g) => ({ ...g, type: typeOf[g.name] }));
 
 // ---------- étape 4 : ligue à 32, 4 blocs de 8
 let L1;

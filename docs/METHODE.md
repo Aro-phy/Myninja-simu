@@ -148,6 +148,7 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
 - Classement automatique (tools/meta/pipeline/classify.mjs) après l'optimisation des 32 : score = Absorption − Dégâts,
   résistance − taux de contrôle, rounds des victoires, part de dégâts indirects, moins la perte de victoires avec
   −5 % de vitesse ; > +0,5 écart-type = tank, < −0,5 = DPS, sinon hybride.
+- **Tank contre DPS (règle du joueur, 2026-12-11)** : si le combat atteint la limite de 20 rounds, **le tank gagne, quels que soient les PV**. Dans les autres cas (hybride, ou même type), la limite se décide toujours aux PV restants. Le type est porté par la formation (`g.type` → `team.type`, engine.js) et utilisé dès l'étape 4 du pipeline (les bonus de stats restent aux étapes 7 et 8).
 - **Bonus en ligue finale (étapes 7 et 8)** : DPS taux de Dégâts **+100 points** et vitesse +0,5 % ;
   tank Absorption **+60 points** et défense **+30 % de la stat actuelle** ; hybride Absorption et Dégâts **+40 points**.
 - Référence ajoutée : anti-CC du joueur (variante : main accessoires Sand Burial, Madara Moon Izanami), stuff fixe.

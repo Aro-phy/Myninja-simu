@@ -864,10 +864,14 @@ export function simulate(teamA, teamB, opts = {}) {
   const timeout = winner == null && alive(0) && alive(1);
   if (timeout) {
     L('info', `Limite de ${rules.maxRounds} rounds atteinte. PV restants : ${teamNames[0]} ${fmt(hpLeft[0])}, ${teamNames[1]} ${fmt(hpLeft[1])}.`);
-    if (hpLeft[0] !== hpLeft[1]) winner = hpLeft[0] > hpLeft[1] ? 0 : 1;
+    // Règle du joueur : tank contre DPS, 20 rounds atteints → victoire au tank, quels que soient les PV.
+    const types = [teamA.type, teamB.type];
+    const tankVsDps = types.includes('tank') && types.includes('dps');
+    if (tankVsDps) { winner = types.indexOf('tank'); L('info', 'Tank contre DPS : la limite de rounds donne la victoire au tank.'); }
+    else if (hpLeft[0] !== hpLeft[1]) winner = hpLeft[0] > hpLeft[1] ? 0 : 1;
   }
   L('end', winner == null ? `Fin du combat après ${round} round(s) : égalité.`
-    : `🏆 ${teamNames[winner]} remporte le combat en ${round} round(s)${timeout ? ' aux PV restants' : ''} !`);
+    : `🏆 ${teamNames[winner]} remporte le combat en ${round} round(s)${timeout ? (teamA.type === 'tank' || teamB.type === 'tank') && [teamA.type, teamB.type].includes('dps') ? ' (tank tenu 20 rounds)' : ' aux PV restants' : ''} !`);
   return {
     winner,
     timeout,
