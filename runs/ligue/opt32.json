@@ -408,5 +408,308 @@
   },
   "name": "S4",
   "optScore": 0.8541666666666666
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "pain-d-ete",
+   "madara-moon-eyes"
+  ],
+  "nat": {
+   "hidan-kakuzu": "water",
+   "pain-d-ete": "wind",
+   "sesshomaru": "water",
+   "madara-moon-eyes": "earth"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-otsutsuki",
+     "gear-otsutsuki",
+     "gear-otsutsuki",
+     "gear-otsutsuki",
+     "gear-otsutsuki",
+     "gear-otsutsuki"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "pain-d-ete": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-red",
+     "gear-red",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   }
+  },
+  "name": "S5",
+  "optScore": 0.7083333333333334
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "premier-hokage"
+  ],
+  "s": [
+   "pain-d-ete"
+  ],
+  "nat": {
+   "hidan-kakuzu": "water",
+   "pain-d-ete": "wind",
+   "sesshomaru": "water",
+   "premier-hokage": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-yaksa",
+     "acc-defiance",
+     "acc-sand-burial"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   },
+   "pain-d-ete": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   }
+  },
+  "name": "S6",
+  "optScore": 0.8680555555555556
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru"
+  ],
+  "s": [
+   "pain-d-ete",
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "hidan-kakuzu": "water",
+   "pain-d-ete": "fire",
+   "orochimaru-akatsuki": "thunder",
+   "sesshomaru": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-senju",
+     "acc-senju"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "pain-d-ete": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sakura",
+     "acc-sand-burial",
+     "acc-moonlit"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   }
+  },
+  "name": "S7",
+  "optScore": 0.875
  }
 ]
