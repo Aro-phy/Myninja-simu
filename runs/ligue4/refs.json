@@ -1,0 +1,219 @@
+[
+ {
+  "name": "Dcane",
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "premier-hokage"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "uchiha-hikari"
+  ],
+  "nat": {
+   "hashirama-madara": "water",
+   "premier-hokage": "water",
+   "uchiha-sarada": "water",
+   "uchiha-hikari": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-yaksa",
+     "acc-yaksa",
+     "acc-yaksa",
+     "acc-yaksa"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-pain",
+     "acc-mekansm",
+     "acc-ashura",
+     "acc-moonlit"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-izanami",
+     "acc-guard",
+     "acc-kirigakure"
+    ]
+   },
+   "uchiha-hikari": {
+    "gear": [
+     "gear-cursed",
+     "gear-cursed",
+     "gear-cursed",
+     "gear-cursed",
+     "gear-cursed",
+     "gear-cursed"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   }
+  },
+  "aw": {
+   "hashirama-madara": 1,
+   "premier-hokage": 3,
+   "uchiha-sarada": 1,
+   "uchiha-hikari": 1
+  },
+  "opt": true,
+  "optScore": 0.7941176470588235
+ },
+ {
+  "name": "H&K + Hadès",
+  "v": "hidan-kakuzu",
+  "a": [
+   "hades",
+   "hashirama-madara"
+  ],
+  "s": [
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "hades": "fire",
+   "hashirama-madara": "wind",
+   "orochimaru-akatsuki": "thunder",
+   "hidan-kakuzu": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-yaksa",
+     "acc-violet",
+     "acc-guard"
+    ]
+   },
+   "hades": {
+    "gear": [
+     "gear-senju",
+     "gear-senju",
+     "gear-senju",
+     "gear-senju",
+     "gear-senju",
+     "gear-senju"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord-r5"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-flamvell",
+     "acc-izanami",
+     "acc-defiance"
+    ]
+   }
+  },
+  "aw": {
+   "hades": 1,
+   "hashirama-madara": 1,
+   "orochimaru-akatsuki": 1,
+   "hidan-kakuzu": 1
+  },
+  "opt": true,
+  "optScore": 0.892156862745098
+ }
+]
