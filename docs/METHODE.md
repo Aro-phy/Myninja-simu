@@ -72,7 +72,7 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 
 ## 4. Méthode de comparaison et de recherche
 
-- **Tout duel** : ±3 % de vitesse aléatoire sur l'adversaire à chaque combat, moitié des combats de chaque côté.
+- **Tout duel** : moitié des combats de chaque côté, **sans** variation de vitesse (l'ancien ±3 % est supprimé, voir § 7).
 - **Références** (`REF_DIR`) : formations types de vrais joueurs + nos formations. Une référence donnée sans stuff
   (composition seule) : natures via `bestNatures`, puis optimisation rapide du stuff (chaque ninja essaie chaque set
   d'équipement ×6 puis chaque set d'accessoires ×8, deux passages, main magique/physique testé).
