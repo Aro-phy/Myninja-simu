@@ -80,6 +80,52 @@ export function ninjaType(id, level) {
   return d >= t + 2 ? 'DPS' : t >= d + 2 ? 'tank' : 'hybride';
 }
 
+// Bonus de stats (+1 000 Agilité DPS, +10 000 PV tank) — condition propre, distincte du type de formation.
+// Type d'après les bonus de groupe des talents (alliés ou ennemis, sans les effets déclenchés), plus les bonus de
+// contrôle personnels du ninja (son propre taux ou sa propre résistance au contrôle) :
+// DPS = (taux de contrôle des alliés + ou résistance au contrôle ennemie −) + (attaque ou ignore défense des alliés +)
+//       + (Dégâts ou dégâts finaux des alliés +, ou Absorption ennemie −) ;
+// tank = (taux de contrôle ennemi − ou résistance au contrôle des alliés +) + (défenses des alliés + ou attaque ennemie −)
+//       + (Absorption des alliés + ou Dégâts ennemis −).
+// Un ninja qui a les trois groupes de l'un seulement est DPS ou tank ; les trois groupes des deux : « DPS et tank »
+// (il reçoit les deux bonus) ; sinon hybride.
+export function statBonusType(id) {
+  const n = byId[id];
+  const f = { cc: false, atk: false, dmg: false, tcc: false, tdef: false, tair: false };
+  for (const p of resolveKit(n).talents) {
+    if (p.on || !p.mods) continue;
+    // bonus de contrôle personnels (taux de contrôle, résistance au contrôle) : comptent aussi pour le critère contrôle
+    if (!p.to || p.to === 'self') {
+      for (const { stat, value } of p.mods) {
+        if (stat === 'ccRate' && value > 0) f.cc = true;
+        if (stat === 'ccRes' && value > 0) f.tcc = true;
+      }
+      continue;
+    }
+    const side = typeof p.to === 'object' ? p.to.side : null;
+    for (const { stat, value } of p.mods) {
+      if (side === 'ally' && value > 0) {
+        if (stat === 'ccRate') f.cc = true;
+        if (stat === 'ccRes') f.tcc = true;
+        if (stat === 'atk' || stat === 'ignoreDef') f.atk = true;
+        if (stat === 'dr' || stat === 'finalDmg') f.dmg = true;
+        if (stat === 'def') f.tdef = true;
+        if (stat === 'air') f.tair = true;
+      }
+      if (side === 'enemy' && value < 0) {
+        if (stat === 'air') f.dmg = true;
+        if (stat === 'ccRate') f.tcc = true;
+        if (stat === 'ccRes') f.cc = true;
+        if (stat === 'atk') f.tdef = true;
+        if (stat === 'dr') f.tair = true;
+      }
+    }
+  }
+  const dps = f.cc && f.atk && f.dmg, tank = f.tcc && f.tdef && f.tair;
+  return dps && tank ? 'DPS et tank' : dps ? 'DPS' : tank ? 'tank' : 'hybride';
+}
+
+
 // Stats de test d'un ninja (id, ou 'main' pour le personnage principal) avec son équipement.
 export function testStats(id, eq, mainType = 'physical', common = {}) {
   const role = id === 'main' ? 'assaulter' : byId[id].role;
@@ -90,7 +136,7 @@ export function testStats(id, eq, mainType = 'physical', common = {}) {
     const step = ageStep(id);
     for (const k of ['force', 'chakra', 'agility']) r[k] -= 500 * step;
     r.hp -= 5000 * step;
-    const type = ninjaType(id);
+    const type = statBonusType(id);
     if (type.includes('DPS')) r.agility += 1000;
     if (type.includes('tank')) r.hp += 10000;
   }

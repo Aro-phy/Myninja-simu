@@ -63,7 +63,12 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
   - critères tank : réduit le contrôle (taux ennemi − ou résistance alliée +) ; résistance à l'ignore défense ;
     absorption + ; défense + ; attaque ennemie − ; taux de dégâts ennemi − ; réduit les dommages ;
   - **DPS si critères DPS ≥ critères tank + 2, tank si l'inverse, sinon hybride.** Ex. Indra & Ashura 4-2 → DPS ;
-    Nezuko 4-5 → hybride. DPS → +1 000 Agilité ; tank → +10 000 PV ; hybride → rien.
+    Nezuko 4-5 → hybride.
+- **Bonus de stats** (`statBonusType`, condition inchangée, distincte du type ci-dessus) : +1 000 Agilité si le ninja a
+  les 3 groupes DPS (taux de contrôle allié + ou résistance au contrôle ennemie − ; attaque ou ignore défense alliée + ;
+  Dégâts / dégâts finaux alliés + ou Absorption ennemie −) ; +10 000 PV s'il a les 3 groupes tank (taux de contrôle
+  ennemi − ou résistance au contrôle alliée + ; défense alliée + ou attaque ennemie − ; Absorption alliée + ou Dégâts
+  ennemis −) ; les deux → les deux bonus. Les bonus de contrôle sur soi-même comptent ici.
 - **Type d'une formation** (même règle, sur ses ninjas avec leurs éveils ; le main ne compte pas) : DPS si nombre de
   ninjas DPS ≥ nombre de ninjas tank + 2, tank si l'inverse, sinon hybride. Ex. Kashin Baryon (Kashin, Sesho, Orochimaru
   tank, Nezuko hybride) → tank. **Plus jamais de type mesuré sur les combats** (l'ancien classement par z-scores classait
