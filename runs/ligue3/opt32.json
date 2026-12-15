@@ -1,0 +1,218 @@
+[
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "madara-moon-eyes"
+  ],
+  "nat": {
+   "sesshomaru": "thunder",
+   "danzo-root-hokage": "thunder",
+   "hidan-kakuzu": "fire",
+   "madara-moon-eyes": "thunder"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-amegakure",
+     "acc-amegakure",
+     "acc-amegakure",
+     "acc-amegakure"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-moonlit",
+     "acc-warlord",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "danzo-root-hokage": 1,
+   "orochimaru-akatsuki": 1,
+   "hidan-kakuzu": 1
+  },
+  "type": "tank",
+  "name": "F1",
+  "optScore": 1.0500000000000003
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "sesshomaru",
+   "danzo-root-hokage"
+  ],
+  "s": [
+   "orochimaru-akatsuki"
+  ],
+  "nat": {
+   "sesshomaru": "earth",
+   "danzo-root-hokage": "thunder",
+   "hidan-kakuzu": "fire",
+   "orochimaru-akatsuki": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura",
+     "gear-ashura"
+    ],
+    "acc": [
+     "acc-yaksa",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "orochimaru-akatsuki": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-moonlit",
+     "acc-warlord",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "danzo-root-hokage": 1,
+   "orochimaru-akatsuki": 1,
+   "hidan-kakuzu": 1
+  },
+  "type": "tank",
+  "name": "F2",
+  "optScore": 1.048263888888889
+ }
+]
