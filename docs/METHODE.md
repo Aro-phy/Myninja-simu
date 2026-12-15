@@ -54,7 +54,7 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
   - Chaque palier plus ancien : −500 Force/Chakra/Agilité et −5 000 PV.
   - Les ninjas sortis après `ANCHOR` ouvrent un nouveau palier : +500 (+5 000 PV) pour les 6 premiers, puis +1 000
     pour les 6 suivants, etc. Ex. Xmas Rin, seule dans son palier : 45 000 d'agilité de base (46 000 avec le +1 000 de
-    ninja DPS) ; les 5 prochains supports la rejoindront à 45 000, le 7e ouvrira le palier à 45 500.
+    support de contrôle) ; les 5 prochains supports la rejoindront à 45 000, le 7e ouvrira le palier à 45 500.
 - **Type d'un ninja** (`ninjaType` / `ninjaCriteria`, règle du joueur 2026-12-15) : on compte ses **critères** DPS et
   tank, chacun une fois, dans ses talents (éveils et effets déclenchés compris) donnés aux alliés ou infligés aux
   ennemis. Les PV, la vitesse et les bonus sur soi-même ne comptent pas.
@@ -64,11 +64,12 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
     absorption + ; défense + ; attaque ennemie − ; taux de dégâts ennemi − ; réduit les dommages ;
   - **DPS si critères DPS ≥ critères tank + 2, tank si l'inverse, sinon hybride.** Ex. Indra & Ashura 4-2 → DPS ;
     Nezuko 4-5 → hybride.
-- **Bonus de stats** (`statBonusType`, condition inchangée, distincte du type ci-dessus) : +1 000 Agilité si le ninja a
-  les 3 groupes DPS (taux de contrôle allié + ou résistance au contrôle ennemie − ; attaque ou ignore défense alliée + ;
-  Dégâts / dégâts finaux alliés + ou Absorption ennemie −) ; +10 000 PV s'il a les 3 groupes tank (taux de contrôle
-  ennemi − ou résistance au contrôle alliée + ; défense alliée + ou attaque ennemie − ; Absorption alliée + ou Dégâts
-  ennemis −) ; les deux → les deux bonus. Les bonus de contrôle sur soi-même comptent ici.
+- **Bonus de stats** (`statBonus`, règle du joueur 2026-12-15, types = règle des critères ci-dessus) :
+  - **+10 000 PV** : ninja tank ;
+  - **+1 000 Agilité : seulement les supports de contrôle** (critère double : support **et** contrôle) — support DPS
+    dont la spéciale pose au moins un contrôle sur les ennemis, ou support tank / hybride dont la spéciale pose au
+    moins **2 contrôles différents**. Aucun attaquant ni avant-garde ne l'a. Contrôle = statut de type `cc` dans
+    `statuses.js` (Freeze, Seal, Curse Fixation, Poisonous Wind…).
 - **Type d'une formation** (même règle, sur ses ninjas avec leurs éveils ; le main ne compte pas) : DPS si nombre de
   ninjas DPS ≥ nombre de ninjas tank + 2, tank si l'inverse, sinon hybride. Ex. Kashin Baryon (Kashin, Sesho, Orochimaru
   tank, Nezuko hybride) → tank. **Plus jamais de type mesuré sur les combats** (l'ancien classement par z-scores classait
