@@ -1075,5 +1075,211 @@
   "type": "tank",
   "name": "F10",
   "optScore": 0.817013888888889
+ },
+ {
+  "v": null,
+  "a": [
+   "7-tails-fuu",
+   "hashirama-madara"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "7-tails-fuu": "water",
+   "uchiha-sarada": "water",
+   "hashirama-madara": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "7-tails-fuu": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-butterfly",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   }
+  },
+  "type": "hybride",
+  "name": "F11",
+  "optScore": 0.8041666666666668
+ },
+ {
+  "v": null,
+  "a": [
+   "danzo-root-hokage",
+   "gai-porte-de-la-mort"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "fire",
+   "danzo-root-hokage": "fire",
+   "legende-madara": "fire",
+   "gai-porte-de-la-mort": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang",
+     "gear-yin-yang"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-guard",
+     "acc-sand-burial"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-reanimated",
+     "acc-devout",
+     "acc-reanimated",
+     "acc-reanimated"
+    ]
+   }
+  },
+  "type": "dps",
+  "name": "F12",
+  "optScore": 0.6822916666666667
  }
 ]
