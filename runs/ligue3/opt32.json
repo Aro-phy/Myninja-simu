@@ -1281,5 +1281,217 @@
   "type": "dps",
   "name": "F12",
   "optScore": 0.6822916666666667
+ },
+ {
+  "v": null,
+  "a": [
+   "premier-hokage",
+   "sesshomaru"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "premier-hokage": "water",
+   "sesshomaru": "water",
+   "uchiha-sarada": "water",
+   "kamado-nezuko": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green",
+     "gear-green"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-guren",
+     "acc-sand-burial",
+     "acc-mekansm"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-defiance"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "aw": {
+   "premier-hokage": 1,
+   "sesshomaru": 2,
+   "uchiha-sarada": 1,
+   "kamado-nezuko": 1
+  },
+  "type": "tank",
+  "name": "F13",
+  "optScore": 0.8642361111111112
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "madara-moon-eyes",
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "madara-moon-eyes": "water",
+   "kamado-nezuko": "water",
+   "awaken-mitsuki": "water",
+   "hashirama-madara": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-senju",
+     "acc-senju",
+     "acc-senju",
+     "acc-senju"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-green",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   },
+   "madara-moon-eyes": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-izanami",
+     "acc-moonlit"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-butterfly",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   }
+  },
+  "type": "hybride",
+  "name": "F14",
+  "optScore": 0.8163194444444446
  }
 ]
