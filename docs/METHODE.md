@@ -40,8 +40,10 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 
   | Poste | Force | Chakra | Agilité | PV |
   |---|---|---|---|---|
-  | Support | 22 000 | 44 000 | 44 500 | 440 000 |
-  | Attaquant (et main) | 46 000 | 22 500 | 43 500 | 430 000 |
+  | Support | 22 000 | 44 000 | 44 500 | 430 000 |
+  | Attaquant (et main) | 46 000 | 22 500 | 43 500 | 440 000 |
+
+  PV support / attaquant échangés le 2026-12-15 (règle du joueur) ; main = attaquant / 3, soit 146 667 PV.
   | Avant-garde | 46 000 | 22 500 | 43 500 | 460 000 |
 
   Ex. Shikamaru (support récent, DPS) : Chakra 44 000, Agilité 45 500 (44 500 + 1 000).
@@ -65,7 +67,7 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 ;
   le ninja à la plus forte attaque +5 % attaque et +5 Dégâts, les autres −5 % et −5.
 - **Main : stats de base = celles d'un ninja (attaquant) / 3** (règle du joueur, 2026-12-11) : Force 15 333,
-  Chakra 7 500, Agilité 14 500, PV 143 333 ; le stuff s'ajoute normalement. Tous les résultats calculés avant
+  Chakra 7 500, Agilité 14 500, PV 146 667 ; le stuff s'ajoute normalement. Tous les résultats calculés avant
   (pipeline ligue du 2026-12-11 compris) donnaient au main 3× trop de stats de base.
 - Les fichiers de formation importés comme références gardent ninjas, natures, éveils et stuff, **pas leurs stats** :
   ils reçoivent les mêmes stats de test que tout le monde. Leur stuff doit donc être optimisé avant de les comparer.
@@ -154,3 +156,12 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
 - **Bonus en ligue finale (étapes 7 et 8)** : DPS taux de Dégâts **+100 points** et vitesse +0,5 % ;
   tank Absorption **+60 points** et défense **+30 % de la stat actuelle** ; hybride Absorption et Dégâts **+40 points**.
 - Référence ajoutée : anti-CC du joueur (variante : main accessoires Sand Burial, Madara Moon Izanami), stuff fixe.
+
+## 9. Sélection et pré-optimisation (règles du joueur, 2026-12-15)
+
+- **Seuil de sélection pour le tournoi** : une formation doit gagner **au moins 80 % contre chacune des références**.
+  La moyenne ne suffit pas : 90 % de moyenne mais 20 % contre une seule référence = non sélectionnable, même si elle
+  a la meilleure moyenne.
+- **Pré-optimisation du stuff pendant les affrontements contre les références** : plutôt que beaucoup de combats avec
+  un stuff figé (ex. 100 par référence), moins de combats (ex. 30) mais le stuff du candidat est d'abord pré-optimisé
+  contre les références.

@@ -22,8 +22,8 @@ export const RELEASES = ['premier-hokage', 'boruto', 'neji-ying-yang', 'uzumaki-
   'orochimaru-akatsuki', 'sasuke-taka', 'hidan-kakuzu', 'sesshomaru', 'xmas-rin'];
 
 const BASE_RAW = {
-  supporter: { force: 22000, chakra: 44000, agility: 44500, hp: 440000 }, // PV = Chakra × 10
-  assaulter: { force: 46000, chakra: 22500, agility: 43500, hp: 430000 },
+  supporter: { force: 22000, chakra: 44000, agility: 44500, hp: 430000 }, // PV échangés avec l'attaquant (règle du joueur, 2026-12-15)
+  assaulter: { force: 46000, chakra: 22500, agility: 43500, hp: 440000 },
   vanguard: { force: 46000, chakra: 22500, agility: 43500, hp: 460000 },
 };
 
