@@ -64,3 +64,13 @@ export const TYPE_BOOST = {
   tank: { air: 60, def: 0.3 },
   hybride: { air: 40, dr: 40 },
 };
+
+// Type d'une formation d'après les types de ses ninjas (règle du joueur, 2026-12-15) : écart d'au moins 2 entre le
+// nombre de ninjas DPS et de ninjas tank, sinon hybride. Le perso principal ne compte pas.
+import { ninjaType } from '../ninja-stats.mjs';
+export function teamType(g) {
+  const ids = [g.v, ...(g.a || []), ...(g.s || [])].filter(Boolean);
+  const ty = ids.map((id) => ninjaType(id, g.aw?.[id]));
+  const d = ty.filter((x) => x === 'DPS').length, t = ty.filter((x) => x === 'tank').length;
+  return d >= t + 2 ? 'dps' : t >= d + 2 ? 'tank' : 'hybride';
+}

@@ -42,48 +42,42 @@ export function ageStep(id) {
   return i <= a ? Math.floor((a - i) / 6) : -(Math.floor((i - a - 1) / 6) + 1);
 }
 
-// Type d'après les bonus de groupe des talents (alliés ou ennemis, sans les effets déclenchés), plus les bonus de
-// contrôle personnels du ninja (son propre taux ou sa propre résistance au contrôle) :
-// DPS = (taux de contrôle des alliés + ou résistance au contrôle ennemie −) + (attaque ou ignore défense des alliés +)
-//       + (Dégâts ou dégâts finaux des alliés +, ou Absorption ennemie −) ;
-// tank = (taux de contrôle ennemi − ou résistance au contrôle des alliés +) + (défenses des alliés + ou attaque ennemie −)
-//       + (Absorption des alliés + ou Dégâts ennemis −).
-// Un ninja qui a les trois groupes de l'un seulement est DPS ou tank ; les trois groupes des deux : « DPS et tank »
-// (il reçoit les deux bonus) ; sinon hybride.
-export function ninjaType(id) {
-  const n = byId[id];
-  const f = { cc: false, atk: false, dmg: false, tcc: false, tdef: false, tair: false };
-  for (const p of resolveKit(n).talents) {
-    if (p.on || !p.mods) continue;
-    // bonus de contrôle personnels (taux de contrôle, résistance au contrôle) : comptent aussi pour le critère contrôle
-    if (!p.to || p.to === 'self') {
-      for (const { stat, value } of p.mods) {
-        if (stat === 'ccRate' && value > 0) f.cc = true;
-        if (stat === 'ccRes' && value > 0) f.tcc = true;
-      }
-      continue;
-    }
+// Type d'un ninja (règle du joueur, 2026-12-15) : on compte ses critères DPS et ses critères tank, chacun une seule
+// fois, dans ses talents (éveils compris, effets déclenchés compris) donnés aux alliés ou infligés aux ennemis.
+// DPS si critères DPS ≥ critères tank + 2, tank si l'inverse, sinon hybride. Ex. Indra & Ashura 4-2 → DPS,
+// Nezuko 4-5 → hybride. Les PV, la vitesse et les bonus sur soi-même ne comptent pas.
+const CRIT = {
+  dps: {
+    'attaque': (s, st, v) => s === 'ally' && v > 0 && ['atk', 'sAtk', 'matk'].includes(st),
+    'ignore défense': (s, st, v) => s === 'ally' && v > 0 && st === 'ignoreDef',
+    'contrôle': (s, st, v) => (s === 'ally' && v > 0 && st === 'ccRate') || (s === 'enemy' && v < 0 && st === 'ccRes'),
+    'taux de dégâts': (s, st, v) => s === 'ally' && v > 0 && st === 'dr',
+    'dégâts finaux': (s, st, v) => (s === 'ally' && v > 0 && st === 'finalDmg') || (s === 'enemy' && v < 0 && st === 'finalReduction'),
+    'défense ennemie −': (s, st, v) => s === 'enemy' && v < 0 && ['def', 'pdef', 'mdef'].includes(st),
+    'absorption ennemie −': (s, st, v) => s === 'enemy' && v < 0 && st === 'air',
+  },
+  tank: {
+    'réduit le contrôle': (s, st, v) => (s === 'enemy' && v < 0 && st === 'ccRate') || (s === 'ally' && v > 0 && st === 'ccRes'),
+    'résistance ignore défense': (s, st, v) => s === 'ally' && v > 0 && st === 'immuneIgnoreDef',
+    'absorption': (s, st, v) => s === 'ally' && v > 0 && st === 'air',
+    'défense': (s, st, v) => s === 'ally' && v > 0 && ['def', 'pdef', 'mdef', 'pdefShield', 'mdefShield'].includes(st),
+    'réduit l\'attaque': (s, st, v) => s === 'enemy' && v < 0 && st === 'atk',
+    'réduit le taux de dégâts': (s, st, v) => s === 'enemy' && v < 0 && st === 'dr',
+    'réduit les dommages': (s, st, v) => (s === 'ally' && v > 0 && st === 'finalReduction') || (s === 'enemy' && v < 0 && st === 'finalDmg'),
+  },
+};
+export function ninjaCriteria(id, level) {
+  const out = { dps: new Set(), tank: new Set() };
+  for (const p of resolveKit(byId[id], level).talents) {
+    if (!p.mods || !p.to || p.to === 'self') continue;
     const side = typeof p.to === 'object' ? p.to.side : null;
-    for (const { stat, value } of p.mods) {
-      if (side === 'ally' && value > 0) {
-        if (stat === 'ccRate') f.cc = true;
-        if (stat === 'ccRes') f.tcc = true;
-        if (stat === 'atk' || stat === 'ignoreDef') f.atk = true;
-        if (stat === 'dr' || stat === 'finalDmg') f.dmg = true;
-        if (stat === 'def') f.tdef = true;
-        if (stat === 'air') f.tair = true;
-      }
-      if (side === 'enemy' && value < 0) {
-        if (stat === 'air') f.dmg = true;
-        if (stat === 'ccRate') f.tcc = true;
-        if (stat === 'ccRes') f.cc = true;
-        if (stat === 'atk') f.tdef = true;
-        if (stat === 'dr') f.tair = true;
-      }
-    }
+    for (const { stat, value } of p.mods) for (const k of ['dps', 'tank']) for (const [name, f] of Object.entries(CRIT[k])) if (f(side, stat, value)) out[k].add(name);
   }
-  const dps = f.cc && f.atk && f.dmg, tank = f.tcc && f.tdef && f.tair;
-  return dps && tank ? 'DPS et tank' : dps ? 'DPS' : tank ? 'tank' : 'hybride';
+  return { dps: [...out.dps], tank: [...out.tank] };
+}
+export function ninjaType(id, level) {
+  const c = ninjaCriteria(id, level), d = c.dps.length, t = c.tank.length;
+  return d >= t + 2 ? 'DPS' : t >= d + 2 ? 'tank' : 'hybride';
 }
 
 // Stats de test d'un ninja (id, ou 'main' pour le personnage principal) avec son équipement.
