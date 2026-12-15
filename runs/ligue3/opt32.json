@@ -2347,5 +2347,209 @@
   "type": "dps",
   "name": "F22",
   "optScore": 0.54375
+ },
+ {
+  "v": "hidan-kakuzu",
+  "a": [
+   "hotaru",
+   "eveil-de-kawaki"
+  ],
+  "s": [
+   "reanimated-hidan"
+  ],
+  "nat": {
+   "hidan-kakuzu": "earth",
+   "hotaru": "water",
+   "eveil-de-kawaki": "wind",
+   "reanimated-hidan": "wind"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "hidan-kakuzu": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-senju",
+     "acc-izanami",
+     "acc-amegakure"
+    ]
+   },
+   "hotaru": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-sand-burial"
+    ]
+   },
+   "eveil-de-kawaki": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-butterfly",
+     "acc-sand-burial",
+     "acc-butterfly",
+     "acc-butterfly"
+    ]
+   },
+   "reanimated-hidan": {
+    "gear": [
+     "gear-oblivion",
+     "gear-oblivion",
+     "gear-red",
+     "gear-red",
+     "gear-red",
+     "gear-red"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   }
+  },
+  "type": "tank",
+  "name": "F23",
+  "optScore": 0.6996527777777777
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "reanimated-deidara"
+  ],
+  "s": [
+   "reanimated-hidan",
+   "utakata"
+  ],
+  "nat": {
+   "hinata-soccer": "thunder",
+   "reanimated-deidara": "thunder",
+   "reanimated-hidan": "earth",
+   "utakata": "wind"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki",
+     "gear-uzumaki"
+    ],
+    "acc": [
+     "acc-iron-will",
+     "acc-moonlit",
+     "acc-black-feather",
+     "acc-moonlit"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-guard",
+     "acc-reanimated",
+     "acc-warlord"
+    ]
+   },
+   "reanimated-deidara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-susano",
+     "gear-susano",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-amegakure",
+     "acc-amegakure",
+     "acc-amegakure",
+     "acc-amegakure"
+    ]
+   },
+   "reanimated-hidan": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-amegakure",
+     "acc-moonlit",
+     "acc-sand-burial"
+    ]
+   },
+   "utakata": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-izanami",
+     "acc-yin-yang"
+    ]
+   }
+  },
+  "type": "tank",
+  "name": "F24",
+  "optScore": 0.3725694444444444
  }
 ]
