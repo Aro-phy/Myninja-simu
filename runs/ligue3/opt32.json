@@ -2244,5 +2244,108 @@
   "type": "tank",
   "name": "F21",
   "optScore": 0.838888888888889
+ },
+ {
+  "v": null,
+  "a": [
+   "kusanagi-kyo",
+   "hayate-yugao"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "mitarashi-anko"
+  ],
+  "nat": {
+   "uchiha-sarada": "water",
+   "mitarashi-anko": "water",
+   "kusanagi-kyo": "water",
+   "hayate-yugao": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard",
+     "gear-guard"
+    ],
+    "acc": [
+     "acc-sarutobi",
+     "acc-sarutobi",
+     "acc-sarutobi",
+     "acc-sarutobi"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord"
+    ],
+    "acc": [
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki",
+     "acc-akatsuki"
+    ]
+   },
+   "hayate-yugao": {
+    "gear": [
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-tarrasque",
+     "gear-oblivion",
+     "gear-oblivion"
+    ],
+    "acc": [
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "mitarashi-anko": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "type": "dps",
+  "name": "F22",
+  "optScore": 0.54375
  }
 ]
