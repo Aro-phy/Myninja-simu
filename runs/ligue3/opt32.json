@@ -2136,5 +2136,113 @@
   "type": "tank",
   "name": "F20",
   "optScore": 0.7829861111111112
+ },
+ {
+  "v": "warrior-sakura",
+  "a": [
+   "hashirama-madara"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "hashirama-madara": "water",
+   "kamado-nezuko": "water",
+   "uchiha-sarada": "water",
+   "warrior-sakura": "water"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-butterfly",
+     "acc-guren"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-warlord-r2",
+     "acc-baryon"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   },
+   "warrior-sakura": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon",
+     "acc-baryon"
+    ]
+   }
+  },
+  "aw": {
+   "hashirama-madara": 1,
+   "kamado-nezuko": 1,
+   "uchiha-sarada": 1,
+   "warrior-sakura": 1
+  },
+  "type": "tank",
+  "name": "F21",
+  "optScore": 0.838888888888889
  }
 ]
