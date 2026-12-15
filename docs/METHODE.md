@@ -124,6 +124,8 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
 
 **Exécution cloud** : le conteneur s'éteint dès qu'aucune tâche de fond Claude ne tourne (un `nohup` seul ne suffit pas). Lancer le pipeline en `nohup` + une tâche Bash de fond (timeout max 2 h) qui boucle tant que `pipeline/run.mjs` tourne, et la relancer à chaque fin. L'avancement est poussé toutes les 2 formations ; la reprise se fait depuis runs/ligue.
 
+- **Éveils (règle du joueur, 2026-12-15)** : un ninja qui a plusieurs éveils doit être testé avec **chacun** d'eux, aussi dans l'optimisation du stuff (pas seulement par mutation dans la recherche génétique) : l'éveil change le rôle du ninja (ex. Sesho éveil 1 = dégâts de pénétration, éveil 2 = soins et réduction de dégâts).
+
 ## 7. Contrôles, vitesse, stats d'équipement (règles du joueur, 2026-12-11)
 
 - **Contrôle** : chance de poser = chance de la compétence + taux de contrôle du lanceur − résistance au contrôle
