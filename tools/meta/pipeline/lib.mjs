@@ -3,7 +3,10 @@
 import { Worker } from 'node:worker_threads';
 import { GEAR_SETS, ACCESSORY_SETS, equipmentEntries, slotsToChoice } from '../../../equipment.js';
 import { simulate, mulberry32 } from '../../../engine.js';
-import { toTeam, RULES, key } from '../common.mjs';
+import { toTeam, RULES, key, byId } from '../common.mjs';
+import { talentAwakenings } from '../../../engine.js';
+// nombre d'éveils au choix (éveils exclusifs : l'éveil 2 remplace l'éveil 1), 0 si rien à choisir
+export const AW_CHOICE = (id) => (id && byId[id] && talentAwakenings(byId[id]).some((a) => a.replacePrevious) ? talentAwakenings(byId[id]).length : 0);
 
 const W = Number(process.env.WORKERS || 4);
 let workers = null, jid = 0, rr = 0; const pend = new Map();
@@ -15,11 +18,18 @@ function pool() {
 }
 export const stopWorkers = () => workers && Promise.all(workers.map((w) => w.terminate()));
 // taux de victoire de cand contre chaque formation de opps (n combats chacun)
-export const rates = (cand, opps, n, seed, metric) => new Promise((res, rej) => {
-  const ws = pool(); const id = jid++; pend.set(id, { res, rej }); ws[rr++ % ws.length].postMessage({ id, cand, pool: opps, n, seed, metric });
+export const rates = (cand, opps, n, seed, metric, job) => new Promise((res, rej) => {
+  const ws = pool(); const id = jid++; pend.set(id, { res, rej }); ws[rr++ % ws.length].postMessage({ id, cand, pool: opps, n, seed, metric, job });
 });
+// caractéristiques de classement (tank / DPS / hybride) d'une formation contre les références, calculées dans un worker
+export const featuresOf = (cand, refs, n = 2) => rates(cand, refs, n, 0, null, 'features');
+// Note de sélection (règle du joueur : au moins 80 % contre CHAQUE référence) : chaque référence compte jusqu'à 80 %,
+// la moyenne brute ne sert qu'à départager. Maximum 0,8 + 0,25 = 1,05 quand tout est gagné.
+export const SEUIL = 0.8;
+export const fitness = (r) => mean(r.map((x) => Math.min(x, SEUIL))) + 0.25 * mean(r);
+export const minOf = (r) => Math.min(...r);
 const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
-export const score = (cand, opps, n, seed, metric) => rates(cand, opps, n, seed, metric).then(mean);
+export const score = (cand, opps, n, seed, metric, agg = mean) => rates(cand, opps, n, seed, metric).then(agg);
 
 // sets qui ont un effet en combat (les autres ne changent que des stats d'écran déjà couvertes)
 const PLAIN = ['hp', 'atk', 'patk', 'matk', 'def', 'pdef', 'mdef', 'dr', 'air', 'hit', 'dodge', 'crit', 'antiCrit', 'sAtk', 'block', 'punch', 'extraTurn', 'aid', 'speed'];
@@ -45,14 +55,14 @@ export const stripEq = (g) => ({ ...structuredClone(g), eq: {} });
 // 1) sets complets : chaque set ×6 en équipement, chaque set ×8 en accessoires ;
 // 2) paires : chaque paire de cases d'équipement (3) et chaque paire d'accessoires (4) essaie les TOP meilleurs sets de 1).
 // Un changement est gardé s'il gagne plus de EPS. Le main essaie aussi magique / physique.
-export async function optimize(g0, opps, { n = 8, passes = 1, seed = 4242, top = 8, eps = 0.002, log = null, metric } = {}) {
+export async function optimize(g0, opps, { n = 8, passes = 1, seed = 4242, top = 8, eps = 0.002, log = null, metric, agg } = {}) {
   const g = normEq(structuredClone(g0));
   // ninja sans stuff : départ Pain ×6 / Warlord ×8 (sinon, contre des adversaires équipés, tout est à 0 % et rien ne bouge)
   for (const id of ninjas(g)) {
     if (g.eq[id].gear.every((x) => !x)) g.eq[id].gear = Array(6).fill('gear-pain');
     if (g.eq[id].acc.every((x) => !x)) g.eq[id].acc = Array(4).fill('acc-warlord');
   }
-  const ev = (c) => score(c, opps, n, seed, metric);
+  const ev = (c) => score(c, opps, n, seed, metric, agg);
   let best = await ev(g);
   const start = best;
   const tryAll = async (variants) => {
@@ -65,6 +75,10 @@ export async function optimize(g0, opps, { n = 8, passes = 1, seed = 4242, top =
       if (t[0].s > best + eps) { Object.assign(g, t[0].c); best = t[0].s; }
     }
     for (const id of ninjas(g)) {
+      if (AW_CHOICE(id) > 1) { // règle du joueur : chaque éveil est testé
+        const t = await tryAll(Array.from({ length: AW_CHOICE(id) }, (_, k) => { const c = structuredClone(g); c.aw = { ...(c.aw || {}), [id]: k + 1 }; return c; }));
+        if (t[0].s > best + eps) { g.aw = t[0].c.aw; best = t[0].s; }
+      }
       const withGear = (gear) => { const c = structuredClone(g); c.eq[id].gear = gear; return c; };
       const withAcc = (acc) => { const c = structuredClone(g); c.eq[id].acc = acc; return c; };
       const tg = await tryAll(GEAR.map((s) => withGear(Array(6).fill(s))));

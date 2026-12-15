@@ -1,9 +1,11 @@
 import { parentPort } from 'node:worker_threads';
 import { simulate, mulberry32 } from '../../../engine.js';
 import { toTeam, RULES } from '../common.mjs';
+import { features } from './classify.mjs';
 const RULES_MAX = 20;
-parentPort.on('message', ({ id, cand, pool, n, seed, metric }) => {
-  try { const A = toTeam(cand, 'A');
+parentPort.on('message', ({ id, cand, pool, n, seed, metric, job }) => {
+  try {
+    if (job === 'features') { parentPort.postMessage({ id, rates: features(cand, pool, n) }); return; } const A = toTeam(cand, 'A');
     const rates = pool.map((p, j) => { const B0 = toTeam(p, 'B'); let w = 0;
       for (let i = 0; i < n; i++) { const s = seed + j * 1000 + i, jit = 0;
         const B = { ...B0, members: B0.members.map((m) => ({ ...m, stats: { ...m.stats, speed: m.stats.speed * (1 + jit) } })) };

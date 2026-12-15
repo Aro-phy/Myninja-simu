@@ -3,14 +3,17 @@
 // L'état est sauvegardé à chaque génération (reprise automatique).
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { POOL, NATURE_LIST, GEAR_IDS, ACC_IDS, key, describe, byId } from '../common.mjs';
-import { talentAwakenings } from '../../../engine.js';
-import { rates, stripEq, core } from './lib.mjs';
-const AW_CHOICE = (id) => (id && byId[id] && talentAwakenings(byId[id]).some((a) => a.replacePrevious) ? talentAwakenings(byId[id]).length : 0);
+import { rates, stripEq, core, AW_CHOICE, fitness, minOf, featuresOf } from './lib.mjs';
+import { typeOfFeatures } from './classify.mjs';
 let seed = 12345, NOEQ = false;
 const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
 const pick = (arr) => arr[Math.floor(rnd() * arr.length)];
 
-const randomEq = () => ({ gear: pick(GEAR_IDS), acc: rnd() < 0.5 ? Array(4).fill(pick(ACC_IDS)) : [pick(ACC_IDS), pick(ACC_IDS), pick(ACC_IDS), pick(ACC_IDS)] });
+// GOOD : sets les plus portés par les références (rempli par searchPre) ; un stuff tiré au hasard parmi tous les sets
+// perd tout contre des références équipées, il n'y a alors plus rien pour guider la recherche.
+let GOOD = null;
+const pg = () => (GOOD && rnd() < 0.75 ? pick(GOOD.gear) : pick(GEAR_IDS)), pa = () => (GOOD && rnd() < 0.75 ? pick(GOOD.acc) : pick(ACC_IDS));
+const randomEq = () => ({ gear: pg(), acc: rnd() < 0.5 ? Array(4).fill(pa()) : [pa(), pa(), pa(), pa()] });
 // formation au hasard : 4 ninjas en plus du personnage principal
 function randomGenome() {
   for (;;) {
@@ -117,6 +120,70 @@ export async function search({ refs, out, gens = 60, popSize = 64, n = 10, noeq 
     while (next.length < popSize) { const child = rnd() < 0.15 ? randomGenome() : mutate(rnd() < 0.3 ? mutate(pick(elite)) : pick(elite)); if (!seen.has(key(child))) { seen.add(key(child)); next.push(child); } }
     pop = next;
     writeFileSync(out, JSON.stringify({ gen, pop, scored }, null, 1));
+    onGen?.(gen);
+  }
+  return JSON.parse(readFileSync(out, 'utf8')).scored;
+}
+
+// Mutation du stuff seul (ou d'un éveil) : sert à la pré-optimisation.
+function mutateStuff(g0) {
+  const g = clone(g0);
+  const ids = [g.v, ...g.a, ...g.s].filter(Boolean);
+  const awc = ids.filter((id) => AW_CHOICE(id));
+  if (awc.length && rnd() < 0.15) { const id = pick(awc); g.aw = { ...(g.aw || {}) }; g.aw[id] = 1 + Math.floor(rnd() * AW_CHOICE(id)); return g; }
+  if (rnd() < 0.08) { g.mainType = g.mainType === 'magic' ? 'physical' : 'magic'; return g; }
+  const id = pick(['main', ...ids]);
+  const e = g.eq[id] || (g.eq[id] = randomEq());
+  const q = rnd();
+  if (q < 0.3) e.gear = pg();
+  else if (q < 0.42) { const a = pg(), b = pg(); e.gear = [a, a, b, b, a, a]; }
+  else if (q < 0.85) { e.acc = Array.isArray(e.acc) ? [...e.acc] : Array(4).fill(e.acc); e.acc[Math.floor(rnd() * 4)] = pa(); }
+  else e.acc = Array(4).fill(pa());
+  return g;
+}
+
+// Recherche avec pré-optimisation du stuff (règle du joueur, METHODE § 9) : chaque nouvelle formation essaie
+// `variants` changements de stuff (ou d'éveil), jugés sur `nPre` combats par référence ; le meilleur est gardé et
+// transmis aux descendants. Puis classement tank / DPS / hybride (échelle des références, pour la règle des 20 rounds)
+// et note finale sur `n` combats par référence : fitness = chaque référence comptée jusqu'à 80 %, + 0,25 × moyenne.
+// Les élites gardent leur note (pas de réévaluation).
+export async function searchPre({ refs, scale, out, gens = 50, popSize = 64, n = 30, nPre = 4, variants = 8, log = console.log, rngSeed = 12345, onGen = null }) {
+  NOEQ = false; seed = rngSeed;
+  const freq = (kind) => { const c = {}; for (const r of refs) for (const e of Object.values(r.eq || {})) for (const x of [].concat(e[kind] || [])) if (x) c[x] = (c[x] || 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 10).map((x) => x[0]); };
+  GOOD = { gear: freq('gear'), acc: freq('acc') };
+  let pop, gen0 = 1, scored = [], cache = {};
+  if (existsSync(out)) { const st = JSON.parse(readFileSync(out, 'utf8')); pop = st.pop; gen0 = st.gen + 1; scored = st.scored || []; cache = st.cache || {}; seed += gen0 * 7919; log(`reprise génération ${gen0}`); }
+  else {
+    // départ : les références elles-mêmes (compositions et stuff), puis des formations au hasard
+    pop = refs.map(({ name, opt, optScore, type, ref, ...g }) => clone(g)); const seen = new Set(pop.map(key));
+    while (pop.length < popSize) { const c = randomGenome(); if (!seen.has(key(c))) { seen.add(key(c)); pop.push(c); } }
+  }
+  const evalOne = async (g0, gen, i) => {
+    let g = clone(g0); if (g0.type) g.type = g0.type;
+    const fit = async (c, nn, sd) => fitness(await rates(c, refs, nn, sd));
+    let best = await fit(g, nPre, gen * 100000 + i * 97);
+    const tries = Array.from({ length: variants }, () => { const c = mutateStuff(rnd() < 0.3 ? mutateStuff(g) : g); if (g.type) c.type = g.type; return c; });
+    const ts = await Promise.all(tries.map((c, k) => fit(c, nPre, gen * 100000 + i * 97)));
+    ts.forEach((v, k) => { if (v > best) { best = v; g = tries[k]; } });
+    const t = typeOfFeatures(await featuresOf(g, refs, 2), scale);
+    g.type = t.type;
+    const r = await rates(g, refs, n, gen * 100000 + i * 7 + 50000);
+    return { g, r, s: fitness(r), min: minOf(r) };
+  };
+  const t0 = Date.now();
+  for (let gen = gen0; gen <= gens; gen++) {
+    const res = await Promise.all(pop.map((c, i) => { const k = key(c); return cache[k] ? Promise.resolve(cache[k]) : evalOne(c, gen, i); }));
+    const nc = {}; for (const x of res) nc[key(x.g)] = x; cache = nc;
+    const ranked = res.slice().sort((a, b) => b.s - a.s);
+    for (const r of ranked.slice(0, 20)) { const k = core(r.g), o = scored.find((x) => core(x.g) === k); if (!o) scored.push({ ...r }); else if (r.s > o.s) Object.assign(o, r); }
+    scored.sort((a, b) => b.s - a.s); scored = scored.slice(0, 80);
+    const b0 = ranked[0];
+    log(`gén ${gen} (${Math.round((Date.now() - t0) / 1000)} s) meilleure note ${b0.s.toFixed(3)} (moy ${(100 * b0.r.reduce((a, b) => a + b, 0) / b0.r.length).toFixed(0)} %, pire ${(100 * b0.min).toFixed(0)} %, ${b0.g.type}) : ${describe(b0.g)}`);
+    const elite = ranked.slice(0, Math.floor(popSize / 4)).map((x) => x.g);
+    const seen = new Set(elite.map(key)); const next = [...elite];
+    while (next.length < popSize) { const child = rnd() < 0.15 ? randomGenome() : mutate(rnd() < 0.3 ? mutate(pick(elite)) : pick(elite)); if (!seen.has(key(child))) { seen.add(key(child)); next.push(child); } }
+    pop = next;
+    writeFileSync(out, JSON.stringify({ gen, pop, scored, cache }, null, 1));
     onGen?.(gen);
   }
   return JSON.parse(readFileSync(out, 'utf8')).scored;

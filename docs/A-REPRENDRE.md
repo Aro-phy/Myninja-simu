@@ -1,3 +1,5 @@
+> **2026-12-15 : repris.** Points 1 à 3 corrigés dans le pipeline v3 (METHODE § 10), lancé sur runs/ligue3.
+
 # Recherche de formations — à reprendre (pause du 2026-12-11)
 
 État : pipeline `RUN=ligue2` fini (docs/RESULTATS-ligue2.md), mais **son classement est biaisé**. À corriger avant de relancer :

@@ -13,7 +13,7 @@ const indirect = (g) => {
   return mean(ids.map((id) => (/penetration|"dot"/.test(JSON.stringify(byId[id])) ? 1 : 0)));
 };
 
-function features(g, refs, n) {
+export function features(g, refs, n) {
   const air = [], dr = [], res = [], rate = [];
   let w = 0, wSlow = 0, wr = [], N = 0;
   for (const [j, o] of refs.entries()) {
@@ -41,6 +41,21 @@ export function classify(list, refs, n = 6) {
   const T = F.map((_, i) => za[i] + zc[i] + zr[i] - zs[i] + 0.5 * zi[i]);
   const zt = z(T);
   return list.map((g, i) => ({ name: g.name, type: zt[i] > 0.5 ? 'tank' : zt[i] < -0.5 ? 'dps' : 'hybride', score: +zt[i].toFixed(2), f: F[i] }));
+}
+
+// Échelle des références : les candidats sont classés par rapport aux formations types (pas entre eux),
+// pour pouvoir classer une formation seule (recherche génétique) avec la même règle qu'à l'étape de sélection.
+const KEYS = ['airDr', 'resRate', 'rounds', 'speedLoss', 'indirect'];
+const msd = (a) => { const m = mean(a); return { m, s: Math.sqrt(mean(a.map((x) => (x - m) ** 2))) || 1 }; };
+const tScore = (f, sc) => { const zz = (k) => ((f[k] || 0) - sc[k].m) / sc[k].s; return zz('airDr') + zz('resRate') + zz('rounds') - zz('speedLoss') + 0.5 * zz('indirect'); };
+export function refScale(refFeatures) {
+  const sc = Object.fromEntries(KEYS.map((k) => [k, msd(refFeatures.map((f) => f[k] || 0))]));
+  sc.T = msd(refFeatures.map((f) => tScore(f, sc)));
+  return sc;
+}
+export function typeOfFeatures(f, sc) {
+  const t = (tScore(f, sc) - sc.T.m) / sc.T.s;
+  return { type: t > 0.5 ? 'tank' : t < -0.5 ? 'dps' : 'hybride', score: +t.toFixed(2) };
 }
 
 // Bonus de la ligue finale selon le type (règle du joueur) : dr / air en points, def et speed en % de la stat actuelle

@@ -165,3 +165,20 @@ les 8 meilleurs sets trouvés ; un ninja sans stuff part de Pain ×6 / Warlord �
 - **Pré-optimisation du stuff pendant les affrontements contre les références** : plutôt que beaucoup de combats avec
   un stuff figé (ex. 100 par référence), moins de combats (ex. 30) mais le stuff du candidat est d'abord pré-optimisé
   contre les références.
+
+## 10. Pipeline v3 (`RUN=ligue3 node tools/meta/pipeline/run3.mjs`, 2026-12-15)
+
+Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir docs/A-REPRENDRE.md).
+0. Stuff des 18 références optimisé (éveils testés), puis type de chaque référence ; les types des références
+   servent d'échelle pour classer toute formation (tank / DPS / hybride) et appliquer la règle des 20 rounds.
+1. **Une seule** recherche génétique (choix du joueur) : 80 générations, 64 formations, départ = les références + des
+   formations au hasard (stuff tiré surtout parmi les sets les plus portés par les références). Chaque nouvelle
+   formation : pré-optimisation (12 essais de stuff ou d'éveil, 4 combats par référence), type, puis note sur
+   **30 combats par référence**. Note = chaque référence comptée jusqu'à 80 %, + 0,25 × moyenne (départage).
+2. Les 32 meilleures compositions distinctes : stuff optimisé contre les références avec cette note.
+3. Évaluation (30 combats par référence) : **sélectionnable si ≥ 80 % contre chaque référence**. Moins de 8 :
+   complément par le meilleur pire duel, marqué « sous le seuil » (choix du joueur).
+4. Ligue : sélectionnées + références (40 combats par duel) → 8 finalistes (hors références).
+5. Bonus de type ; stuff des 8 optimisé contre les 7 autres **et les références** (2 passages, 12 combats).
+6. Finale : 8 finalistes + références, 200 combats par duel → docs/RESULTATS-ligue3.md : top 3, meilleure de chaque
+   type, pire duel de chacune.
