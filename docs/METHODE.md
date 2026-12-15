@@ -70,8 +70,10 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
     dont la spéciale pose au moins un contrôle sur les ennemis, ou support tank / hybride dont la spéciale pose au
     moins **2 contrôles différents**. Aucun attaquant ni avant-garde ne l'a. **Ne comptent que les contrôles annoncés
     avec une chance** (« à 90 % de poser Curse Fixation, Freeze ») ; un contrôle posé sans chance (« met un ninja en
-    Charm » d'Orochimaru Akatsuki, Poisonous Wind de Nezuko) ne compte pas. Contrôle = statut de type `cc` de
-    `statuses.js`.
+    Charm » d'Orochimaru Akatsuki, Poisonous Wind de Nezuko) ou avec une chance de 100 % et plus (Charm à 150 % de
+    Snow Sakura) ne compte pas : la formule est « à 90 % » (80 % pour les plus vieux supports). Contrôle = statut de
+    type `cc` de `statuses.js`. **Cette règle ne vaut que pour le bonus** : en combat, Charm, Poisonous Wind, etc.
+    restent des contrôles qui empêchent d'agir.
 - **Type d'une formation** (même règle, sur ses ninjas avec leurs éveils ; le main ne compte pas) : DPS si nombre de
   ninjas DPS ≥ nombre de ninjas tank + 2, tank si l'inverse, sinon hybride. Ex. Kashin Baryon (Kashin, Sesho, Orochimaru
   tank, Nezuko hybride) → tank. **Plus jamais de type mesuré sur les combats** (l'ancien classement par z-scores classait

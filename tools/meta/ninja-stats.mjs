@@ -89,7 +89,7 @@ function specialCCs(id, level) {
   const walk = (x, chance) => {
     if (Array.isArray(x)) return x.forEach((y) => walk(y, chance));
     if (!x || typeof x !== 'object') return;
-    const c = chance || x.chance != null;
+    const c = chance || (x.chance != null && x.chance < 100);
     if (c && x.status && STATUSES[x.status]?.type === 'cc' && x.to?.side === 'enemy') found.add(x.status);
     for (const v of Object.values(x)) if (typeof v === 'object') walk(v, c);
   };
