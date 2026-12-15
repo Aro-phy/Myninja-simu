@@ -81,21 +81,25 @@ export function ninjaType(id, level) {
   return d >= t + 2 ? 'DPS' : t >= d + 2 ? 'tank' : 'hybride';
 }
 
-// Contrôles différents posés sur les ennemis par la spéciale (statuts de type « cc » : Freeze, Seal, Curse Fixation…).
+// Contrôles différents posés sur les ennemis par la spéciale, comptés seulement s'ils sont annoncés avec une chance
+// (« à 90 % de poser Freeze, Curse Fixation… », règle du joueur) : un contrôle posé sans chance (ex. « met un ninja en
+// Charm ») ne compte pas. Statuts de type « cc » de statuses.js.
 function specialCCs(id, level) {
   const found = new Set();
-  const walk = (x) => {
-    if (Array.isArray(x)) return x.forEach(walk);
+  const walk = (x, chance) => {
+    if (Array.isArray(x)) return x.forEach((y) => walk(y, chance));
     if (!x || typeof x !== 'object') return;
-    if (x.status && STATUSES[x.status]?.type === 'cc' && x.to?.side === 'enemy') found.add(x.status);
-    for (const v of Object.values(x)) if (typeof v === 'object') walk(v);
+    const c = chance || x.chance != null;
+    if (c && x.status && STATUSES[x.status]?.type === 'cc' && x.to?.side === 'enemy') found.add(x.status);
+    for (const v of Object.values(x)) if (typeof v === 'object') walk(v, c);
   };
-  walk(resolveKit(byId[id], level).special?.effects || []);
+  walk(resolveKit(byId[id], level).special?.effects || [], false);
   return [...found];
 }
 // Bonus de stats (règle du joueur, 2026-12-15), types selon ninjaType (critères, écart de 2) :
 // +10 000 PV pour un tank ; +1 000 Agilité seulement pour un support de contrôle : support DPS dont la spéciale pose
 // au moins un contrôle, ou support tank / hybride dont la spéciale pose au moins 2 contrôles différents.
+export { specialCCs };
 export function statBonus(id) {
   const type = ninjaType(id), n = byId[id];
   const cc = n.role === 'supporter' ? specialCCs(id).length : 0;

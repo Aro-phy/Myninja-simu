@@ -68,8 +68,10 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
   - **+10 000 PV** : ninja tank ;
   - **+1 000 Agilité : seulement les supports de contrôle** (critère double : support **et** contrôle) — support DPS
     dont la spéciale pose au moins un contrôle sur les ennemis, ou support tank / hybride dont la spéciale pose au
-    moins **2 contrôles différents**. Aucun attaquant ni avant-garde ne l'a. Contrôle = statut de type `cc` dans
-    `statuses.js` (Freeze, Seal, Curse Fixation, Poisonous Wind…).
+    moins **2 contrôles différents**. Aucun attaquant ni avant-garde ne l'a. **Ne comptent que les contrôles annoncés
+    avec une chance** (« à 90 % de poser Curse Fixation, Freeze ») ; un contrôle posé sans chance (« met un ninja en
+    Charm » d'Orochimaru Akatsuki, Poisonous Wind de Nezuko) ne compte pas. Contrôle = statut de type `cc` de
+    `statuses.js`.
 - **Type d'une formation** (même règle, sur ses ninjas avec leurs éveils ; le main ne compte pas) : DPS si nombre de
   ninjas DPS ≥ nombre de ninjas tank + 2, tank si l'inverse, sinon hybride. Ex. Kashin Baryon (Kashin, Sesho, Orochimaru
   tank, Nezuko hybride) → tank. **Plus jamais de type mesuré sur les combats** (l'ancien classement par z-scores classait
