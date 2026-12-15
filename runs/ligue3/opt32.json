@@ -863,5 +863,217 @@
   "type": "tank",
   "name": "F8",
   "optScore": 0.8555555555555556
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "kusanagi-kyo"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "awaken-mitsuki"
+  ],
+  "nat": {
+   "kamado-nezuko": "water",
+   "hashirama-madara": "water",
+   "kusanagi-kyo": "water",
+   "awaken-mitsuki": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-guren",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "kusanagi-kyo": {
+    "gear": [
+     "gear-defiance",
+     "gear-defiance",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-guard",
+     "acc-guren",
+     "acc-guren",
+     "acc-guren"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "awaken-mitsuki": {
+    "gear": [
+     "gear-heroism",
+     "gear-heroism",
+     "gear-heroism",
+     "gear-heroism",
+     "gear-heroism",
+     "gear-heroism"
+    ],
+    "acc": [
+     "acc-guard",
+     "acc-guard",
+     "acc-guard",
+     "acc-guard"
+    ]
+   }
+  },
+  "aw": {
+   "kusanagi-kyo": 1
+  },
+  "type": "hybride",
+  "name": "F9",
+  "optScore": 0.8743055555555557
+ },
+ {
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "premier-hokage"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "uchiha-sarada"
+  ],
+  "nat": {
+   "hashirama-madara": "water",
+   "kamado-nezuko": "water",
+   "uchiha-sarada": "water",
+   "premier-hokage": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-arcane",
+     "acc-warlord-r2",
+     "acc-warlord"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang",
+     "acc-yin-yang"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2
+  },
+  "type": "tank",
+  "name": "F10",
+  "optScore": 0.817013888888889
  }
 ]
