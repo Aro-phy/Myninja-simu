@@ -131,3 +131,12 @@ export function testStats(id, eq, mainType = 'physical', common = {}) {
     speed: 2 * agility + e.speed,
   };
 }
+
+// Type d'une formation d'après les types de ses ninjas (règle du joueur, 2026-12-15) : écart d'au moins 2 entre le
+// nombre de ninjas DPS et de ninjas tank, sinon hybride. Le perso principal ne compte pas.
+export function teamType(g) {
+  const ids = [g.v, ...(g.a || []), ...(g.s || [])].filter(Boolean);
+  const ty = ids.map((id) => ninjaType(id, g.aw?.[id]));
+  const d = ty.filter((x) => x === 'DPS').length, t = ty.filter((x) => x === 'tank').length;
+  return d >= t + 2 ? 'dps' : t >= d + 2 ? 'tank' : 'hybride';
+}

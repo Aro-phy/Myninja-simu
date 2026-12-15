@@ -4,7 +4,7 @@
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { POOL, NATURE_LIST, GEAR_IDS, ACC_IDS, key, describe, byId } from '../common.mjs';
 import { rates, stripEq, core, AW_CHOICE, fitness, minOf, featuresOf } from './lib.mjs';
-import { typeOfFeatures } from './classify.mjs';
+import { teamType } from './classify.mjs';
 let seed = 12345, NOEQ = false;
 const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
 const pick = (arr) => arr[Math.floor(rnd() * arr.length)];
@@ -165,8 +165,7 @@ export async function searchPre({ refs, scale, out, gens = 50, popSize = 64, n =
     const tries = Array.from({ length: variants }, () => { const c = mutateStuff(rnd() < 0.3 ? mutateStuff(g) : g); if (g.type) c.type = g.type; return c; });
     const ts = await Promise.all(tries.map((c, k) => fit(c, nPre, gen * 100000 + i * 97)));
     ts.forEach((v, k) => { if (v > best) { best = v; g = tries[k]; } });
-    const t = typeOfFeatures(await featuresOf(g, refs, 2), scale);
-    g.type = t.type;
+    g.type = teamType(g);
     const r = await rates(g, refs, n, gen * 100000 + i * 7 + 50000);
     return { g, r, s: fitness(r), min: minOf(r) };
   };

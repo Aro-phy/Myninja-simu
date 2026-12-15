@@ -77,7 +77,8 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - **Type d'une formation** (même règle, sur ses ninjas avec leurs éveils ; le main ne compte pas) : DPS si nombre de
   ninjas DPS ≥ nombre de ninjas tank + 2, tank si l'inverse, sinon hybride. Ex. Kashin Baryon (Kashin, Sesho, Orochimaru
   tank, Nezuko hybride) → tank. **Plus jamais de type mesuré sur les combats** (l'ancien classement par z-scores classait
-  Kashin Baryon DPS : faux).
+  Kashin Baryon DPS : faux). Le type est recalculé dans `toTeam` (common.mjs) à chaque combat, donc la règle des
+  20 tours et les bonus de ligue finale suivent les éveils choisis.
 - Stats brutes de l'équipement : `equip-raw.js` / `tools/meta/raw-equipment.mjs` (relevées dans les vidéos).
 - Conversion : vitesse = 2 × agilité + pièce vitesse ; attaque = 2 × Force (ou Chakra pour les supports et le main
   magique) + pièce attaque ; PV × `HP_SCALE` (4,7).

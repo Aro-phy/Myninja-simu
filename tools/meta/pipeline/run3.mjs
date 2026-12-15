@@ -11,11 +11,11 @@ import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } fr
 import { execSync } from 'node:child_process';
 import { optimize, league, stopWorkers, rates, core, fitness, minOf, featuresOf, SEUIL } from './lib.mjs';
 import { searchPre } from './search.mjs';
-import { classify, refScale, typeOfFeatures, TYPE_BOOST } from './classify.mjs';
+import { teamType, TYPE_BOOST } from './classify.mjs';
 import { describe, describeEq, byId } from '../common.mjs';
 
 const ROOT = new URL('../../../', import.meta.url).pathname;
-const RUN = process.env.RUN || 'ligue3';
+const RUN = process.env.RUN || 'ligue4';
 const DIR = `${ROOT}runs/${RUN}/`; mkdirSync(DIR, { recursive: true });
 const F = (x) => DIR + x;
 const load = (x) => JSON.parse(readFileSync(F(x), 'utf8'));
@@ -55,9 +55,7 @@ let scale;
 if (existsSync(F('refs-types.json'))) { const t = load('refs-types.json'); scale = t.scale; refs = refs.map((g, i) => ({ ...g, type: t.types[i] })); }
 else {
   log('Étape 0 bis : types des références');
-  const feats = await Promise.all(refs.map((g) => featuresOf(g, refs, 4)));
-  scale = refScale(feats);
-  const types = feats.map((f) => typeOfFeatures(f, scale).type);
+  const types = refs.map((g) => teamType(g)); // d'après les talents (règle du joueur), plus d'après les combats
   refs = refs.map((g, i) => ({ ...g, type: types[i] }));
   save('refs-types.json', { scale, types });
   log('Types des références :\n' + refs.map((g) => `${g.name} : ${g.type}`).join('\n'));
@@ -89,10 +87,10 @@ if (opt32.length < sel32.length) {
 let evals;
 if (existsSync(F('eval32.json'))) evals = load('eval32.json');
 else {
-  log('Étape 3 : évaluation (30 combats par référence) et types');
+  log('Étape 3 : évaluation (30 combats par référence)');
   evals = [];
   for (const g of opt32) {
-    const t = typeOfFeatures(await featuresOf(g, refs, 4), scale);
+    const t = { type: teamType(g), score: null };
     const r = await rates({ ...g, type: t.type }, refs, 30, 31000);
     evals.push({ name: g.name, type: t.type, typeScore: t.score, rates: r, mean: mean(r), min: minOf(r), worst: refs[r.indexOf(minOf(r))].name, ok: minOf(r) >= SEUIL });
   }

@@ -3,7 +3,7 @@ import { simulate, resolveKit } from '../../engine.js';
 import { STATUSES } from '../../statuses.js';
 import { NINJAS } from '../../data.js';
 import { GEAR_SETS, ACCESSORY_SETS, equipmentEntries, slotsToChoice } from '../../equipment.js';
-import { testStats, RELEASES } from './ninja-stats.mjs';
+import { teamType, testStats, RELEASES } from './ninja-stats.mjs';
 
 export const byId = Object.fromEntries(NINJAS.map((n) => [n.id, n]));
 // TEAM_SPEED=id:valeur,… : test hypothétique, remplace le talent de vitesse d'équipe de ces ninjas (aussi dans les workers).
@@ -69,7 +69,7 @@ export function toTeam(g, name = 'F', statScale = null) {
     m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
   }
   // type de formation (tank / dps / hybride) : sert à la règle des 20 rounds tank contre DPS (engine.js)
-  return { name, members, type: g.type || null };
+  return { name, members, type: teamType(g) };
 }
 
 // En jeu, les joueurs concentrent leurs ressources : la vitesse sur le support de contrôle, l'attaque sur leur
