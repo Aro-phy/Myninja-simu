@@ -432,5 +432,223 @@
   },
   "opt": true,
   "optScore": 0.9313725490196078
+ },
+ {
+  "name": "Shikamaru",
+  "v": null,
+  "a": [
+   "sesshomaru",
+   "naruto-six-tails-mode"
+  ],
+  "s": [
+   "shikamaru-nara",
+   "sakura-tsunade"
+  ],
+  "nat": {
+   "sesshomaru": "earth",
+   "naruto-six-tails-mode": "thunder",
+   "shikamaru-nara": "earth",
+   "sakura-tsunade": "earth"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-bloodfang",
+     "acc-pain",
+     "acc-butterfly",
+     "acc-sarutobi"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "naruto-six-tails-mode": {
+    "gear": [
+     "gear-arcane",
+     "gear-arcane",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-arcane",
+     "gear-arcane"
+    ],
+    "acc": [
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance",
+     "acc-radiance"
+    ]
+   },
+   "shikamaru-nara": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "sakura-tsunade": {
+    "gear": [
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura",
+     "gear-sakura"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 1,
+   "naruto-six-tails-mode": 1,
+   "shikamaru-nara": 1,
+   "sakura-tsunade": 1
+  },
+  "opt": true,
+  "optScore": 0.8725490196078431
+ },
+ {
+  "name": "Skalypan",
+  "v": null,
+  "a": [
+   "hashirama-madara",
+   "premier-hokage"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "uzumaki-menma"
+  ],
+  "nat": {
+   "hashirama-madara": "water",
+   "premier-hokage": "earth",
+   "uchiha-sarada": "thunder",
+   "uzumaki-menma": "earth"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-defiance",
+     "gear-defiance",
+     "gear-arcane",
+     "gear-arcane",
+     "gear-arcane",
+     "gear-arcane"
+    ],
+    "acc": [
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial",
+     "acc-sand-burial"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-yaksa",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha",
+     "gear-uchiha"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-sunfire",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity",
+     "gear-infernity"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   },
+   "uzumaki-menma": {
+    "gear": [
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-izanami",
+     "gear-fate",
+     "gear-fate"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   }
+  },
+  "aw": {
+   "hashirama-madara": 1,
+   "premier-hokage": 3,
+   "uchiha-sarada": 1,
+   "uzumaki-menma": 1
+  },
+  "opt": true,
+  "optScore": 0.7450980392156863
  }
 ]
