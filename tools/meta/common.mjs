@@ -69,7 +69,9 @@ export function toTeam(g, name = 'F', statScale = null) {
     m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
   }
   // Support CC (règle du +1 000 d'agilité, statBonus) : sert à la règle « qui commence » du tournoi.
-  for (const m of members) if (m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0) m.ccSup = true;
+  // S'il y en a plusieurs, seul le plus rapide est soumis à la règle (règle du joueur).
+  const ccs = members.filter((m) => m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0).sort((a, b) => b.stats.speed - a.stats.speed);
+  if (ccs.length) ccs[0].ccSup = true;
   // type de formation (tank / dps / hybride) : sert à la règle des 20 rounds tank contre DPS (engine.js)
   return { name, members, type: teamType(g), tourney: !!g.boost };
 }

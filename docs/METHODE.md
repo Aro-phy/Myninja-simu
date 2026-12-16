@@ -222,6 +222,8 @@ Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir 
 - Ne concerne que les **supports CC**, définis comme pour le +1 000 d'agilité (support DPS avec ≥ 1 contrôle annoncé
   avec un % < 100 dans sa spéciale ; tank ou hybride avec ≥ 2 contrôles différents). Tous les autres ninjas : vitesse
   réelle, sans bonus, quel que soit le type.
+- S'il y a plusieurs supports CC dans la formation, **seul le plus rapide** est soumis à la règle (comme pour la
+  vitesse ×2).
 - DPS contre tank et hybride contre tank : le support CC du DPS / de l'hybride joue **toujours en premier** (chaque round).
 - Hybride contre DPS : le support CC du DPS commence dans **70 %** des combats, celui de l'hybride dans 30 %.
   Note : si l'hybride gagne **plus de 35 %** des combats, on lui compte 70 % + ce qui dépasse 30 % (plafonné à 100 %),
