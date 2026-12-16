@@ -210,3 +210,8 @@ Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir 
 - Règle : **le but est de battre les références, pas de les faire varier.** Les références servent uniquement
   d'adversaires ; elles ne sont jamais dans la population de la recherche. La recherche doit explorer des
   formations originales (diversité forcée), sans se refermer sur une famille.
+- Mise en œuvre (pipeline ligue5, `run3.mjs` étape 1 = `searchIslands`) : **5 îlots** de 32 formations, départ
+  100 % au hasard (aucune composition identique à une référence), 100 générations, même évaluation qu'avant (stuff
+  pré-optimisé, 30 combats par référence). Toutes les 10 générations, chaque îlot reçoit les 2 meilleures de l'îlot
+  précédent (anneau). Les 32 retenues sont prises à tour de rôle dans chaque îlot (choix du joueur : îlots libres +
+  migration ; durée ~10 h acceptée).

@@ -187,3 +187,69 @@ export async function searchPre({ refs, scale, out, gens = 50, popSize = 64, n =
   }
   return JSON.parse(readFileSync(out, 'utf8')).scored;
 }
+
+// Recherche en îlots (règle du joueur, METHODE § 11) : les références ne sont QUE des adversaires, jamais dans la
+// population. `islands` populations partent 100 % au hasard et évoluent séparément (même évaluation que searchPre :
+// stuff pré-optimisé, note sur `n` combats par référence). Toutes les `migrateEvery` générations, chaque îlot envoie
+// ses `migrants` meilleures formations à l'îlot suivant (anneau), à la place de ses plus mauvaises.
+// Retour : les meilleures compositions de chaque îlot, prises à tour de rôle (diversité gardée jusqu'au bout).
+export async function searchIslands({ refs, out, islands = 5, gens = 100, popSize = 32, n = 30, nPre = 4, variants = 12,
+  migrateEvery = 10, migrants = 2, log = console.log, rngSeed = 555, onGen = null }) {
+  NOEQ = false; seed = rngSeed;
+  const freq = (kind) => { const c = {}; for (const r of refs) for (const e of Object.values(r.eq || {})) for (const x of [].concat(e[kind] || [])) if (x) c[x] = (c[x] || 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 10).map((x) => x[0]); };
+  GOOD = { gear: freq('gear'), acc: freq('acc') };
+  const refKeys = new Set(refs.map((g) => core(g)));
+  const fresh = (seen) => { for (;;) { const c = randomGenome(); if (!seen.has(key(c)) && !refKeys.has(core(c))) { seen.add(key(c)); return c; } } };
+  let st;
+  if (existsSync(out)) { st = JSON.parse(readFileSync(out, 'utf8')); seed += (st.gen + 1) * 7919; log(`reprise génération ${st.gen + 1}`); }
+  else {
+    const seen = new Set();
+    st = { gen: 0, isl: Array.from({ length: islands }, () => ({ pop: Array.from({ length: popSize }, () => fresh(seen)), scored: [], cache: {} })) };
+  }
+  const evalOne = async (g0, gen, i) => {
+    let g = clone(g0);
+    const fit = async (c, nn, sd) => fitness(await rates(c, refs, nn, sd));
+    let best = await fit(g, nPre, gen * 100000 + i * 97);
+    const tries = Array.from({ length: variants }, () => mutateStuff(rnd() < 0.3 ? mutateStuff(g) : g));
+    const ts = await Promise.all(tries.map((c) => fit(c, nPre, gen * 100000 + i * 97)));
+    ts.forEach((v, k) => { if (v > best) { best = v; g = tries[k]; } });
+    g.type = teamType(g);
+    const r = await rates(g, refs, n, gen * 100000 + i * 7 + 50000);
+    return { g, r, s: fitness(r), min: minOf(r) };
+  };
+  const pct = (x) => `${(100 * x).toFixed(0)} %`;
+  const t0 = Date.now();
+  for (let gen = st.gen + 1; gen <= gens; gen++) {
+    const ranks = [];
+    for (let k = 0; k < st.isl.length; k++) {
+      const I = st.isl[k];
+      const res = await Promise.all(I.pop.map((c, i) => { const kk = key(c); return I.cache[kk] ? Promise.resolve(I.cache[kk]) : evalOne(c, gen, k * 1000 + i); }));
+      const nc = {}; for (const x of res) nc[key(x.g)] = x; I.cache = nc;
+      const ranked = res.slice().sort((a, b) => b.s - a.s);
+      for (const r of ranked.slice(0, 10)) { const c = core(r.g), o = I.scored.find((x) => core(x.g) === c); if (!o) I.scored.push({ ...r }); else if (r.s > o.s) Object.assign(o, r); }
+      I.scored.sort((a, b) => b.s - a.s); I.scored = I.scored.slice(0, 40);
+      ranks.push(ranked);
+    }
+    log(`gén ${gen} (${Math.round((Date.now() - t0) / 1000)} s) ` + ranks.map((rk, k) => { const b = rk[0]; return `îlot ${k + 1} : ${b.s.toFixed(3)} (moy ${pct(b.r.reduce((a, c) => a + c, 0) / b.r.length)}, pire ${pct(b.min)}, ${b.g.type}) ${describe(b.g)}`; }).join(' | '));
+    for (let k = 0; k < st.isl.length; k++) {
+      const elite = ranks[k].slice(0, Math.floor(popSize / 4)).map((x) => x.g);
+      const seen = new Set(elite.map(key)); const next = [...elite];
+      if (gen % migrateEvery === 0) { // migration : les meilleures de l'îlot précédent arrivent ici
+        const from = ranks[(k + st.isl.length - 1) % st.isl.length];
+        for (const x of from.slice(0, migrants)) if (!seen.has(key(x.g))) { seen.add(key(x.g)); next.push(clone(x.g)); }
+      }
+      while (next.length < popSize) {
+        const child = rnd() < 0.15 ? fresh(seen) : mutate(rnd() < 0.3 ? mutate(pick(elite)) : pick(elite));
+        if (!seen.has(key(child)) && !refKeys.has(core(child))) { seen.add(key(child)); next.push(child); }
+      }
+      st.isl[k].pop = next;
+    }
+    st.gen = gen;
+    writeFileSync(out, JSON.stringify(st, null, 1));
+    onGen?.(gen);
+  }
+  // à tour de rôle : la 1re de chaque îlot, puis la 2e, etc. (compositions distinctes)
+  const all = [], seenC = new Set();
+  for (let r = 0; r < 40; r++) for (const I of st.isl) { const x = I.scored[r]; if (x && !seenC.has(core(x.g))) { seenC.add(core(x.g)); all.push(x); } }
+  return all;
+}

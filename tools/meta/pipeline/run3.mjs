@@ -1,6 +1,6 @@
 // Pipeline ligue v3 (règles du joueur du 2026-12-15, docs/METHODE.md § 6 à 9) — reprise automatique depuis runs/$RUN/.
 //   0. Stuff des références optimisé (éveils testés), puis types des références (échelle de classement).
-//   1. Une seule recherche génétique, stuff pré-optimisé contre les références, 30 combats par référence.
+//   1. Recherche en îlots (METHODE § 11) : départ au hasard, références seulement adversaires, stuff pré-optimisé.
 //   2. Les 32 meilleures compositions distinctes : stuff optimisé contre les références (note de sélection).
 //   3. Évaluation (30 combats par référence) et type ; sélection : au moins 80 % contre CHAQUE référence.
 //      S'il y en a moins de 8 : complément par le meilleur pire duel, marqué « sous le seuil ».
@@ -10,12 +10,12 @@
 import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { optimize, league, stopWorkers, rates, core, fitness, minOf, featuresOf, SEUIL } from './lib.mjs';
-import { searchPre } from './search.mjs';
+import { searchIslands } from './search.mjs';
 import { teamType, TYPE_BOOST } from './classify.mjs';
 import { describe, describeEq, byId } from '../common.mjs';
 
 const ROOT = new URL('../../../', import.meta.url).pathname;
-const RUN = process.env.RUN || 'ligue4';
+const RUN = process.env.RUN || 'ligue5';
 const DIR = `${ROOT}runs/${RUN}/`; mkdirSync(DIR, { recursive: true });
 const F = (x) => DIR + x;
 const load = (x) => JSON.parse(readFileSync(F(x), 'utf8'));
@@ -66,8 +66,8 @@ else {
 let sel32;
 if (existsSync(F('sel32.json'))) sel32 = load('sel32.json');
 else {
-  log('Étape 1 : recherche génétique avec stuff pré-optimisé (30 combats par référence)');
-  const scored = await searchPre({ refs, scale, out: F('search.json'), gens: 80, popSize: 64, n: 30, nPre: 4, variants: 12, log, rngSeed: 333,
+  log('Étape 1 : recherche en 5 îlots (départ au hasard, références seulement adversaires, migration toutes les 10 générations), stuff pré-optimisé, 30 combats par référence');
+  const scored = await searchIslands({ refs, out: F('search.json'), islands: 5, gens: 100, popSize: 32, n: 30, nPre: 4, variants: 12, log, rngSeed: 555,
     onGen: (g) => g % 5 === 0 && push(`Pipeline ${RUN} : étape 1, génération ${g}`) });
   const seen = new Set(); sel32 = [];
   for (const x of scored) { if (seen.has(core(x.g))) continue; seen.add(core(x.g)); sel32.push({ ...x.g, name: `F${sel32.length + 1}` }); if (sel32.length === 32) break; }
