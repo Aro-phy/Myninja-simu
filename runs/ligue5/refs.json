@@ -650,5 +650,114 @@
   },
   "opt": true,
   "optScore": 0.7592592592592593
+ },
+ {
+  "name": "Tank eau",
+  "v": null,
+  "a": [
+   "premier-hokage",
+   "sesshomaru"
+  ],
+  "s": [
+   "uchiha-sarada",
+   "kamado-nezuko"
+  ],
+  "nat": {
+   "premier-hokage": "water",
+   "sesshomaru": "water",
+   "uchiha-sarada": "water",
+   "kamado-nezuko": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane",
+     "acc-arcane"
+    ]
+   },
+   "premier-hokage": {
+    "gear": [
+     "gear-green",
+     "gear-green",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-guard",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "uchiha-sarada": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather",
+     "gear-black-feather"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   }
+  },
+  "aw": {
+   "premier-hokage": 1,
+   "sesshomaru": 2,
+   "uchiha-sarada": 1,
+   "kamado-nezuko": 1
+  },
+  "opt": true,
+  "optScore": 0.8703703703703705
  }
 ]

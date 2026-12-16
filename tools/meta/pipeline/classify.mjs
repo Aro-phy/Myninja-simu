@@ -60,7 +60,7 @@ export function typeOfFeatures(f, sc) {
 
 // Bonus de la ligue finale selon le type (règle du joueur) : dr / air en points, def et speed en % de la stat actuelle
 export const TYPE_BOOST = {
-  dps: { dr: 100, speed: 0.005 },
+  dps: { dr: 100 }, // plus de +0,5 % de vitesse : remplacé par la règle du support CC (METHODE § 12)
   tank: { air: 60, def: 0.3 },
   hybride: { air: 40, dr: 40 },
 };

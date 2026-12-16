@@ -215,3 +215,20 @@ Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir 
   pré-optimisé, 30 combats par référence). Toutes les 10 générations, chaque îlot reçoit les 2 meilleures de l'îlot
   précédent (anneau). Les 32 retenues sont prises à tour de rôle dans chaque îlot (choix du joueur : îlots libres +
   migration ; durée ~10 h acceptée).
+
+## 12. Tournoi : qui commence (règle du joueur, 2026-12-16)
+
+- Remplace le +0,5 % de vitesse des formations DPS (supprimé : bonus DPS = Dégâts +100 seulement).
+- Ne concerne que les **supports CC**, définis comme pour le +1 000 d'agilité (support DPS avec ≥ 1 contrôle annoncé
+  avec un % < 100 dans sa spéciale ; tank ou hybride avec ≥ 2 contrôles différents). Tous les autres ninjas : vitesse
+  réelle, sans bonus, quel que soit le type.
+- DPS contre tank et hybride contre tank : le support CC du DPS / de l'hybride joue **toujours en premier** (chaque round).
+- Hybride contre DPS : le support CC du DPS commence dans **70 %** des combats, celui de l'hybride dans 30 %.
+  Note : si l'hybride gagne **plus de 35 %** des combats, on lui compte 70 % + ce qui dépasse 30 % (plafonné à 100 %),
+  le DPS recevant le reste ; sinon le taux réel.
+- Tank contre tank, DPS contre DPS, hybride contre hybride : vitesse réelle.
+- Ne s'applique qu'au tournoi (étapes 5 et 6, formations avec bonus de type) : `tourneyPair` / `tourneyScore`
+  (common.mjs), priorité de tour dans engine.js (`member.priority`).
+- Vérif : ta Rin T&S (DPS) contre F9 et F8 (tank) : 100 % ; contre F4 (hybride) : 70 % (F4 ne gagne que quand sa Rin
+  commence, 30 % ≤ 35 % → pas de correction).
+

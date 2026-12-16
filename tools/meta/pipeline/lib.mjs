@@ -3,7 +3,7 @@
 import { Worker } from 'node:worker_threads';
 import { GEAR_SETS, ACCESSORY_SETS, equipmentEntries, slotsToChoice } from '../../../equipment.js';
 import { simulate, mulberry32 } from '../../../engine.js';
-import { toTeam, RULES, key, byId } from '../common.mjs';
+import { toTeam, RULES, key, byId, tourneyPair, tourneyScore } from '../common.mjs';
 import { talentAwakenings } from '../../../engine.js';
 // nombre d'éveils au choix (éveils exclusifs : l'éveil 2 remplace l'éveil 1), 0 si rien à choisir
 export const AW_CHOICE = (id) => (id && byId[id] && talentAwakenings(byId[id]).some((a) => a.replacePrevious) ? talentAwakenings(byId[id]).length : 0);
@@ -110,10 +110,12 @@ export function league(list, n = 40, seed = 90000) {
       const s = seed + 131 * a + 977 * b + i, jit = 0;
       const B = { ...O[b], members: O[b].members.map((m) => ({ ...m, stats: { ...m.stats, speed: m.stats.speed * (1 + jit) } })) };
       const f = i % 2 === 0;
-      const r = f ? simulate(T[a], B, { seed: s, log: false, rules: RULES }) : simulate(B, T[a], { seed: s, log: false, rules: RULES });
+      const [A1, B1] = tourneyPair(T[a], B, i >> 1);
+      const r = f ? simulate(A1, B1, { seed: s, log: false, rules: RULES }) : simulate(B1, A1, { seed: s, log: false, rules: RULES });
       w += r.winner === (f ? 0 : 1) ? 1 : r.winner == null ? 0.5 : 0;
     }
-    M[a][b] = w / n; M[b][a] = 1 - w / n;
+    const sc = tourneyScore(T[a], O[b], w / n);
+    M[a][b] = sc; M[b][a] = 1 - sc;
   }
   const avg = (a) => M[a].reduce((x, y, j) => x + (j === a ? 0 : y), 0) / (list.length - 1);
   const order = list.map((_, a) => a).sort((x, y) => avg(y) - avg(x));

@@ -3,7 +3,7 @@ import { simulate, resolveKit } from '../../engine.js';
 import { STATUSES } from '../../statuses.js';
 import { NINJAS } from '../../data.js';
 import { GEAR_SETS, ACCESSORY_SETS, equipmentEntries, slotsToChoice } from '../../equipment.js';
-import { teamType, testStats, RELEASES } from './ninja-stats.mjs';
+import { teamType, testStats, RELEASES, statBonus } from './ninja-stats.mjs';
 
 export const byId = Object.fromEntries(NINJAS.map((n) => [n.id, n]));
 // TEAM_SPEED=id:valeur,… : test hypothétique, remplace le talent de vitesse d'équipe de ces ninjas (aussi dans les workers).
@@ -68,8 +68,33 @@ export function toTeam(g, name = 'F', statScale = null) {
     if (g.boost.speed) m.stats.speed *= 1 + g.boost.speed;
     m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
   }
+  // Support CC (règle du +1 000 d'agilité, statBonus) : sert à la règle « qui commence » du tournoi.
+  for (const m of members) if (m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0) m.ccSup = true;
   // type de formation (tank / dps / hybride) : sert à la règle des 20 rounds tank contre DPS (engine.js)
-  return { name, members, type: teamType(g) };
+  return { name, members, type: teamType(g), tourney: !!g.boost };
+}
+
+// Tournoi (règle du joueur, METHODE § 12) : le support CC d'une formation DPS ou hybride joue toujours en premier
+// contre un tank ; entre hybride et DPS, le support CC du DPS commence dans 70 % des combats, celui de l'hybride dans
+// 30 %. Les autres ninjas (et tank contre tank, DPS contre DPS, hybride contre hybride) : vitesse réelle.
+// k = numéro de la paire de combats (0, 1, 2…) : 7 sur 10 au DPS.
+export function tourneyPair(A, B, k) {
+  if (!A.tourney || !B.tourney) return [A, B];
+  const t = [A.type, B.type];
+  let first = -1;
+  if (t.includes('tank') && t[0] !== t[1]) first = t[0] === 'tank' ? 1 : 0;
+  else if (t.includes('dps') && t.includes('hybride')) { const dpsFirst = (k * 3) % 10 < 7; first = t.indexOf(dpsFirst ? 'dps' : 'hybride'); }
+  if (first < 0) return [A, B];
+  const up = (T) => ({ ...T, members: T.members.map((m) => (m.ccSup ? { ...m, priority: 1 } : m)) });
+  return first === 0 ? [up(A), B] : [A, up(B)];
+}
+// Note du tournoi entre hybride et DPS : si l'hybride gagne plus de 35 % des combats, on lui compte 70 % + ce qui
+// dépasse 30 % (plafonné à 100 %). r = taux de victoire de A contre B.
+export function tourneyScore(A, B, r) {
+  if (!A.tourney || !B.tourney) return r;
+  if (A.type === 'hybride' && B.type === 'dps' && r > 0.35) return Math.min(1, r + 0.4);
+  if (A.type === 'dps' && B.type === 'hybride' && 1 - r > 0.35) return 1 - Math.min(1, 1 - r + 0.4);
+  return r;
 }
 
 // En jeu, les joueurs concentrent leurs ressources : la vitesse sur le support de contrôle, l'attaque sur leur

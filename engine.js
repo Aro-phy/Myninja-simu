@@ -143,6 +143,7 @@ function makeUnit(member, team, index) {
     uid: `${team}-${index}`,
     team,
     boost: member.boost || null, // bonus de type de formation (ligue finale) : { dr: 100, air: 60 } = +100 / +60 points
+    priority: member.priority || 0, // joue avant tous ceux de priorité plus basse (tournoi : support CC qui commence)
     ninja: n,
     kit,
     name: member.label || n.name,
@@ -851,7 +852,9 @@ export function simulate(teamA, teamB, opts = {}) {
       const ready = units.filter((u) => u.alive && !acted.has(u));
       if (!ready.length) break;
       let best = null, bestSpd = -Infinity; // une vitesse négative (gros malus) joue en dernier, mais joue
+      const topP = Math.max(...ready.map((u) => u.priority));
       for (const u of ready) {
+        if (u.priority < topP) continue;
         const s = currentSpeed(u);
         if (s > bestSpd || (s === bestSpd && rng() < 0.5)) { best = u; bestSpd = s; }
       }
