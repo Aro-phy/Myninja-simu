@@ -2995,5 +2995,210 @@
   "type": "tank",
   "name": "F28",
   "optScore": 0.40729166666666666
+ },
+ {
+  "v": null,
+  "a": [
+   "danzo-root-hokage",
+   "gai-porte-de-la-mort"
+  ],
+  "s": [
+   "kamado-nezuko",
+   "legende-madara"
+  ],
+  "nat": {
+   "kamado-nezuko": "fire",
+   "danzo-root-hokage": "fire",
+   "legende-madara": "fire",
+   "gai-porte-de-la-mort": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell",
+     "gear-flamvell"
+    ],
+    "acc": [
+     "acc-reanimated",
+     "acc-guren",
+     "acc-reanimated",
+     "acc-reanimated"
+    ]
+   },
+   "danzo-root-hokage": {
+    "gear": [
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit",
+     "gear-moonlit"
+    ],
+    "acc": [
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord",
+     "acc-warlord"
+    ]
+   },
+   "gai-porte-de-la-mort": {
+    "gear": [
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "kamado-nezuko": {
+    "gear": [
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano",
+     "gear-susano"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "legende-madara": {
+    "gear": [
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint",
+     "gear-saint"
+    ],
+    "acc": [
+     "acc-kirigakure",
+     "acc-flamvell",
+     "acc-flamvell",
+     "acc-flamvell"
+    ]
+   }
+  },
+  "type": "dps",
+  "name": "F29",
+  "optScore": 0.65625
+ },
+ {
+  "v": "sai-knight",
+  "a": [
+   "orochimaru-kabuto",
+   "sesshomaru"
+  ],
+  "s": [
+   "otsutsuki-kinshiki"
+  ],
+  "nat": {
+   "sai-knight": "thunder",
+   "orochimaru-kabuto": "water",
+   "sesshomaru": "earth",
+   "otsutsuki-kinshiki": "water"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-corruptor",
+     "gear-corruptor",
+     "gear-corruptor",
+     "gear-corruptor",
+     "gear-corruptor",
+     "gear-corruptor"
+    ],
+    "acc": [
+     "acc-otsutsuki",
+     "acc-otsutsuki",
+     "acc-otsutsuki",
+     "acc-otsutsuki"
+    ]
+   },
+   "sai-knight": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "orochimaru-kabuto": {
+    "gear": [
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka",
+     "gear-meka"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-defiance"
+    ],
+    "acc": [
+     "acc-flamvell",
+     "acc-yaksa",
+     "acc-flamvell",
+     "acc-izanami"
+    ]
+   },
+   "otsutsuki-kinshiki": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-red",
+     "acc-red",
+     "acc-red",
+     "acc-red"
+    ]
+   }
+  },
+  "type": "tank",
+  "name": "F30",
+  "optScore": 0.2357638888888889
  }
 ]
