@@ -82,7 +82,7 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - Stats brutes de l'équipement : `equip-raw.js` / `tools/meta/raw-equipment.mjs` (relevées dans les vidéos).
 - Conversion : vitesse = 2 × agilité + pièce vitesse ; attaque = 2 × Force (ou Chakra pour les supports et le main
   magique) + pièce attaque ; PV × `HP_SCALE` (4,7).
-- `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 (support CC = même règle que le +1 000 d'agilité, 2026-12-16) ;
+- `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 (support CC = au moins un contrôle annoncé à 50-99 % dans sa spéciale, voir § 12) ;
   le ninja à la plus forte attaque +5 % attaque et +5 Dégâts, les autres −5 % et −5.
 - **Main : stats de base = celles d'un ninja (attaquant) / 3** (règle du joueur, 2026-12-11) : Force 15 333,
   Chakra 7 500, Agilité 14 500, PV 146 667 ; le stuff s'ajoute normalement. Tous les résultats calculés avant
@@ -219,8 +219,10 @@ Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir 
 ## 12. Tournoi : qui commence (règle du joueur, 2026-12-16)
 
 - Remplace le +0,5 % de vitesse des formations DPS (supprimé : bonus DPS = Dégâts +100 seulement).
-- Ne concerne que les **supports CC**, définis comme pour le +1 000 d'agilité (support DPS avec ≥ 1 contrôle annoncé
-  avec un % < 100 dans sa spéciale ; tank ou hybride avec ≥ 2 contrôles différents). Tous les autres ninjas : vitesse
+- Ne concerne que les **supports CC** : tout support dont la spéciale pose aux ennemis au moins un contrôle annoncé avec
+  un % (90 ou 80 % en général, 60-70 % sur les vieux supports ; seuil retenu 50-99 %). Pas de pose sans %, pas de
+  100 % ou plus, pas de petites chances (30 %…). Sans condition de type. Même définition pour la vitesse ×2 (`isCcSupport`,
+  ninja-stats.mjs). Le +1 000 d'agilité garde sa propre règle (statBonus, § 3). Tous les autres ninjas : vitesse
   réelle, sans bonus, quel que soit le type.
 - S'il y a plusieurs supports CC dans la formation, **seul le plus rapide** est soumis à la règle (comme pour la
   vitesse ×2).

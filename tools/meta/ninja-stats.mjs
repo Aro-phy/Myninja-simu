@@ -96,6 +96,25 @@ function specialCCs(id, level) {
   walk(resolveKit(byId[id], level).special?.effects || [], false);
   return [...found];
 }
+// Support CC pour la vitesse ×2 et la règle « qui commence » du tournoi (règle du joueur, 2026-12-16) : tout support
+// dont la spéciale pose au moins un contrôle aux ennemis annoncé avec une chance entre 50 et 99 % (90 ou 80 % en
+// général, 60-70 % sur les vieux supports). Pas de pose sans chance, pas de 100 % ou plus, pas de petites chances.
+// Indépendant du type du ninja (contrairement au +1 000 d'agilité de statBonus).
+export function isCcSupport(id, level) {
+  const n = byId[id];
+  if (!n || n.role !== 'supporter') return false;
+  let ok = false;
+  const walk = (x, chance) => {
+    if (ok) return;
+    if (Array.isArray(x)) return x.forEach((y) => walk(y, chance));
+    if (!x || typeof x !== 'object') return;
+    const c = x.chance != null ? x.chance : chance;
+    if (c != null && c >= 50 && c < 100 && x.status && STATUSES[x.status]?.type === 'cc' && x.to?.side === 'enemy') ok = true;
+    for (const v of Object.values(x)) if (typeof v === 'object') walk(v, c);
+  };
+  walk(resolveKit(n, level).special?.effects || [], null);
+  return ok;
+}
 // Bonus de stats (règle du joueur, 2026-12-15), types selon ninjaType (critères, écart de 2) :
 // +10 000 PV pour un tank ; +1 000 Agilité seulement pour un support de contrôle : support DPS dont la spéciale pose
 // au moins un contrôle, ou support tank / hybride dont la spéciale pose au moins 2 contrôles différents.

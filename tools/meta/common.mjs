@@ -3,7 +3,7 @@ import { simulate, resolveKit } from '../../engine.js';
 import { STATUSES } from '../../statuses.js';
 import { NINJAS } from '../../data.js';
 import { GEAR_SETS, ACCESSORY_SETS, equipmentEntries, slotsToChoice } from '../../equipment.js';
-import { teamType, testStats, RELEASES, statBonus } from './ninja-stats.mjs';
+import { teamType, testStats, RELEASES, isCcSupport } from './ninja-stats.mjs';
 
 export const byId = Object.fromEntries(NINJAS.map((n) => [n.id, n]));
 // TEAM_SPEED=id:valeur,… : test hypothétique, remplace le talent de vitesse d'équipe de ces ninjas (aussi dans les workers).
@@ -68,9 +68,9 @@ export function toTeam(g, name = 'F', statScale = null) {
     if (g.boost.speed) m.stats.speed *= 1 + g.boost.speed;
     m.boost = { dr: g.boost.dr || 0, air: g.boost.air || 0 };
   }
-  // Support CC (règle du +1 000 d'agilité, statBonus) : sert à la règle « qui commence » du tournoi.
+  // Support CC (contrôle annoncé à 50-99 %, isCcSupport) : sert à la règle « qui commence » du tournoi.
   // S'il y en a plusieurs, seul le plus rapide est soumis à la règle (règle du joueur).
-  const ccs = members.filter((m) => m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0).sort((a, b) => b.stats.speed - a.stats.speed);
+  const ccs = members.filter((m) => isCcSupport(m.ninja.id, m.awakening)).sort((a, b) => b.stats.speed - a.stats.speed);
   if (ccs.length) ccs[0].ccSup = true;
   // type de formation (tank / dps / hybride) : sert à la règle des 20 rounds tank contre DPS (engine.js)
   return { name, members, type: teamType(g), tourney: !!g.boost };
@@ -101,7 +101,7 @@ export function tourneyScore(A, B, r) {
 
 // En jeu, les joueurs concentrent leurs ressources : la vitesse sur le support de contrôle, l'attaque sur leur
 // meilleur attaquant. Stats de test ajustées dans ce sens (ADJUST=0 pour désactiver) :
-// - le support de contrôle (règle du +1 000 d'agilité ; le plus rapide s'il y en a plusieurs) : vitesse × 2 ;
+// - le support de contrôle (contrôle annoncé à 50-99 %, isCcSupport ; le plus rapide s'il y en a plusieurs) : vitesse × 2 ;
 // - le ninja à la plus forte attaque : attaque +5 % et Dégâts +5 ; tous les autres : attaque −5 % et Dégâts −5.
 const ADJUST = process.env.ADJUST !== '0';
 const isCc = (id) => STATUSES[id]?.type === 'cc';
@@ -109,8 +109,8 @@ const flat = (effects = []) => effects.flatMap((e) => (e.oneOf ? e.oneOf.flatMap
 export const ccSupport = (n) => n.role === 'supporter' && flat(resolveKit(n).special?.effects)
   .some((e) => isCc(e.status) && (e.to?.side === 'enemy' || typeof e.to === 'string' && /enemy|target/.test(e.to)));
 function focusStats(members) {
-  // support CC = même règle que le +1 000 d'agilité (statBonus) ; le plus rapide s'il y en a plusieurs
-  const cc = members.filter((m) => m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0).sort((a, b) => b.stats.speed - a.stats.speed)[0];
+  // support CC = contrôle annoncé à 50-99 % (isCcSupport) ; le plus rapide s'il y en a plusieurs
+  const cc = members.filter((m) => isCcSupport(m.ninja.id, m.awakening)).sort((a, b) => b.stats.speed - a.stats.speed)[0];
   if (cc) cc.stats = { ...cc.stats, speed: cc.stats.speed * 2 };
   const top = [...members].sort((a, b) => b.stats.atk - a.stats.atk)[0];
   for (const m of members) {
