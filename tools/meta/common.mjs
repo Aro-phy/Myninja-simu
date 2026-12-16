@@ -101,7 +101,7 @@ export function tourneyScore(A, B, r) {
 
 // En jeu, les joueurs concentrent leurs ressources : la vitesse sur le support de contrôle, l'attaque sur leur
 // meilleur attaquant. Stats de test ajustées dans ce sens (ADJUST=0 pour désactiver) :
-// - le support de contrôle (sa spéciale pose un contrôle aux ennemis ; le plus rapide s'il y en a plusieurs) : vitesse × 2 ;
+// - le support de contrôle (règle du +1 000 d'agilité ; le plus rapide s'il y en a plusieurs) : vitesse × 2 ;
 // - le ninja à la plus forte attaque : attaque +5 % et Dégâts +5 ; tous les autres : attaque −5 % et Dégâts −5.
 const ADJUST = process.env.ADJUST !== '0';
 const isCc = (id) => STATUSES[id]?.type === 'cc';
@@ -109,7 +109,8 @@ const flat = (effects = []) => effects.flatMap((e) => (e.oneOf ? e.oneOf.flatMap
 export const ccSupport = (n) => n.role === 'supporter' && flat(resolveKit(n).special?.effects)
   .some((e) => isCc(e.status) && (e.to?.side === 'enemy' || typeof e.to === 'string' && /enemy|target/.test(e.to)));
 function focusStats(members) {
-  const cc = members.filter((m) => ccSupport(m.ninja)).sort((a, b) => b.stats.speed - a.stats.speed)[0];
+  // support CC = même règle que le +1 000 d'agilité (statBonus) ; le plus rapide s'il y en a plusieurs
+  const cc = members.filter((m) => m.ninja.role === 'supporter' && statBonus(m.ninja.id).agility > 0).sort((a, b) => b.stats.speed - a.stats.speed)[0];
   if (cc) cc.stats = { ...cc.stats, speed: cc.stats.speed * 2 };
   const top = [...members].sort((a, b) => b.stats.atk - a.stats.atk)[0];
   for (const m of members) {

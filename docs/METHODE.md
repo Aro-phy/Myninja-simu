@@ -82,7 +82,7 @@ La recherche n'a pas les vraies stats des joueurs : elle fabrique des stats de t
 - Stats brutes de l'équipement : `equip-raw.js` / `tools/meta/raw-equipment.mjs` (relevées dans les vidéos).
 - Conversion : vitesse = 2 × agilité + pièce vitesse ; attaque = 2 × Force (ou Chakra pour les supports et le main
   magique) + pièce attaque ; PV × `HP_SCALE` (4,7).
-- `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 ;
+- `ADJUST` (comme les joueurs concentrent leurs ressources) : le support de contrôle le plus rapide a sa vitesse × 2 (support CC = même règle que le +1 000 d'agilité, 2026-12-16) ;
   le ninja à la plus forte attaque +5 % attaque et +5 Dégâts, les autres −5 % et −5.
 - **Main : stats de base = celles d'un ninja (attaquant) / 3** (règle du joueur, 2026-12-11) : Force 15 333,
   Chakra 7 500, Agilité 14 500, PV 146 667 ; le stuff s'ajoute normalement. Tous les résultats calculés avant
