@@ -200,3 +200,13 @@ Remplace le pipeline du § 6 (ses résultats, runs/ligue2, sont biaisés : voir 
 5. Bonus de type ; stuff des 8 optimisé contre les 7 autres **et les références** (2 passages, 12 combats).
 6. Finale : 8 finalistes + références, 200 combats par duel → docs/RESULTATS-ligue3.md : top 3, meilleure de chaque
    type, pire duel de chacune.
+
+## 11. Recherche : varier, pas recopier les références (règle du joueur, 2026-12-16)
+
+- Défaut constaté sur ligue4 : la population de départ contenait les 18 références (stuff déjà optimisé) + des
+  formations au hasard. Les références dominaient dès la génération 1, l'élite (16 sur 64) était faite d'elles et de
+  leurs mutations, et la recherche a convergé en ~10 générations sur une seule famille (Hinata + Sesho + Rin).
+  Les 4 DPS retenues (F11, F15, F19, F29) n'étaient que des copies des références de départ.
+- Règle : **le but est de battre les références, pas de les faire varier.** Les références servent uniquement
+  d'adversaires ; elles ne sont jamais dans la population de la recherche. La recherche doit explorer des
+  formations originales (diversité forcée), sans se refermer sur une famille.
