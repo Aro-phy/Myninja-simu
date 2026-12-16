@@ -453,5 +453,231 @@
    "air": 60,
    "def": 0.3
   }
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "sesshomaru",
+   "hashirama-madara"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "sesshomaru": "earth",
+   "xmas-rin": "fire",
+   "hinata-soccer": "thunder",
+   "hashirama-madara": "fire"
+  },
+  "mainType": "magic",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain",
+     "gear-pain"
+    ],
+    "acc": [
+     "acc-reanimated",
+     "acc-reanimated",
+     "acc-reanimated",
+     "acc-flamvell"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2",
+     "acc-warlord-r2"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "hashirama-madara": {
+    "gear": [
+     "gear-indora",
+     "gear-indora",
+     "gear-indora",
+     "gear-indora",
+     "gear-indora",
+     "gear-indora"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-warlord-r2",
+     "acc-izanami"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 1
+  },
+  "type": "hybride",
+  "name": "F1",
+  "optScore": 0.92,
+  "ok": true,
+  "boost": {
+   "air": 40,
+   "dr": 40
+  }
+ },
+ {
+  "v": "hinata-soccer",
+  "a": [
+   "sesshomaru",
+   "otsutsuki-jigen"
+  ],
+  "s": [
+   "xmas-rin"
+  ],
+  "nat": {
+   "sesshomaru": "earth",
+   "xmas-rin": "fire",
+   "hinata-soccer": "wind",
+   "otsutsuki-jigen": "fire"
+  },
+  "mainType": "physical",
+  "eq": {
+   "main": {
+    "gear": [
+     "gear-warlord-r5",
+     "gear-warlord-r5",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord",
+     "gear-warlord"
+    ],
+    "acc": [
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami",
+     "acc-izanami"
+    ]
+   },
+   "sesshomaru": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary",
+     "acc-legendary"
+    ]
+   },
+   "xmas-rin": {
+    "gear": [
+     "gear-legendary",
+     "gear-legendary",
+     "gear-defiance",
+     "gear-defiance",
+     "gear-legendary",
+     "gear-legendary"
+    ],
+    "acc": [
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys",
+     "acc-crystalys"
+    ]
+   },
+   "hinata-soccer": {
+    "gear": [
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon",
+     "gear-vylon"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   },
+   "otsutsuki-jigen": {
+    "gear": [
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded",
+     "gear-branded"
+    ],
+    "acc": [
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit",
+     "acc-moonlit"
+    ]
+   }
+  },
+  "aw": {
+   "sesshomaru": 2,
+   "naruto-six-tails-mode": 1,
+   "xmas-rin": 1,
+   "hinata-soccer": 2
+  },
+  "type": "hybride",
+  "name": "F6",
+  "optScore": 0.8033333333333335,
+  "ok": true,
+  "boost": {
+   "air": 40,
+   "dr": 40
+  }
  }
 ]
