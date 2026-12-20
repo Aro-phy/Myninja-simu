@@ -15,6 +15,9 @@ ou tout calcul de stats.** Quand une nouvelle règle est donnée ou corrigée, l
 - « Decrease CC rate » sur un équipement = résistance au contrôle (`ccRes`) pour le porteur.
 - Accessoires : le bonus des 8 pièces ne s'applique qu'une fois. *Weaken enemy defense* (ex. Tarrasque) n'est pas
   de l'ignore défense : il est opposé par `immuneWeakenDef` / `weakenAtk`, pas par la résistance à l'ignore défense.
+- **Ce qui n'est pas écrit n'existe pas, ce qui est écrit s'applique tel quel** (règle du joueur, 2026-12-20).
+  Pas de valeur par défaut inventée : une spéciale qui ne mentionne aucun rendu de fury ne rend rien
+  (`specialTeamFury: 0`). En cas de désaccord entre sources, suivre la fiche NWO (texte du jeu).
 - Ids trompeurs : Sange = `acc-green`, équipement Summoning = `gear-red`, accessoires Truth-Seeking = `acc-akatsuki`.
 
 ## 2. Vitesse

@@ -6,7 +6,7 @@ import { STATUSES, UNCLEANSABLE_DOTS } from './statuses.js';
 export const DEFAULT_RULES = {
   normalFury: 50,          // fury gagnée par une attaque normale
   specialCost: 100,        // fury nécessaire / dépensée pour la spéciale
-  specialTeamFury: 33,     // fury rendue à toute la formation si la spéciale ne précise rien
+  specialTeamFury: 0,      // fury rendue à toute la formation si la spéciale ne précise rien : rien (règle d'Aro, ce qui n'est pas écrit n'existe pas)
   blockReduction: 33,      // % de dégâts retirés par un blocage
   critFirst: true,         // critique testé avant le blocage (les deux ne peuvent pas arriver ensemble)
   punchChains: false,      // un ninja qui vient d'agir grâce au Tour Bonus peut-il à son tour en déclencher un ?
