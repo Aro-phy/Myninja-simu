@@ -5,7 +5,7 @@ import { addNinja } from '../data/index.js';
 
 export function job(m) {
   for (const c of m.customs || []) addNinja(c);
-  if (m.type === 'series') { const x = createMatch(toEngine(m.A), toEngine(m.B), m.rules); return { ...x.series(m.n, m.seed || 1), sheet: x.sheet() }; }
+  if (m.type === 'series') { const x = createMatch(toEngine(m.A), toEngine(m.B), m.rules); return { ...x.series(m.n, m.seed || 1), sheet: x.sheet(), floor: x.rules.finalFloor }; }
   if (m.type === 'fight') { // un combat complet ; `want` : gagnant souhaité, sinon le combat le plus représentatif
     const x = createMatch(toEngine(m.A), toEngine(m.B), m.rules); let seed = m.seed || 1;
     if (m.want != null) for (let i = 0; i < 400; i++) if (x.run(m.seed + i).winner === m.want) { seed = m.seed + i; break; }

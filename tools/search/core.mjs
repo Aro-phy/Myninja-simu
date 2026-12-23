@@ -12,7 +12,7 @@ export function posts(r, ids) {
   const ops = ids.filter((id) => OPENERS.includes(id)), cs = ids.filter((id) => CARRIES.includes(id));
   const opener = ops.length && r() < 0.9 ? pickR(r, ops) : null;
   const pool = cs.length && r() < 0.88 ? cs : ids.filter((id) => id !== opener);
-  return { ids, carry: pickR(r, pool), opener };
+  return { ids, carry: pickR(r, pool), opener, style: r() < 0.5 ? 'atk' : 'def' };
 }
 export function randomTeam(r) {
   for (;;) {
@@ -27,7 +27,7 @@ export function mutate(r, g, other) {
     if (other && r() < 0.35) { const u = [...new Set([...g.ids, ...other.ids])]; ids = []; while (ids.length < 4) ids.push(u.splice(Math.floor(r() * u.length), 1)[0]); } else { const k = r() < 0.7 ? 1 : 2; for (let i = 0; i < k; i++) ids[Math.floor(r() * 4)] = pickR(r, POOL); }
     if (!valid(ids)) continue;
     const keep = r() < 0.6 && ids.includes(g.carry) && (!g.opener || ids.includes(g.opener));
-    return keep ? { ids, carry: g.carry, opener: g.opener } : posts(r, ids);
+    return keep ? { ids, carry: g.carry, opener: g.opener, style: r() < 0.2 ? (g.style === 'def' ? 'atk' : 'def') : g.style } : posts(r, ids);
   }
   return randomTeam(r);
 }
@@ -64,7 +64,7 @@ export async function rate(pool, gs, foes, n, seed = 1, rules) {
 // Meilleure réponse à un ensemble d'adversaires : tirages guidés par le modèle, puis sélection par paliers de précision.
 export async function bestResponse(pool, foes, { gens = 12, size = 160, seed = 1, start = [], syn = new Synergy(), n = 4, keep = 24, log = null, ok = null } = {}) {
   const r = rng(seed), elite = new Map(), seen = new Set();
-  const put = (g, y, N) => { const k = `${keyOf(g)}|${g.carry}|${g.opener}`; const e = elite.get(k); elite.set(k, { g, y, n: N, ...(e || {}), ...(e && e.n >= N ? {} : { y, n: N }) }); };
+  const put = (g, y, N) => { const k = `${keyOf(g)}|${g.carry}|${g.opener}|${g.style}`; const e = elite.get(k); elite.set(k, { g, y, n: N, ...(e || {}), ...(e && e.n >= N ? {} : { y, n: N }) }); };
   for (let t = 0; t < gens; t++) {
     const E = [...elite.values()].sort((a, b) => b.y - a.y).slice(0, keep), cand = [];
     if (!t) cand.push(...start);
@@ -75,10 +75,10 @@ export async function bestResponse(pool, foes, { gens = 12, size = 160, seed = 1
         const u = r(), g = !E.length || u < 0.25 ? randomTeam(r) : mutate(r, pickR(r, E).g, pickR(r, E).g);
         if (ok && !ok(g)) continue;
         const v = syn.predict(g.ids) + 0.05 * (r() + r() - 1) * (t < gens - 2 ? 1.5 : 0.6);
-        if (v > bv && !seen.has(`${keyOf(g)}|${g.carry}|${g.opener}`)) { bv = v; best = g; }
+        if (v > bv && !seen.has(`${keyOf(g)}|${g.carry}|${g.opener}|${g.style}`)) { bv = v; best = g; }
       }
       if (!best) continue;
-      seen.add(`${keyOf(best)}|${best.carry}|${best.opener}`); cand.push(best);
+      seen.add(`${keyOf(best)}|${best.carry}|${best.opener}|${best.style}`); cand.push(best);
     }
     const q = await rate(pool, cand, foes, n, seed * 100 + t);
     const o = cand.map((g, i) => ({ g, y: q[i].y })).sort((a, b) => b.y - a.y);
@@ -93,6 +93,8 @@ export async function bestResponse(pool, foes, { gens = 12, size = 160, seed = 1
 
 // --- équipements : valeur mesurée de chaque palier de set à chaque poste, dans de vraies formations contre de vrais adversaires
 const six = (a) => { const o = []; for (const [id, n] of a) for (let i = 0; i < n; i++) o.push(id); while (o.length < 6) o.push(null); return o; };
+// Un même combat, deux lectures : ce que le stuff enlève à l'adversaire, ou ce qu'il garde à l'équipe.
+export const STYLE = { atk: (x) => 0.5 * x.win + 0.5 * (1 - x.foe), def: (x) => 0.5 * x.win + 0.5 * x.own };
 export async function gearTables(pool, teams, foes, n = 8, only = null) {
   const S = setsFor(TIER), out = {};
   for (const post of only || Object.keys(TYPICAL)) {
@@ -103,12 +105,15 @@ export async function gearTables(pool, teams, foes, n = 8, only = null) {
     for (const s of S.acc) { for (let i = 0; i < 4; i++) { const a = [null, null, null, null]; a[i] = s; alt.push({ k: `a|${s}|${i}`, gear: T.gear, acc: a }); } alt.push({ k: `a|${s}|full`, gear: T.gear, acc: [s, s, s, s] }); }
     const tasks = [];
     for (const a of alt) for (const g of ctx) { const id = ['main', ...g.ids].find((x) => postOf(g, x) === post); tasks.push([{ ...g, eq: { ...(g.eq || {}), [id]: { gear: a.gear, acc: a.acc } } }, foes.map((f) => f.g), n, 5]); }
-    const res = await pool.map(tasks, 16), v = {};
-    alt.forEach((a, i) => { v[a.k] = mean(ctx.map((_, j) => mean(res[i * ctx.length + j].map((x) => x.score)))); });
+    const res = await pool.map(tasks, 16);
+    for (const style of ['atk', 'def']) {
+    const v = {};
+    alt.forEach((a, i) => { v[a.k] = mean(ctx.map((_, j) => mean(res[i * ctx.length + j].map(STYLE[style])))); });
     const G = {}, A = {};
     for (const s of S.gear) G[s] = [2, 4, 6].map((c) => v[`g|${s}|${c}`] - v.g0);
     for (const s of S.acc) { const p = [0, 1, 2, 3].map((i) => v[`a|${s}|${i}`] - v.a0); A[s] = { p, full: v[`a|${s}|full`] - v.a0 }; }
-    out[post] = { gear: G, acc: A };
+    (out[style] ||= {})[post] = { gear: G, acc: A };
+    }
   }
   return out;
 }

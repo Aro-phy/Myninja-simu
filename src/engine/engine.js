@@ -446,6 +446,7 @@ export function createMatch(teamA, teamB, ruleSet) {
     if (!rules.pve) {
       const red = mod(u, S.finalReduction);
       fin = mod(a, S.finalDmg) - (red > 0 ? Math.max(0, red - mod(a, S.decreaseReduction) - mod(u, S.decreaseReduction)) : 0);
+      if (fin < rules.finalFloor - 100) fin = rules.finalFloor - 100;
     }
     let d = 0;
     if (atk > def && dr > air && fin > -100) d = (atk - def) * pct / 100 * (dr - air) / 100 * furyMul(a.fury) * (1 + fin / 100) * Math.max(0, 1 + mod(u, S.dmgTaken) / 100);

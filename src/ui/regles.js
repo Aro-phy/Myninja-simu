@@ -14,7 +14,7 @@ const FACTS = [
   ['Ordre', 'Le plus rapide agit en premier, et l’ordre est relu après chaque action. Au bout de 20 rounds, le plus de PV restants gagne.'],
   ['Pénétration', 'Elle part de l’attaque seule et ignore la défense : seule la résistance à la pénétration l’arrête.'],
 ];
-const row = ([k, r]) => html`<label class="rule">${r.type === 'int' ? html`<input id="ru-${k}" data-rule="${k}" type="number" value="${state.rules[k]}">` : html`<input id="ru-${k}" data-rule="${k}" type="checkbox" ${state.rules[k] ? 'checked' : ''}>`}<span><strong>${r.label}</strong><small>${r.src}</small></span></label>`;
+const row = ([k, r]) => html`<label class="rule">${r.type === 'int' ? html`<input id="ru-${k}" data-rule="${k}" type="number" min="0" value="${state.rules[k]}">` : html`<input id="ru-${k}" data-rule="${k}" type="checkbox" ${state.rules[k] ? 'checked' : ''}>`}<span><strong>${r.label}</strong><small>${r.src}</small></span></label>`;
 function draw() {
   const e = Object.entries(RULES);
   render(root, html`<div class="band"><h1>Règles du combat</h1><dl class="facts">${FACTS.map(([a, b]) => html`<div><dt>${a}</dt><dd>${b}</dd></div>`)}</dl></div>

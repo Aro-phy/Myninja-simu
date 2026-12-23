@@ -46,14 +46,17 @@ export const TYPICAL = {
 };
 // Génome : { ids, carry, opener, eq: { id: { gear, acc } }, nat, aw } → formation complète avec stats du palier.
 export const postOf = (g, id) => (id === 'main' ? 'main' : id === g.carry ? 'carry' : id === g.opener ? 'opener' : byId(id).role);
-let BUILDS = TYPICAL;
+// Équipement mesuré : un jeu offensif (atk) et un jeu défensif (def) par poste. Le style est un gène de la formation.
+let BUILDS = { atk: TYPICAL, def: TYPICAL };
 export const setBuilds = (b) => { BUILDS = b; };
+// Règles de la recherche, ex. RULES='{"finalFloor":25}'.
+const RULES = JSON.parse(process.env.RULES || '{}');
 export function build(g, tier = TIER) {
   if (g.members) return g; // formation réelle
   const pos = { vanguard: 0, assaulter: 1, supporter: 0 };
   const f = { name: g.name || g.ids.map((id) => byId(id).name).join(' / '), carry: g.carry, opener: g.opener, members: [] };
   for (const id of ['main', ...g.ids]) {
-    const post = postOf(g, id), e = g.eq?.[id] || (id === 'xmas-rin' ? { gear: R(6, tier === 'T4' ? 'gear-susano' : 'gear-susano-up'), acc: R(4, 'acc-crystalys') } : BUILDS[post]);
+    const post = postOf(g, id), e = g.eq?.[id] || (id === 'xmas-rin' ? { gear: R(6, tier === 'T4' ? 'gear-susano' : 'gear-susano-up'), acc: R(4, 'acc-crystalys') } : BUILDS[g.style || 'atk'][post]);
     const m = { id, pos: id === 'main' ? 0 : pos[byId(id).role]++, natureLevel: 3, awakening: g.aw?.[id] ?? talentAwakenings(byId(id)).length, gear: e.gear, acc: e.acc };
     m.stats = tierStats(m, post, tier); f.members.push(m);
   }
@@ -64,12 +67,12 @@ export function build(g, tier = TIER) {
 // Duel jugé sur toute la plage de vitesses qu'on voit entre joueurs d'un même palier : on joue premier, puis second.
 const HANDICAP = [0.87, 0.96, 1.04, 1.15];
 export function judge(A, B, n = 16, seed = 1, rules) {
-  const m = createMatch(A, B, rules), k = Math.max(1, Math.round(n / 4));
-  const r = { win: 0, margin: 0, rounds: 0, slow: 0, fast: 0, slowRounds: 0, first: 0 };
+  const m = createMatch(A, B, { ...RULES, ...rules }), k = Math.max(1, Math.round(n / 4));
+  const r = { win: 0, margin: 0, own: 0, foe: 0, rounds: 0, slow: 0, fast: 0, slowRounds: 0, first: 0 };
   HANDICAP.forEach((h, j) => {
     m.setSpeed(0, h);
     const s = m.series(k, seed + 1000 * j), w = (s.wins[0] + s.draws / 2) / k;
-    r.win += w / 4; r.margin += (s.hpLeft[0] - s.hpLeft[1]) / k / 4; r.rounds += s.rounds / k / 4; r.first += s.first[0] / k / 4;
+    r.win += w / 4; r.margin += (s.hpLeft[0] - s.hpLeft[1]) / k / 4; r.own += s.hpLeft[0] / k / 4; r.foe += s.hpLeft[1] / k / 4; r.rounds += s.rounds / k / 4; r.first += s.first[0] / k / 4;
     if (j < 2) { r.slow += w / 2; r.slowRounds += s.rounds / k / 2; } else r.fast += w / 2;
   });
   r.score = 0.65 * r.win + 0.35 * (r.margin + 1) / 2;

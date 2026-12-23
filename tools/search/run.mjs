@@ -2,7 +2,7 @@
 // 1. équipements mesurés par poste ; 2. boucle « méta → meilleure réponse → réglage → équilibre » ; 3. tanks ; 4. contres ; 5. épreuve des règles incertaines.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { Pool, TIER, TYPICAL, build, byId, judge, engineTeam, postOf, rng, setBuilds, setsFor } from './lib.mjs';
-import { Synergy, bestResponse, buildsFrom, gearTables, keyOf, matrix, nash, randomTeam, rate, refine } from './core.mjs';
+import { STYLE, Synergy, bestResponse, buildsFrom, gearTables, keyOf, matrix, nash, randomTeam, rate, refine } from './core.mjs';
 import { panelMods } from '../../src/core/tiers.js';
 import { ninjaById } from '../../src/data/index.js';
 import { talentAwakenings } from '../../src/engine/kit.js';
@@ -23,24 +23,24 @@ for (const t of real) { // stuff inconnu : celui qu'on voit d'habitude à ce pos
 }
 const anchors = real.map((g) => ({ g, w: 0.3 / real.length }));
 const cc = (o) => o.ccRate || 0, none = [null, null, null, null];
-let B = Object.fromEntries(Object.entries(TYPICAL).map(([k, v]) => [k, { gear: [v.gear], acc: [v.acc] }]));
+let B = Object.fromEntries(Object.entries(TYPICAL).map(([k, v]) => [k, { gear: [v.gear], acc: [v.acc] }])); // candidats du réglage fin, les deux styles réunis
 const RIN = { gear: Array(6).fill(setsFor(TIER).gear.includes('gear-susano-up') ? 'gear-susano-up' : 'gear-susano'), acc: Array(4).fill('acc-crystalys') };
 async function measureGear(teams, foes) {
-  const T = await gearTables(pool, teams, foes, 4);
-  for (const p in T) B[p] = buildsFrom(T[p], 10, (x) => p !== 'opener' || cc(panelMods(x, none)) >= 20, (x) => p !== 'opener' || cc(panelMods([], x)) >= 60);
-  const best = {};
-  for (const p in B) best[p] = { gear: B[p].gear[0], acc: B[p].acc[0] };
-  // l'addition des paliers est une approximation : on vérifie en combat les combinaisons proposées
-  for (const p in T) {
-    const ctx = teams.filter((g) => ['main', ...g.ids].some((id) => postOf(g, id) === p)).slice(0, 8), c = [];
-    for (const gear of B[p].gear.slice(0, 8)) for (const acc of B[p].acc.slice(0, 5)) c.push({ gear, acc });
-    c.push(TYPICAL[p]);
-    const res = await pool.map(c.flatMap((e) => ctx.map((g) => { const id = ['main', ...g.ids].find((x) => postOf(g, x) === p); return [{ ...g, eq: { ...(g.eq || {}), [id]: e } }, foes.map((f) => f.g), 8, 31]; })), 8);
-    let bi = 0, bv = -1; const sc = c.map((_, i) => { let v = 0; for (let j = 0; j < ctx.length; j++) for (const x of res[i * ctx.length + j]) v += x.score; if (v > bv) { bv = v; bi = i; } return v / ctx.length / foes.length; });
-    best[p] = c[bi];
-    B[p].gear = [c[bi].gear, ...B[p].gear.filter((x) => x.join() !== c[bi].gear.join())]; B[p].acc = [c[bi].acc, ...B[p].acc.filter((x) => x.join() !== c[bi].acc.join())];
-    log(`stuff ${p} : ${[...new Set(best[p].gear)].join('+')} | ${[...new Set(best[p].acc)].join('+')} → ${sc[bi].toFixed(3)} (stuff courant ${sc[sc.length - 1].toFixed(3)})`);
+  const T = await gearTables(pool, teams, foes, 4), best = { atk: {}, def: {} }, cand = {}, targets = foes.map((f) => f.g);
+  for (const style of ['atk', 'def']) for (const p in T[style]) {
+    const opener = p === 'opener', c = buildsFrom(T[style][p], 10, (x) => !opener || cc(panelMods(x, none)) >= 20, (x) => !opener || cc(panelMods([], x)) >= 60);
+    // l'addition des paliers est une approximation : on vérifie en combat les combinaisons proposées
+    const ctx = teams.filter((g) => ['main', ...g.ids].some((id) => postOf(g, id) === p)).slice(0, 6), combos = [];
+    for (const gear of c.gear.slice(0, 7)) for (const acc of c.acc.slice(0, 5)) combos.push({ gear, acc });
+    combos.push(TYPICAL[p]);
+    const tasks = combos.flatMap((e) => ctx.map((g) => { const id = ['main', ...g.ids].find((x) => postOf(g, x) === p); return [{ ...g, style, eq: { ...(g.eq || {}), [id]: e } }, targets, 8, 31]; }));
+    const res = await pool.map(tasks, 8), note = combos.map((_, i) => { let v = 0; for (let k = 0; k < ctx.length; k++) for (const x of res[i * ctx.length + k]) v += STYLE[style](x); return v / ctx.length / targets.length; });
+    const top = note.indexOf(Math.max(...note)); best[style][p] = combos[top];
+    const o = (cand[p] ||= { gear: [], acc: [] }); o.gear.push(combos[top].gear, ...c.gear.slice(0, 5)); o.acc.push(combos[top].acc, ...c.acc.slice(0, 5));
+    log(`stuff ${style} ${p} : ${[...new Set(best[style][p].gear)].join('+')} | ${[...new Set(best[style][p].acc)].join('+')} → ${note[top].toFixed(3)} (courant ${note[note.length - 1].toFixed(3)})`);
   }
+  const uniq = (l) => [...new Map(l.map((x) => [x.join(), x])).values()];
+  for (const p in cand) B[p] = { gear: uniq(cand[p].gear), acc: uniq(cand[p].acc) };
   await pool.builds(best); setBuilds(best);
   writeFileSync(`${OUT}/stuff.json`, JSON.stringify({ tables: T, builds: B, best }));
 }
@@ -52,14 +52,14 @@ let meta = [...real, ...SEEDS], weight = meta.map(() => 1 / meta.length);
 const save = (extra = {}) => writeFileSync(`${OUT}/etat.json`, JSON.stringify({ tier: TIER, meta: meta.map((g, i) => ({ g: g.members ? { real: true, name: g.name, ids: g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : g, w: weight[i] })), ...extra }));
 const pick = (el, k, used = []) => { const o = []; for (const e of el) { if ([...used, ...o.map((x) => x.g)].some((g) => (g.ids || g.members.map((m) => m.id)).filter((id) => e.g.ids.includes(id)).length > 3)) continue; o.push(e); if (o.length >= k) break; } return o; };
 
-let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: SEEDS });
+let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: [...SEEDS, ...SEEDS.map((g) => ({ ...g, style: 'def' }))] });
 log('départ :', br.elite.slice(0, 3).map((e) => `${e.y.toFixed(3)} ${short(e.g)}`).join(' ; '));
 for (let l = 0; l < LOOPS; l++) {
   const foes = () => [...anchors, ...meta.map((g, i) => ({ g, w: 0.7 * weight[i] })).filter((x) => x.w > 0.01)];
-  if (l === 0 || l === 2 || l === 5) { await measureGear(pick(br.elite, 14).map((e) => e.g), foes().sort((a, b) => b.w - a.w).slice(0, 5)); if (l) meta = meta.filter((g) => !g.members); }
+  if (l === 0 || l === 1 || l === 3) { await measureGear(pick(br.elite, 14).map((e) => e.g), foes().sort((a, b) => b.w - a.w).slice(0, 5)); if (l) meta = meta.filter((g) => !g.members); }
   // nouvelle carte des synergies à chaque boucle : le méta a changé, les anciennes notes ne valent plus
   const s2 = new Synergy();
-  br = await bestResponse(pool, foes(), { gens: Math.ceil(18 * SPEED), size: 220, seed: 11 + l, syn: s2, start: [...br.elite.slice(0, 40).map((e) => e.g), ...meta.filter((g) => !g.members)].map(({ ids, carry, opener }) => ({ ids, carry, opener })) });
+  br = await bestResponse(pool, foes(), { gens: Math.ceil(18 * SPEED), size: 220, seed: 11 + l, syn: s2, start: [...br.elite.slice(0, 40).map((e) => e.g), ...meta.filter((g) => !g.members)].map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })) });
   // les réglages avancent ensemble : chacun attend souvent un petit lot, les autres occupent les processeurs
   const fresh = await Promise.all(pick(br.elite, Math.ceil(7 * SPEED)).map(async (e) => { const x = await tune(e.g, foes(), { n: 12, passes: l === LOOPS - 1 ? 2 : 1 }); log(`  réglage ${x.y0.toFixed(3)} → ${x.y.toFixed(3)} ${short(e.g)}`); return x; }));
   meta = [...meta, ...fresh.map((x) => x.g)];
@@ -92,7 +92,7 @@ const avg = (i, js) => js.reduce((a, j) => a + mx.W[i][j], 0) / js.length, range
 const rows = [];
 for (let i = 0; i < n; i++) {
   const g = finalists[i], foe = [{ g, w: 1 }];
-  const c = await bestResponse(pool, foe, { gens: Math.ceil(4 * SPEED), size: 100, seed: 71 + i, start: finalists.filter((x) => x !== g).map(({ ids, carry, opener }) => ({ ids, carry, opener })), n: 8 });
+  const c = await bestResponse(pool, foe, { gens: Math.ceil(4 * SPEED), size: 100, seed: 71 + i, start: finalists.filter((x) => x !== g).map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })), n: 8 });
   const q = await rate(pool, c.elite.slice(0, 6).map((e) => e.g), foe, 80, 6); let b = 0; q.forEach((x, k) => { if (x.r[0].win > q[b].r[0].win) b = k; });
   let counter = c.elite[b].g, cw = q[b].r[0]; const k = await tune(counter, foe, { n: 16, passes: 1 }); const kr = (await rate(pool, [k.g], foe, 200, 8))[0].r[0]; if (kr.win > cw.win - 0.03) { counter = k.g; cw = kr; }
   finalists.forEach((h, j) => { if (j !== i && mx.W[j][i] > cw.win) { counter = h; cw = { win: mx.W[j][i], slow: mx.D[j][i].slow, fast: mx.D[j][i].fast }; } });
@@ -102,7 +102,7 @@ for (let i = 0; i < n; i++) {
   rows.push({ g, share: eq[i], vsMeta: avg(i, range(0, n).filter((j) => j !== i)), vsReal: avg(i, range(n, all.length)), first: m(full[0], 'fast'), second: m(full[0], 'slow'), rounds: m(full[0], 'rounds'), counter, counterWin: cw.win, without: Object.fromEntries(g.ids.map((id, k2) => [id, m(without[k2], 'win')])), full: m(full[0], 'win') });
   log(`${(100 * eq[i]).toFixed(0)} % | méta ${(100 * rows[i].vsMeta).toFixed(0)} % | réelles ${(100 * rows[i].vsReal).toFixed(0)} % | ${short(g)}  ← contre ${(100 * cw.win).toFixed(0)} % ${short(counter)}`);
 }
-const RULESETS = { 'sans bonus tardifs': { lateSelf: false }, 'cumul des bonus': { sameIcon: false }, 'soins sans critique': { healCrit: false }, 'fury critique': { furyCrit: true }, 'Forbid Fury bloquant': { forbidFuryStops: true } };
+const RULESETS = { 'sans bonus tardifs': { lateSelf: false }, 'cumul des bonus': { sameIcon: false }, 'soins sans critique': { healCrit: false }, 'fury critique': { furyCrit: true }, 'réduction finale sans minimum': { finalFloor: 0 }, 'Forbid Fury bloquant': { forbidFuryStops: true } };
 const robust = {}; for (const [k, r] of Object.entries(RULESETS)) { const q = await matrix(pool, finalists, 40, 303, r); robust[k] = finalists.map((_, i) => range(0, n).filter((j) => j !== i).reduce((a, j) => a + q.W[i][j], 0) / (n - 1)); }
 rows.forEach((x, i) => { x.robust = Object.fromEntries(Object.keys(robust).map((k) => [k, robust[k][i]])); });
 const s = globalThis.lastSyn;

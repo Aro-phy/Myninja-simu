@@ -43,15 +43,17 @@ Les règles non confirmées sont dans `src/engine/rules.js` (`sure: false`), bas
 
 ## 5. Recherche (`tools/search/`)
 
-`TIER=T3 LOOPS=5 OUT=/dossier/privé PRIVATE=/module/privé.mjs node tools/search/run.mjs`
+`TIER=T3 LOOPS=4 RULES='{"finalFloor":40}' OUT=/dossier/privé PRIVATE=/module/privé.mjs node tools/search/run.mjs`
 
 Exigences des joueurs : jamais sans équipement ; un noyau dealer + support de contrôle, sans figer lequel ; des greffes qui servent le noyau ; formations spécialisées acceptées ; au moins un bonus de nature par ninja ; chaque éveil essayé ; un contre pour chaque formation retenue ; ne pas partir des formations des joueurs.
 
-1. **Équipement mesuré.** Chaque palier de set est posé sur des formations variées et noté en combat, poste par poste ; les meilleures combinaisons sont vérifiées entières. L'opener garde de la chance de contrôle.
+1. **Équipement mesuré.** Chaque palier de set est posé sur des formations variées et noté en combat, poste par poste ; les meilleures combinaisons sont vérifiées entières. L'opener garde de la chance de contrôle. Chaque poste reçoit **deux jeux**, offensif et défensif, et le style est un gène de la formation : avec un seul jeu, celui du méta courant, les formations d'attaque étaient jugées en stuff de tank et disparaissaient.
 2. **Boucle de méta.** On cherche la meilleure réponse au méta courant (évolution guidée par un modèle d'apports et de synergies), on règle natures, équipement et éveils, on ajoute les meilleures, puis on calcule l'**équilibre** : la part de chaque formation quand plus personne n'a intérêt à changer. Cela remplace la moyenne contre une liste fixe, qui récompensait les formations fortes contre des adversaires que personne ne joue.
 3. **Vitesse neutralisée.** Chaque duel est joué avec −13, −4, +4 et +15 % de vitesse : on distingue une formation forte d'une formation qui ne gagne qu'en jouant première.
 4. **Tanks à part.** Note = victoires contre les tanks (70 %) et tenue en jouant second contre les meilleures attaques (30 %), en **produit** : 70 / 30 passe devant 90 / 0.
 5. **Épreuve finale.** Tournoi complet, meilleur contre de chacune, utilité de chaque ninja (on le retire), et stabilité quand on bascule chaque règle incertaine.
+
+**Rester dans ce qui a été observé.** La réduction finale se retranche des dégâts finaux sans minimum connu : au-delà de 100 %, plus rien ne passe. Une première recherche a convergé vers des formations intouchables qui gagnaient toutes au bout des 20 rounds. Aucun combat entre formations relevées en jeu n'approche ce cas, donc la recherche laisse toujours passer 40 % (`finalFloor`) et vérifie ensuite les résultats sans ce minimum. À confirmer en jeu.
 
 Une formation tank « bat les autres tanks d'abord ». La résistance au contrôle seule ne fait jamais gagner. Un dealer de tank porte un stuff mixte.
 

@@ -8,6 +8,7 @@ export const RULES = {
   deathStopsTalents: { v: true, label: 'Les talents s’arrêtent à la mort du ninja', src: 'Confirmé en jeu.', sure: true },
   lateSelf: { v: true, label: 'Bonus « soi-même » écrits après la ligne « alliés » : comptés en combat', src: 'L’écran ne contient que la première ligne du talent (ex. PV +100 % de Warrior Sakura).', sure: false },
   sameIcon: { v: true, label: 'Un même bonus temporaire ne se cumule pas (le dernier remplace, même plus faible)', src: 'Guide NWO, confirmé en jeu. Deux « attaque + » de valeurs différentes comptent comme le même.', sure: false },
+  finalFloor: { v: 0, label: 'Part des dégâts qui passe toujours malgré la réduction finale (%)', src: 'La formule connue n’a pas de minimum : à 100 % de réduction finale de plus que l’adversaire, plus rien ne passe. À confirmer en jeu.', sure: false, type: 'int' },
   healCrit: { v: true, label: 'Les soins peuvent être critiques', src: 'Guide des stats : le critique s’applique aussi aux soins.', sure: false },
   furyCrit: { v: false, label: 'La fury rendue peut être critique', src: 'Écrit dans le guide des stats, mais jamais vu chiffré.', sure: false },
   forbidFuryStops: { v: false, label: 'Forbid Fury empêche aussi d’agir', src: 'Le texte dit seulement « interdit la fury ». Ancien simulateur : empêchait d’agir.', sure: false },

@@ -18,6 +18,8 @@ export function diagnose(r, teams) {
     const weak = s.filter((x) => x.team === t && x.air > 700), over = s.filter((x) => x.team === t && x.dr > 800);
     if (weak.length) out.push({ team: t, title: 'Absorption au plafond', text: `pour ${weak.map((x) => x.name).join(', ')} : au-dessus de 700 %, elle ne protège plus.` });
     if (over.length) out.push({ team: t, title: 'Dégâts au plafond', text: `pour ${over.map((x) => x.name).join(', ')} : au-dessus de 800 %, le surplus est perdu.` });
+    const hitters = s.filter((x) => x.team !== t).sort((a, b) => b.atk - a.atk), safe = s.filter((x) => x.team === t && x.finalReduction - hitters[0].finalDmg >= 100);
+    if (safe.length && !(r.floor > 0)) out.unshift({ team: t, title: 'Réduction finale au-delà de 100 % :', text: `${hitters[0].name} n’inflige aucun dégât direct à ${safe.map((x) => x.name).join(', ')}. C’est la formule connue, mais ce cas n’a jamais été observé en jeu (page Règles).` });
     const healed = sum(t, 'healed'), taken = sum(t, 'taken');
     if (healed / Math.max(1, taken) > 0.5) out.push({ team: t, title: `${name(t)} se soigne beaucoup :`, text: `${pct(healed / taken)} des dégâts reçus sont rendus. L’anti-soin serait efficace contre elle.` });
     if (teams[t].members.length > 1) {

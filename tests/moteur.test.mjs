@@ -28,6 +28,10 @@ test('dégâts finaux et réduction finale', () => {
   const a = ninja({ stats: fast, talents: [self('finalDmg', 50)] }), b = ninja({ talents: [self('finalReduction', 20)] });
   near(first(fight(a, b), 'hit').v, 1.3e6);
 });
+test('réduction finale au-delà de 100 % : rien ne passe, sauf minimum choisi', () => {
+  const a = () => ninja({ stats: fast }), b = () => ninja({ talents: [self('finalReduction', 150)] });
+  assert.equal(first(fight(a(), b()), 'hit').v, 0); near(first(fight(a(), b(), { finalFloor: 40 }), 'hit').v, 4e5);
+});
 test('critique +50 %, blocage −33 %', () => {
   near(first(fight(ninja({ stats: { ...fast, crit: 200 } }), ninja(), { statCap: 0 }), 'hit').v, 1.5e6);
   near(first(fight(ninja({ stats: fast }), ninja({ stats: { block: 200 } }), { statCap: 0 }), 'hit').v, 0.67e6);
