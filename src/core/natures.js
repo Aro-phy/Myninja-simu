@@ -46,3 +46,9 @@ export function rankNatures(f, limit = 8) {
   return out.sort((a, b) => b.v - a.v).slice(0, limit);
 }
 export const withNatures = (f, nat) => ({ ...f, members: f.members.map((m) => ({ ...m, nature: nat[m.id] || 'none' })) });
+// Ninjas qui ne profitent d'aucun bonus lié à leur nature (ni renforcement par un allié, ni talent, compétence ou équipement).
+export function withoutNatureBonus(f) {
+  const lines = natureLines(f), ms = f.members.filter((m) => !ninjaById.get(m.id).isMain);
+  return ms.filter((m) => !ms.some((o) => o !== m && NATURE_BOOSTS[o.nature] === m.nature)
+    && !lines.some((l) => l.v > 0 && l.natures.includes(m.nature) && !(l.notSelf && l.from.id === m.id) && (!l.role.length || l.role.includes(ninjaById.get(m.id).role)))).map((m) => m.id);
+}

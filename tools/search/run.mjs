@@ -1,6 +1,6 @@
 // Recherche complète d'un palier : TIER=T3 OUT=/chemin node tools/search/run.mjs
 // 1. équipements mesurés par poste ; 2. boucle « méta → meilleure réponse → réglage → équilibre » ; 3. tanks ; 4. contres ; 5. épreuve des règles incertaines.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { Pool, TIER, TYPICAL, build, byId, judge, engineTeam, postOf, rng, setBuilds, setsFor } from './lib.mjs';
 import { STYLE, Synergy, bestResponse, buildsFrom, gearTables, keyOf, matrix, nash, randomTeam, rate, refine } from './core.mjs';
 import { panelMods } from '../../src/core/tiers.js';
@@ -25,8 +25,9 @@ const anchors = real.map((g) => ({ g, w: 0.3 / real.length }));
 const cc = (o) => o.ccRate || 0, none = [null, null, null, null];
 let B = Object.fromEntries(Object.entries(TYPICAL).map(([k, v]) => [k, { gear: [v.gear], acc: [v.acc] }])); // candidats du réglage fin, les deux styles réunis
 const RIN = { gear: Array(6).fill(setsFor(TIER).gear.includes('gear-susano-up') ? 'gear-susano-up' : 'gear-susano'), acc: Array(4).fill('acc-crystalys') };
+let LAST = { atk: TYPICAL, def: TYPICAL }; // un poste absent des formations du moment garde son dernier stuff mesuré
 async function measureGear(teams, foes) {
-  const T = await gearTables(pool, teams, foes, 4), best = { atk: {}, def: {} }, cand = {}, targets = foes.map((f) => f.g);
+  const T = await gearTables(pool, teams, foes, 4), best = { atk: { ...LAST.atk }, def: { ...LAST.def } }, cand = {}, targets = foes.map((f) => f.g);
   for (const style of ['atk', 'def']) for (const p in T[style]) {
     const opener = p === 'opener', c = buildsFrom(T[style][p], 10, (x) => !opener || cc(panelMods(x, none)) >= 20, (x) => !opener || cc(panelMods([], x)) >= 60);
     // l'addition des paliers est une approximation : on vérifie en combat les combinaisons proposées
@@ -41,7 +42,7 @@ async function measureGear(teams, foes) {
   }
   const uniq = (l) => [...new Map(l.map((x) => [x.join(), x])).values()];
   for (const p in cand) B[p] = { gear: uniq(cand[p].gear), acc: uniq(cand[p].acc) };
-  await pool.builds(best); setBuilds(best);
+  LAST = best; await pool.builds(best); setBuilds(best);
   writeFileSync(`${OUT}/stuff.json`, JSON.stringify({ tables: T, builds: B, best }));
 }
 const rin = (g) => (g.ids.includes('xmas-rin') ? { ...g, eq: { ...(g.eq || {}), 'xmas-rin': RIN } } : g);
@@ -52,11 +53,17 @@ let meta = [...real, ...SEEDS], weight = meta.map(() => 1 / meta.length);
 const save = (extra = {}) => writeFileSync(`${OUT}/etat.json`, JSON.stringify({ tier: TIER, meta: meta.map((g, i) => ({ g: g.members ? { real: true, name: g.name, ids: g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : g, w: weight[i] })), ...extra }));
 const pick = (el, k, used = []) => { const o = []; for (const e of el) { if ([...used, ...o.map((x) => x.g)].some((g) => (g.ids || g.members.map((m) => m.id)).filter((id) => e.g.ids.includes(id)).length > 3)) continue; o.push(e); if (o.length >= k) break; } return o; };
 
-let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: [...SEEDS, ...SEEDS.map((g) => ({ ...g, style: 'def' }))] });
+// Reprise après une coupure : RESUME=n relit l'état et repart à la boucle n.
+const FROM = +process.env.RESUME || 0;
+if (FROM) {
+  const e = JSON.parse(readFileSync(`${OUT}/etat.json`)), g = JSON.parse(readFileSync(`${OUT}/stuff.json`));
+  meta = e.meta.map((x) => (x.g.real ? real.find((t) => t.name === x.g.name) : x.g)); weight = e.meta.map((x) => x.w); B = g.builds; LAST = { atk: { ...TYPICAL, ...g.best.atk }, def: { ...TYPICAL, ...g.best.def } }; await pool.builds(LAST); setBuilds(LAST);
+}
+let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: [...meta.filter((g) => !g.members).map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })), ...SEEDS, ...SEEDS.map((g) => ({ ...g, style: 'def' }))] });
 log('départ :', br.elite.slice(0, 3).map((e) => `${e.y.toFixed(3)} ${short(e.g)}`).join(' ; '));
-for (let l = 0; l < LOOPS; l++) {
+for (let l = FROM; l < LOOPS; l++) {
   const foes = () => [...anchors, ...meta.map((g, i) => ({ g, w: 0.7 * weight[i] })).filter((x) => x.w > 0.01)];
-  if (l === 0 || l === 1 || l === 3) { await measureGear(pick(br.elite, 14).map((e) => e.g), foes().sort((a, b) => b.w - a.w).slice(0, 5)); if (l) meta = meta.filter((g) => !g.members); }
+  if (l !== FROM ? l === 1 || l === 3 : !FROM) { await measureGear(pick(br.elite, 14).map((e) => e.g), foes().sort((a, b) => b.w - a.w).slice(0, 5)); if (l) meta = meta.filter((g) => !g.members); }
   // nouvelle carte des synergies à chaque boucle : le méta a changé, les anciennes notes ne valent plus
   const s2 = new Synergy();
   br = await bestResponse(pool, foes(), { gens: Math.ceil(18 * SPEED), size: 220, seed: 11 + l, syn: s2, start: [...br.elite.slice(0, 40).map((e) => e.g), ...meta.filter((g) => !g.members)].map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })) });
