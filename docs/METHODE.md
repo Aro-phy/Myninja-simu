@@ -60,7 +60,8 @@ Exigences des joueurs : jamais sans équipement ; un noyau dealer + support de c
 4. **L'opener garde son contrôle** : au moins 40 % de chance par l'équipement et 100 % par les accessoires (4 pièces et un jeu complet). Sans cela il ne passe pas les 200 % de résistance des attaquants récents.
 5. **Des adversaires de chaque sorte** : formations réelles (30 %), tanks d'entraînement (15 %), méta du moment (55 %).
 6. **Classements séparés.** Attaque : formations n'ayant pas plus de deux ninjas en commun, notées à parts égales contre les miroirs, les autres attaques, les tanks et les formations réelles. Sans le ninja dominant : ce que joue quelqu'un qui ne l'a pas. Tanks : victoires contre les tanks (70 %) et tenue contre les meilleures attaques (30 %), en **produit** ; stuff mesuré dans des tanks ; une formation qui tue les tanks en moins de 8 rounds est une attaque, pas une tank.
-7. **Épreuve finale.** Tournoi complet, meilleur contre de chacune, utilité de chaque ninja (on le retire), et stabilité quand on bascule chaque règle incertaine.
+7. **Stuff d'attaque jugé contre des tanks.** Entre deux attaques, la première à jouer gagne en un round quel que soit le stuff : le régler là-dessus revient à le tirer au sort. Il est donc choisi sur la vitesse à percer les meilleures tanks. `FINISH=1` refait seulement cette étape et le tournoi.
+8. **Épreuve finale.** Tournoi complet, meilleur contre de chacune, utilité de chaque ninja (on le retire), et stabilité quand on bascule chaque règle incertaine.
 
 **Rester dans ce qui a été observé.** La réduction finale se retranche des dégâts finaux sans minimum connu : au-delà de 100 %, plus rien ne passe. Une première recherche a convergé vers des formations intouchables qui gagnaient toutes au bout des 20 rounds. Aucun combat entre formations relevées en jeu n'approche ce cas, donc la recherche laisse toujours passer 40 % (`finalFloor`) et vérifie ensuite les résultats sans ce minimum. À confirmer en jeu.
 

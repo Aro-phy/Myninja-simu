@@ -16,6 +16,7 @@ const short = (g) => g.name && g.members ? g.name : g.ids.map((id) => byId(id).n
 // Adversaires connus : module privé facultatif, hors du dépôt (PRIVATE=/chemin.mjs exporte loadReal et seeds).
 const known = process.env.PRIVATE ? await import(process.env.PRIVATE) : null;
 const SEEDS = known?.seeds || [];
+let lastSyn = null;
 const real = (known ? known.loadReal({ ninjaById, talentAwakenings }) : []).filter((t) => t.tier === TIER);
 for (const t of real) { // stuff inconnu : celui qu'on voit d'habitude à ce poste
   const o = t.members.filter((m) => m.id !== 'main'), carry = o.filter((m) => byId(m.id).role !== 'supporter').sort((a, b) => b.stats.atk - a.stats.atk)[0], op = o.filter((m) => m !== carry && byId(m.id).role === 'supporter').sort((a, b) => b.stats.speed - a.stats.speed)[0];
@@ -55,6 +56,7 @@ const tune = (g, foes, o) => refine(pool, rin(g), foes, B, { ...o, fixed: { 'xma
 if (!SEEDS.length && !real.length) for (const r = rng(1); SEEDS.length < 6;) SEEDS.push(randomTeam(r));
 let meta = [...real, ...SEEDS], weight = meta.map(() => 1 / meta.length);
 const save = (extra = {}) => writeFileSync(`${OUT}/etat.json`, JSON.stringify({ tier: TIER, meta: meta.map((g, i) => ({ g: g.members ? { real: true, name: g.name, ids: g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : g, w: weight[i] })), ...extra }));
+const slim = (x) => ({ ...x, g: x.g.members ? { real: true, name: x.g.name, ids: x.g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : x.g });
 const pick = (el, k, used = [], share = 3) => { const o = []; for (const e of el) { if ([...used, ...o.map((x) => x.g)].some((g) => (g.ids || g.members.map((m) => m.id)).filter((id) => e.g.ids.includes(id)).length > share)) continue; o.push(e); if (o.length >= k) break; } return o; };
 
 // Reprise après une coupure : RESUME=n relit l'état et repart à la boucle n.
@@ -63,6 +65,11 @@ if (FROM) {
   const e = JSON.parse(readFileSync(`${OUT}/etat.json`)), g = JSON.parse(readFileSync(`${OUT}/stuff.json`));
   meta = e.meta.map((x) => (x.g.real ? real.find((t) => t.name === x.g.name) : x.g)); weight = e.meta.map((x) => x.w); B = g.builds; LAST = { atk: { ...TYPICAL, ...g.best.atk }, def: { ...TYPICAL, ...g.best.def } }; await pool.builds(LAST); setBuilds(LAST);
 }
+// FINISH=1 : reprend les formations trouvées (avant-final.json) et refait seulement le stuff d'attaque et le tournoi.
+let best = [], without1 = [], star = null, tankRows = [], synergy = null; const FINISH = +process.env.FINISH;
+if (FINISH) {
+  const e = JSON.parse(readFileSync(`${OUT}/avant-final.json`)); ({ best, without1, star, synergy } = e); tankRows = e.tankRows.map((x) => (x.g.real ? { ...x, g: real.find((t) => t.name === x.g.name) } : x));
+} else {
 let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: [...meta.filter((g) => !g.members).map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })), ...SEEDS, ...SEEDS.map((g) => ({ ...g, style: 'def' }))] });
 log('départ :', br.elite.slice(0, 3).map((e) => `${e.y.toFixed(3)} ${short(e.g)}`).join(' ; '));
 for (let l = FROM; l < LOOPS; l++) {
@@ -79,14 +86,14 @@ for (let l = FROM; l < LOOPS; l++) {
   meta = order.map((x) => x.g); weight = order.map((x) => x.w); const sw = weight.reduce((a, b) => a + b, 0); weight = weight.map((x) => x / sw);
   save({ syn: { a: [...s2.a], p: [...s2.p].filter((x) => Math.abs(x[1]) > 0.01), n: [...s2.n] } });
   log(`boucle ${l + 1} — méta : ${meta.slice(0, 6).map((g, i) => `${(100 * weight[i]).toFixed(0)} % ${short(g)}`).join(' ; ')}`);
-  globalThis.lastSyn = s2;
+  lastSyn = s2;
 }
 // --- formations d'attaque vraiment différentes : deux ninjas communs au plus, sinon le classement répète dix fois la même
 const field = [...anchors, ...meta.map((g, i) => ({ g, w: LIVE * weight[i] })).filter((x) => x.w > 0.01)];
-const best = await Promise.all(pick([...meta.filter((g) => !g.members).map((g) => ({ g })), ...br.elite], 9, [], 2).map(async (e) => { const x = await tune(e.g, field, { n: 12, passes: e.g.eq ? 1 : 2 }); log(`  retenue ${x.y.toFixed(3)} ${short(x.g)}`); return x.g; }));
+best = await Promise.all(pick([...meta.filter((g) => !g.members).map((g) => ({ g })), ...br.elite], 9, [], 2).map(async (e) => { const x = await tune(e.g, field, { n: 12, passes: e.g.eq ? 1 : 2 }); log(`  retenue ${x.y.toFixed(3)} ${short(x.g)}`); return x.g; }));
 // --- sans le ninja dominant : ce que joue quelqu'un qui ne l'a pas, contre le même méta
 const count = {}; for (const g of meta.filter((x) => !x.members).slice(0, 10)) for (const id of g.ids) count[id] = (count[id] || 0) + 1;
-const star = Object.entries(count).sort((a, b) => b[1] - a[1])[0], without1 = [];
+star = Object.entries(count).sort((a, b) => b[1] - a[1])[0];
 if (star && star[1] >= 6) {
   const F = [...anchors, ...meta.map((g, i) => ({ g, w: LIVE * weight[i] })).filter((x) => x.w > 0.01)], no = (g) => !g.ids.includes(star[0]);
   const b = await bestResponse(pool, F, { gens: Math.ceil(14 * SPEED), size: 200, seed: 31, ok: no, start: br.elite.map((e) => e.g).filter(no).slice(0, 30) });
@@ -111,8 +118,20 @@ for (let l = 0; l < 3; l++) {
 tanks = tanks.map((g) => (g.members || g.eq ? g : { ...g, eq: Object.fromEntries(build(g).members.map((m) => [m.id, { gear: m.gear, acc: m.acc }])) })); // leur stuff est figé avant de rendre celui des attaques
 LAST = offence; B = offenceB; await pool.builds(LAST); setBuilds(LAST);
 const TF = tankFoes(tanks), tr = await rate(pool, tanks, TF, 60, 5);
-const tankRows = tanks.map((g, i) => { const v = tr[i].r.filter((_, j) => TF[j].t && j !== i), d = tr[i].r.filter((_, j) => !TF[j].t), m = (a, h) => a.reduce((s, y) => s + h(y), 0) / a.length; return { g, y: tr[i].y, tanks: m(v, (x) => x.win), dps: m(d, (x) => x.win), hold: m(d, hold), rounds: m(d, (x) => x.slowRounds), length: m(v, (x) => x.rounds) }; }).sort((a, b) => b.y - a.y);
+tankRows = tanks.map((g, i) => { const v = tr[i].r.filter((_, j) => TF[j].t && j !== i), d = tr[i].r.filter((_, j) => !TF[j].t), m = (a, h) => a.reduce((s, y) => s + h(y), 0) / a.length; return { g, y: tr[i].y, tanks: m(v, (x) => x.win), dps: m(d, (x) => x.win), hold: m(d, hold), rounds: m(d, (x) => x.slowRounds), length: m(v, (x) => x.rounds) }; }).sort((a, b) => b.y - a.y);
 log('tanks :', tankRows.slice(0, 5).map((x) => `${x.y.toFixed(2)} (tanks ${(100 * x.tanks).toFixed(0)} %, tenue ${x.rounds.toFixed(0)} rounds) ${x.g.members ? x.g.name : short(x.g)}`).join(' ; '));
+synergy = { mu: lastSyn.mu, a: [...lastSyn.a], n: [...lastSyn.n], p: [...lastSyn.p].filter((x) => Math.abs(x[1]) > 0.004) };
+writeFileSync(`${OUT}/avant-final.json`, JSON.stringify({ best, without1, star, synergy, tankRows: tankRows.map(slim) }));
+}
+// --- stuff d'attaque : entre attaques, le premier qui joue gagne en un round quel que soit son stuff. Il se juge donc sur la vitesse à percer des tanks.
+const walls = [...tankRows.filter((x) => !x.g.members).slice(0, 4).map((x) => x.g), ...real.filter((t) => t.tank)];
+const breaking = (g, list) => { const f = [...walls.map((h) => ({ g: h, w: 1 })), ...real.map((h) => ({ g: h, w: 0.25 })), ...list.filter((h) => h !== g).slice(0, 3).map((h) => ({ g: h, w: 0.5 }))], W = f.reduce((a, x) => a + x.w, 0); f.combine = (r) => r.reduce((a, x, i) => a + f[i].w * (0.55 * x.win + 0.35 * x.win * (1 - x.rounds / 20) + 0.1 * (1 - x.foe)), 0) / W; return f; };
+await measureGear([...best, ...without1.slice(0, 3)].map((g) => ({ ...g, style: 'atk' })), walls.slice(0, 5).map((g) => ({ g, w: 1 })), ['atk']);
+const arm = (list) => Promise.all(list.map(async (g) => {
+  const F = breaking(g, list), { eq, ...bare } = g, o = { n: 16, passes: 1, margin: 0.004 }, two = await Promise.all([tune(g, F, o), tune({ ...bare, style: 'atk' }, F, o)]), [p, q] = await rate(pool, two.map((x) => x.g), F, 60, 21);
+  log(`  armée ${p.y.toFixed(3)} / ${q.y.toFixed(3)} ${short(g)}`); return q.y > p.y ? two[1].g : two[0].g;
+}));
+best = await arm(best); without1 = await arm(without1);
 
 // --- classement final, contres, règles incertaines
 const finalists = [...best, ...without1.slice(0, 4), ...tankRows.filter((x) => !x.g.members).slice(0, 3).map((x) => x.g)].filter((g, i, a) => a.findIndex((h) => keyOf(h) === keyOf(g)) === i);
@@ -141,6 +160,5 @@ for (let i = 0; i < n; i++) {
 const RULESETS = { 'sans bonus tardifs': { lateSelf: false }, 'cumul des bonus': { sameIcon: false }, 'soins sans critique': { healCrit: false }, 'fury critique': { furyCrit: true }, 'réduction finale sans minimum': { finalFloor: 0 }, 'Forbid Fury bloquant': { forbidFuryStops: true } };
 const robust = {}; for (const [k, r] of Object.entries(RULESETS)) { const q = await matrix(pool, finalists, 40, 303, r); robust[k] = finalists.map((_, i) => range(0, n).filter((j) => j !== i).reduce((a, j) => a + q.W[i][j], 0) / (n - 1)); }
 rows.forEach((x, i) => { x.robust = Object.fromEntries(Object.keys(robust).map((k) => [k, robust[k][i]])); });
-const s = globalThis.lastSyn;
-writeFileSync(`${OUT}/resultat.json`, JSON.stringify({ tier: TIER, star: star?.[1] >= 6 ? star[0] : null, rows, W: mx.W, D: mx.D, names: all.map(short), real: real.map((t) => t.name), tankRows: tankRows.map((x) => ({ ...x, g: x.g.members ? { real: true, name: x.g.name, ids: x.g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : x.g })), syn: { mu: s.mu, a: [...s.a], n: [...s.n], p: [...s.p].filter((x) => Math.abs(x[1]) > 0.004) }, minutes: (Date.now() - t0) / 60000 }));
+writeFileSync(`${OUT}/resultat.json`, JSON.stringify({ tier: TIER, star: star?.[1] >= 6 ? star[0] : null, rows, W: mx.W, D: mx.D, names: all.map(short), real: real.map((t) => t.name), tankRows: tankRows.map(slim), syn: synergy, minutes: (Date.now() - t0) / 60000 }));
 log('fini'); await pool.close();

@@ -94,7 +94,7 @@ export async function bestResponse(pool, foes, { gens = 12, size = 160, seed = 1
 // --- équipements : valeur mesurée de chaque palier de set à chaque poste, dans de vraies formations contre de vrais adversaires
 const six = (a) => { const o = []; for (const [id, n] of a) for (let i = 0; i < n; i++) o.push(id); while (o.length < 6) o.push(null); return o; };
 // Un même combat, deux lectures : ce que le stuff enlève à l'adversaire, ou ce qu'il garde à l'équipe.
-export const STYLE = { atk: (x) => 0.5 * x.win + 0.5 * (1 - x.foe), def: (x) => 0.5 * x.win + 0.5 * x.own };
+export const STYLE = { atk: (x) => 0.4 * x.win + 0.3 * x.win * (1 - x.rounds / 20) + 0.3 * (1 - x.foe), def: (x) => 0.5 * x.win + 0.5 * x.own };
 export async function gearTables(pool, teams, foes, n = 8, only = null) {
   const S = setsFor(TIER), out = {};
   for (const post of only || Object.keys(TYPICAL)) {
