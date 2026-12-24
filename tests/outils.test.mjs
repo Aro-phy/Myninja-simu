@@ -1,4 +1,7 @@
 // Fichiers, natures, stats types, propositions, lecture des fiches et des captures.
+import { findSets } from '../src/ui/setpicker.js';
+import { findNinja } from '../src/core/names.js';
+import { assign, gather, stills } from '../src/core/video.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ninjaById } from '../src/data/index.js';
@@ -41,3 +44,19 @@ test('texte lu sur une capture', () => {
   assert.deepEqual(r.stats, { hp: 72284592, atk: 25928334, pdef: 5550828, mdef: 8283397, speed: 24156684, fury: 103, dr: 409.4, air: 290.5, hit: 355.5, dodge: 62.3, crit: 90, antiCrit: 90, sAtk: 90, block: 81, punch: 93.8, aid: 42.8 }); assert.deepEqual(r.missing, []);
 });
 test('personnage : tous les ninjas par défaut existent', () => { for (const m of F().members) assert.ok(ninjaById.has(m.id)); });
+test('recherche d’un set par nom ou par bonus', () => {
+  assert.ok(findSets('gear', 'all', 'susano').every((x) => /susano/i.test(x.set.name)));
+  const cc = findSets('acc', 'all', 'chance de contrôle'); assert.ok(cc.some((x) => x.set.id === 'acc-crystalys') && !cc.some((x) => x.set.id === 'acc-iron-will'));
+  assert.ok(findSets('gear', '0', 'chance de contrôle').length < findSets('gear', 'all', 'chance de contrôle').length); // une seule paire ne donne pas les bonus des 4 pièces
+});
+test('nom d’un ninja lu avec des fautes', () => {
+  assert.equal(findNinja('Kamado Nezuk0 Niv 2RI50 Vie 81000000'), 'kamado-nezuko'); assert.equal(findNinja('GUERRIER SAKURA'), 'warrior-sakura'); assert.equal(findNinja('Vie Vitesse Attaque Contre'), null);
+});
+test('vidéo : un écran par ninja, morceaux réunis, attribution', () => {
+  const px = (v) => new Uint8Array(400).fill(v), film = [10, 10, 10, 90, 90, 90, 200, 200, 200].map((v, i) => ({ t: i / 3, px: px(v) }));
+  assert.equal(stills(film).length, 3);
+  const read = (stats, id = null) => ({ stats, found: Object.keys(stats), id }), a = { hp: 8e7, atk: 1e7, pdef: 7e6, mdef: 8e6, speed: 2e7 };
+  const g = gather([read(a), read({ ...a, dr: 400 }, 'xmas-rin'), read({ hp: 6e7, atk: 4e7, pdef: 9e6, mdef: 6e6, speed: 1e7 }), read({ hp: 1 })]);
+  assert.equal(g.length, 2); assert.equal(g[0].stats.dr, 400); assert.equal(g[0].id, 'xmas-rin');
+  assert.deepEqual(assign(g, [{ id: 'main', stats: {} }, { id: 'xmas-rin', stats: {} }]), ['xmas-rin', 'main']);
+});

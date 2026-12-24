@@ -34,9 +34,16 @@ Les règles non confirmées sont dans `src/engine/rules.js` (`sure: false`), bas
 - Un miroir se joue à la vitesse : 0,5 % d'écart suffit presque toujours.
 - À une question de gain, répondre par **le gain seulement**.
 
+## Ce qui décide un combat PvP (joueur, 24/12)
+
+- **Un ninja récent se monte plus facilement**, surtout en vitesse : même niveau, même stuff, même investissement, il a plus de stats (croissance de la carte et vitesse de naissance). Xmas Rin, la plus récente, agit donc en premier. Ne jamais neutraliser cet avantage dans une recherche.
+- **Le contrôle est toujours plus efficace que l'anti-contrôle** (jusqu'à environ 335 % de chance contre 275 % de résistance). Une tank, même tout en résistance, tient rarement face à une formation d'attaque qui contrôle.
+- Donc **les formations d'attaque doivent prendre la majorité des places**, et les tanks ont **leur propre classement**. Une recherche qui ne sort que des tanks est fausse : chercher l'erreur avant de livrer.
+- Si le texte le dit, il le dit : appliquer sans demander.
+
 ## 4. Stats types (`src/core/tiers.js`)
 
-- Quatre paliers : rangs 1–10, 11–30, 50–80, 87–120. Un budget par palier, réparti par poste, puis multiplié par la croissance de la carte (un vieux ninja rend moins pour le même investissement).
+- Quatre paliers : rangs 1–10, 11–30, 50–80, 87–120. Un budget par palier, réparti par poste, puis multiplié par la croissance de la carte (un vieux ninja rend moins pour le même investissement) ; la vitesse compte aussi la vitesse de naissance.
 - On compare toujours des formations du **même palier**. Une formation réelle garde ses vraies stats.
 - Équipement : améliorés de T1 à T3, jamais en T4 ; accessoires jamais améliorés ; Warlord R4 et accessoires R1 (R5 et R2 en T1). Un changement de set modifie les stats d'écran de l'écart entre les deux.
 - Fury de départ : au moins 100, sauf le personnage principal.
@@ -49,9 +56,11 @@ Exigences des joueurs : jamais sans équipement ; un noyau dealer + support de c
 
 1. **Équipement mesuré.** Chaque palier de set est posé sur des formations variées et noté en combat, poste par poste ; les meilleures combinaisons sont vérifiées entières. L'opener garde de la chance de contrôle. Chaque poste reçoit **deux jeux**, offensif et défensif, et le style est un gène de la formation : avec un seul jeu, celui du méta courant, les formations d'attaque étaient jugées en stuff de tank et disparaissaient.
 2. **Boucle de méta.** On cherche la meilleure réponse au méta courant (évolution guidée par un modèle d'apports et de synergies), on règle natures, équipement et éveils, on ajoute les meilleures, puis on calcule l'**équilibre** : la part de chaque formation quand plus personne n'a intérêt à changer. Cela remplace la moyenne contre une liste fixe, qui récompensait les formations fortes contre des adversaires que personne ne joue.
-3. **Vitesse neutralisée.** Chaque duel est joué avec −13, −4, +4 et +15 % de vitesse : on distingue une formation forte d'une formation qui ne gagne qu'en jouant première.
-4. **Tanks à part.** Note = victoires contre les tanks (70 %) et tenue en jouant second contre les meilleures attaques (30 %), en **produit** : 70 / 30 passe devant 90 / 0.
-5. **Épreuve finale.** Tournoi complet, meilleur contre de chacune, utilité de chaque ninja (on le retire), et stabilité quand on bascule chaque règle incertaine.
+3. **Vitesse réelle.** Chaque duel garde la vitesse que donnent la carte, le stuff et les talents, avec seulement −3,5, −1, +1 et +3,5 % d'écart d'investissement entre deux joueurs. Une version précédente jouait de −13 à +15 % : cela effaçait l'avance de Rin et ne laissait que des tanks. Note = victoires (80 %), rapidité des victoires (10 %), PV restants (10 %).
+4. **L'opener garde son contrôle** : au moins 40 % de chance par l'équipement et 100 % par les accessoires (4 pièces et un jeu complet). Sans cela il ne passe pas les 200 % de résistance des attaquants récents.
+5. **Des adversaires de chaque sorte** : formations réelles (30 %), tanks d'entraînement (15 %), méta du moment (55 %).
+6. **Classements séparés.** Attaque : formations n'ayant pas plus de deux ninjas en commun, notées à parts égales contre les miroirs, les autres attaques, les tanks et les formations réelles. Sans le ninja dominant : ce que joue quelqu'un qui ne l'a pas. Tanks : victoires contre les tanks (70 %) et tenue contre les meilleures attaques (30 %), en **produit** ; stuff mesuré dans des tanks ; une formation qui tue les tanks en moins de 8 rounds est une attaque, pas une tank.
+7. **Épreuve finale.** Tournoi complet, meilleur contre de chacune, utilité de chaque ninja (on le retire), et stabilité quand on bascule chaque règle incertaine.
 
 **Rester dans ce qui a été observé.** La réduction finale se retranche des dégâts finaux sans minimum connu : au-delà de 100 %, plus rien ne passe. Une première recherche a convergé vers des formations intouchables qui gagnaient toutes au bout des 20 rounds. Aucun combat entre formations relevées en jeu n'approche ce cas, donc la recherche laisse toujours passer 40 % (`finalFloor`) et vérifie ensuite les résultats sans ce minimum. À confirmer en jeu.
 

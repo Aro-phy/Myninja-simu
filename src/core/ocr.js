@@ -14,7 +14,7 @@ export const OCR_STATS = ['hp', 'atk', 'pdef', 'mdef', 'speed', 'fury', 'dr', 'a
   'sAtk', 'block', 'punch', 'aid'];
 
 // Distance d'édition (lettres ajoutées, retirées ou remplacées).
-function distance(a, b) {
+export function distance(a, b) {
   let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
   for (let i = 1; i <= a.length; i++) {
     const cur = [i];
@@ -86,8 +86,8 @@ async function getWorker() {
 }
 
 // Agrandit l'image, la passe en niveaux de gris, l'inverse si le fond est sombre (texte clair) et étire le contraste.
-async function prepare(file) {
-  const img = await createImageBitmap(file);
+async function prepare(source) {
+  const img = source instanceof Blob ? await createImageBitmap(source) : source;
   const scale = Math.max(1, 1300 / img.width);
   const c = document.createElement('canvas');
   c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
@@ -118,9 +118,18 @@ async function prepare(file) {
   return c;
 }
 
-// Fichier image (ou image collée) → { stats, found, missing, text }.
+// Fichier image, canvas ou image collée → { stats, found, missing, text }.
 export async function readStatsImage(file) {
   const [worker, canvas] = await Promise.all([getWorker(), prepare(file)]);
   const { data } = await worker.recognize(canvas);
   return { ...parseStats(data.text), text: data.text };
+}
+// Lecture libre d'une image, pour y trouver un nom : contraste local, donc texte clair ou foncé sur n'importe quel fond.
+export async function readAnyText(source) {
+  const w = await getWorker(), img = source instanceof Blob ? await createImageBitmap(source) : source, W = Math.min(1600, Math.max(1100, img.width)), H = Math.round(W * img.height / img.width);
+  const draw = (iw, ih, from) => { const c = document.createElement('canvas'); c.width = iw; c.height = ih; const g = c.getContext('2d', { willReadFrequently: true }); g.imageSmoothingQuality = 'high'; g.drawImage(from, 0, 0, iw, ih); return [c, g]; };
+  const [c, g] = draw(W, H, img), [, soft] = draw(W, H, draw(Math.ceil(W / 24), Math.ceil(H / 24), img)[0]), a = g.getImageData(0, 0, W, H), b = soft.getImageData(0, 0, W, H).data, p = a.data;
+  for (let i = 0; i < p.length; i += 4) { const d = Math.abs((p[i] * 3 + p[i + 1] * 6 + p[i + 2] - b[i] * 3 - b[i + 1] * 6 - b[i + 2]) / 10); p[i] = p[i + 1] = p[i + 2] = 255 - Math.min(255, d * 2.6); }
+  g.putImageData(a, 0, 0);
+  try { await w.setParameters({ tessedit_pageseg_mode: '11' }); return (await w.recognize(c)).data.text; } finally { await w.setParameters({ tessedit_pageseg_mode: '3' }); }
 }

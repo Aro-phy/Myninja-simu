@@ -114,7 +114,7 @@ function compileEffects(effects, me, units, rules) {
       if (rules.pve && e.status === 'poisonousWind') continue;
       push({ op: OP.STATUS, cc: STATUSES[e.status].type === 'cc', p: statusProto({ status: e.status, name: STATUSES[e.status].name, value: e.value, clean: e.cleansable, dur: e.duration ?? 2, type: e.type }, rules) });
     } else if (e.mods) {
-      const mk = (mods, name) => push({ op: OP.STATUS, tag: e.name, p: { ...statusProto({ name, type: e.type || 'buff', mods, clean: e.cleansable, dur: e.duration ?? 2 }, rules), label: e.name } });
+      const mk = (mods, name) => push({ op: OP.STATUS, tag: e.name, p: { ...statusProto({ name, type: e.type || 'buff', mods, clean: e.cleansable, dur: e.duration ?? 2 }, rules), label: e.name, value: mods.length === 1 ? mods[0].value : 0 } });
       // Un bonus libre est une icône par stat et par sens : « attaque + » n'existe qu'une fois sur un ninja.
       // Sans durée écrite, c'est un bonus de talent acquis : il ne remplace pas et n'est pas remplacé par un bonus à durée.
       if (rules.sameIcon) for (const m of e.mods) mk([m], `${m.stat}${m.value > 0 ? '+' : '-'}${e.duration === Infinity ? '∞' : ''}`);

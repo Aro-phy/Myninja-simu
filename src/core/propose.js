@@ -108,7 +108,7 @@ export function compose(ids, tier, label) {
   const power = (n) => (n.special?.hits || []).reduce((a, h) => a + (h.pct || 100) * (h.target?.pick === 'all' || h.target === 'enemies' ? 4 : 1.8), 0) * (n.card ? Math.max(n.card[0], n.card[1]) : 1);
   const carry = [...list].filter((n) => n.id !== opener).sort((a, b) => power(b) - power(a))[0]?.id;
   const seat = { vanguard: 0, assaulter: 1, supporter: 0 };
-  const f = { name: label || list.map((n) => n.name).join(' / '), type: '', mainTalents: [], carry, opener, members: ['main', ...ids].map((id) => { const n = ninjaById.get(id); return { id, pos: n.isMain ? 0 : seat[n.role]++, natureLevel: 3, ...structuredClone(TYPICAL[n.isMain ? 'main' : id === carry ? 'carry' : id === opener ? 'opener' : n.role]) }; }) };
+  const f = { name: label || list.map((n) => n.name).join(' / '), type: '', mainTalents: [], carry, opener, members: ['main', ...ids].map((id) => { const n = ninjaById.get(id); return { id, pos: n.isMain ? 0 : seat[n.role]++, natureLevel: 3, est: true, ...structuredClone(TYPICAL[n.isMain ? 'main' : id === carry ? 'carry' : id === opener ? 'opener' : n.role]) }; }) };
   const g = withTierStats(withNatures(f, rankNatures(f, 1)[0].nat), tier); delete g.carry; delete g.opener; return g;
 }
 export const valid = (ids) => new Set(ids).size === ids.length && Object.entries(LIMITS).every(([r, max]) => ids.filter((id) => ninjaById.get(id).role === r).length <= max);

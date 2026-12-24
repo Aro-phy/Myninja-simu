@@ -52,7 +52,8 @@ export function tierStats(m, post, tier) {
   const n = ninjaById.get(m.id), T = TIERS[tier], P = POSTS[post], magic = isMagic(n, m), card = n.card && n.card[3] > 1e5 ? n.card : null;
   const mean = CARD_MEAN[n.role], g = (i) => (card && !n.isMain ? card[i] / mean[i] : n.isMain ? 1 : 0.8); // croissance de la carte
   const base = n.base || {};
-  let s = { hp: T.hp * P.hp * g(3), atk: T.atk * P.atk * g(magic ? 1 : 0), pdef: T.pdef * P.pdef * g(0), mdef: T.mdef * P.mdef * g(1), speed: T.speed * P.speed * g(2),
+  let s = { hp: T.hp * P.hp * g(3), atk: T.atk * P.atk * g(magic ? 1 : 0), pdef: T.pdef * P.pdef * g(0), mdef: T.mdef * P.mdef * g(1), speed: T.speed * P.speed * g(2) * (n.isMain ? 1 : (200 + (base.speed || 92)) / 292), // vitesse de naissance comprise
+   
     dr: T.dr + P.dr + (n.isMain ? 0 : (base.dr || 65) - 72), air: T.air + P.air + (n.isMain ? 0 : (base.air || 60) - 68), hit: T.hit + P.hit, dodge: Math.max(0, T.dodge + P.dodge),
     crit: 90, antiCrit: 90, sAtk: 90, block: T.block, punch: Math.max(0, T.punch + P.punch), aid: Math.max(0, T.aid + P.aid), fury: n.isMain ? Math.min(T.fury, 90) : Math.max(100, T.fury) };
   s.atkAlt = s.atk * P.alt;

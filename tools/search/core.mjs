@@ -174,6 +174,6 @@ export function nash(M, it = 60000) {
 export async function matrix(pool, gs, n = 60, seed = 77, rules) {
   const t = []; for (let i = 0; i < gs.length; i++) t.push([gs[i], gs.slice(i + 1), n, seed + i, rules]);
   const res = await pool.map(t, 1), W = gs.map(() => gs.map(() => 0.5)), D = gs.map(() => gs.map(() => null));
-  gs.forEach((_, i) => res[i].forEach((x, k) => { const j = i + 1 + k; W[i][j] = x.win; W[j][i] = 1 - x.win; D[i][j] = x; D[j][i] = { win: 1 - x.win, slow: 1 - x.fast, fast: 1 - x.slow, rounds: x.rounds, margin: -x.margin }; }));
+  gs.forEach((_, i) => res[i].forEach((x, k) => { const j = i + 1 + k; W[i][j] = x.win; W[j][i] = 1 - x.win; D[i][j] = x; D[j][i] = { win: 1 - x.win, slow: 1 - x.fast, fast: 1 - x.slow, first: 1 - x.first, rounds: x.rounds, margin: -x.margin }; }));
   return { W, D };
 }

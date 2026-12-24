@@ -13,7 +13,7 @@ export function job(m) {
   }
   if (m.type === 'rank') { // note de chaque variante contre chaque adversaire
     const foes = m.foes.map(toEngine);
-    return m.variants.map((v) => { const a = toEngine(v); let win = 0, hp = 0, rounds = 0; for (const f of foes) { const s = createMatch(a, f, m.rules).series(m.n, m.seed || 1); win += (s.wins[0] + s.draws / 2) / m.n; hp += (s.hpLeft[0] - s.hpLeft[1]) / m.n; rounds += s.rounds / m.n; } const k = foes.length; return { win: win / k, margin: hp / k, rounds: rounds / k, score: 0.65 * win / k + 0.35 * (hp / k + 1) / 2 }; });
+    return m.variants.map((v) => { const a = toEngine(v); let win = 0, hp = 0, rounds = 0; for (const f of foes) { const s = createMatch(a, f, m.rules).series(m.n, m.seed || 1); win += (s.wins[0] + s.draws / 2) / m.n; hp += (s.hpLeft[0] - s.hpLeft[1]) / m.n; rounds += s.rounds / m.n; } const k = foes.length; return { win: win / k, margin: hp / k, rounds: rounds / k, score: (0.8 * win + 0.1 * win * (1 - rounds / k / 20) + 0.05 * (hp + k)) / k }; });
   }
   throw new Error(`Calcul inconnu : ${m.type}`);
 }

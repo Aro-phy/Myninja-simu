@@ -47,8 +47,9 @@ export const TYPICAL = {
 // Génome : { ids, carry, opener, eq: { id: { gear, acc } }, nat, aw } → formation complète avec stats du palier.
 export const postOf = (g, id) => (id === 'main' ? 'main' : id === g.carry ? 'carry' : id === g.opener ? 'opener' : byId(id).role);
 // Équipement mesuré : un jeu offensif (atk) et un jeu défensif (def) par poste. Le style est un gène de la formation.
+const cache = new Map();
 let BUILDS = { atk: TYPICAL, def: TYPICAL };
-export const setBuilds = (b) => { BUILDS = b; };
+export const setBuilds = (b) => { BUILDS = b; cache.clear(); }; // les formations déjà traduites portaient l'ancien stuff
 // Règles de la recherche, ex. RULES='{"finalFloor":25}'.
 const RULES = JSON.parse(process.env.RULES || '{}');
 export function build(g, tier = TIER) {
@@ -64,21 +65,22 @@ export function build(g, tier = TIER) {
   for (const m of f.members) m.nature = m.id === 'main' ? 'none' : nat[m.id];
   return f;
 }
-// Duel jugé sur toute la plage de vitesses qu'on voit entre joueurs d'un même palier : on joue premier, puis second.
-const HANDICAP = [0.87, 0.96, 1.04, 1.15];
+// À investissement égal, la vitesse vient de la carte, du stuff et des talents : elle ne se neutralise pas.
+// Reste une petite marge entre deux joueurs (jades, agilité), assez pour départager un miroir dans les deux sens.
+const SPREAD = [0.965, 0.99, 1.01, 1.035];
 export function judge(A, B, n = 16, seed = 1, rules) {
   const m = createMatch(A, B, { ...RULES, ...rules }), k = Math.max(1, Math.round(n / 4));
   const r = { win: 0, margin: 0, own: 0, foe: 0, rounds: 0, slow: 0, fast: 0, slowRounds: 0, first: 0 };
-  HANDICAP.forEach((h, j) => {
+  SPREAD.forEach((h, j) => {
     m.setSpeed(0, h);
     const s = m.series(k, seed + 1000 * j), w = (s.wins[0] + s.draws / 2) / k;
     r.win += w / 4; r.margin += (s.hpLeft[0] - s.hpLeft[1]) / k / 4; r.own += s.hpLeft[0] / k / 4; r.foe += s.hpLeft[1] / k / 4; r.rounds += s.rounds / k / 4; r.first += s.first[0] / k / 4;
     if (j < 2) { r.slow += w / 2; r.slowRounds += s.rounds / k / 2; } else r.fast += w / 2;
   });
-  r.score = 0.65 * r.win + 0.35 * (r.margin + 1) / 2;
+  // Gagner d'abord, gagner vite ensuite ; les PV restants ne servent qu'à départager deux formations qui perdent.
+  r.score = 0.8 * r.win + 0.1 * r.win * (1 - r.rounds / 20) + 0.1 * (r.margin + 1) / 2;
   return r;
 }
-const cache = new Map();
 export const engineTeam = (g) => { const k = JSON.stringify(g.members ? g.name : g); let t = cache.get(k); if (!t) { if (cache.size > 4000) cache.clear(); t = toEngine(build(g)); cache.set(k, t); } return t; };
 
 // --- parallélisme : chaque tâche = [génome A, liste de génomes B, combats, graine, règles] → liste de résultats

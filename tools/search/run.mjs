@@ -21,15 +21,19 @@ for (const t of real) { // stuff inconnu : celui qu'on voit d'habitude à ce pos
   const o = t.members.filter((m) => m.id !== 'main'), carry = o.filter((m) => byId(m.id).role !== 'supporter').sort((a, b) => b.stats.atk - a.stats.atk)[0], op = o.filter((m) => m !== carry && byId(m.id).role === 'supporter').sort((a, b) => b.stats.speed - a.stats.speed)[0];
   for (const m of t.members) if (!m.gear) Object.assign(m, TYPICAL[m.id === 'main' ? 'main' : m === carry ? 'carry' : m === op ? 'opener' : byId(m.id).role]);
 }
-const anchors = real.map((g) => ({ g, w: 0.3 / real.length }));
+// Adversaires permanents : les formations réelles et des tanks, pour qu'une formation d'attaque doive aussi savoir les percer.
+const spar = known?.tanks || [];
+const anchors = [...real.map((g) => ({ g, w: 0.3 / real.length })), ...spar.map((g) => ({ g, w: 0.15 / spar.length }))], LIVE = spar.length ? 0.55 : 0.7;
 const cc = (o) => o.ccRate || 0, none = [null, null, null, null];
 let B = Object.fromEntries(Object.entries(TYPICAL).map(([k, v]) => [k, { gear: [v.gear], acc: [v.acc] }])); // candidats du réglage fin, les deux styles réunis
+// L'opener garde toute sa chance de contrôle : il faut environ 300 % pour passer les 200 % de résistance des attaquants récents.
+const OPEN = { gear: 40, acc: 100 };
 const RIN = { gear: Array(6).fill(setsFor(TIER).gear.includes('gear-susano-up') ? 'gear-susano-up' : 'gear-susano'), acc: Array(4).fill('acc-crystalys') };
 let LAST = { atk: TYPICAL, def: TYPICAL }; // un poste absent des formations du moment garde son dernier stuff mesuré
-async function measureGear(teams, foes) {
+async function measureGear(teams, foes, styles = ['atk', 'def']) {
   const T = await gearTables(pool, teams, foes, 4), best = { atk: { ...LAST.atk }, def: { ...LAST.def } }, cand = {}, targets = foes.map((f) => f.g);
-  for (const style of ['atk', 'def']) for (const p in T[style]) {
-    const opener = p === 'opener', c = buildsFrom(T[style][p], 10, (x) => !opener || cc(panelMods(x, none)) >= 20, (x) => !opener || cc(panelMods([], x)) >= 60);
+  for (const style of styles) for (const p in T[style]) {
+    const opener = p === 'opener', c = buildsFrom(T[style][p], 10, (x) => !opener || cc(panelMods(x, none)) >= OPEN.gear, (x) => !opener || cc(panelMods([], x)) >= OPEN.acc);
     // l'addition des paliers est une approximation : on vérifie en combat les combinaisons proposées
     const ctx = teams.filter((g) => ['main', ...g.ids].some((id) => postOf(g, id) === p)).slice(0, 6), combos = [];
     for (const gear of c.gear.slice(0, 7)) for (const acc of c.acc.slice(0, 5)) combos.push({ gear, acc });
@@ -51,7 +55,7 @@ const tune = (g, foes, o) => refine(pool, rin(g), foes, B, { ...o, fixed: { 'xma
 if (!SEEDS.length && !real.length) for (const r = rng(1); SEEDS.length < 6;) SEEDS.push(randomTeam(r));
 let meta = [...real, ...SEEDS], weight = meta.map(() => 1 / meta.length);
 const save = (extra = {}) => writeFileSync(`${OUT}/etat.json`, JSON.stringify({ tier: TIER, meta: meta.map((g, i) => ({ g: g.members ? { real: true, name: g.name, ids: g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : g, w: weight[i] })), ...extra }));
-const pick = (el, k, used = []) => { const o = []; for (const e of el) { if ([...used, ...o.map((x) => x.g)].some((g) => (g.ids || g.members.map((m) => m.id)).filter((id) => e.g.ids.includes(id)).length > 3)) continue; o.push(e); if (o.length >= k) break; } return o; };
+const pick = (el, k, used = [], share = 3) => { const o = []; for (const e of el) { if ([...used, ...o.map((x) => x.g)].some((g) => (g.ids || g.members.map((m) => m.id)).filter((id) => e.g.ids.includes(id)).length > share)) continue; o.push(e); if (o.length >= k) break; } return o; };
 
 // Reprise après une coupure : RESUME=n relit l'état et repart à la boucle n.
 const FROM = +process.env.RESUME || 0;
@@ -62,7 +66,7 @@ if (FROM) {
 let br = await bestResponse(pool, [...anchors, ...SEEDS.map((g) => ({ g, w: 0.23 }))], { gens: Math.ceil(8 * SPEED), seed: 3, syn, start: [...meta.filter((g) => !g.members).map(({ ids, carry, opener, style }) => ({ ids, carry, opener, style })), ...SEEDS, ...SEEDS.map((g) => ({ ...g, style: 'def' }))] });
 log('départ :', br.elite.slice(0, 3).map((e) => `${e.y.toFixed(3)} ${short(e.g)}`).join(' ; '));
 for (let l = FROM; l < LOOPS; l++) {
-  const foes = () => [...anchors, ...meta.map((g, i) => ({ g, w: 0.7 * weight[i] })).filter((x) => x.w > 0.01)];
+  const foes = () => [...anchors, ...meta.map((g, i) => ({ g, w: LIVE * weight[i] })).filter((x) => x.w > 0.01)];
   if (l !== FROM ? l === 1 || l === 3 : !FROM) { await measureGear(pick(br.elite, 14).map((e) => e.g), foes().sort((a, b) => b.w - a.w).slice(0, 5)); if (l) meta = meta.filter((g) => !g.members); }
   // nouvelle carte des synergies à chaque boucle : le méta a changé, les anciennes notes ne valent plus
   const s2 = new Synergy();
@@ -77,25 +81,46 @@ for (let l = FROM; l < LOOPS; l++) {
   log(`boucle ${l + 1} — méta : ${meta.slice(0, 6).map((g, i) => `${(100 * weight[i]).toFixed(0)} % ${short(g)}`).join(' ; ')}`);
   globalThis.lastSyn = s2;
 }
+// --- formations d'attaque vraiment différentes : deux ninjas communs au plus, sinon le classement répète dix fois la même
+const field = [...anchors, ...meta.map((g, i) => ({ g, w: LIVE * weight[i] })).filter((x) => x.w > 0.01)];
+const best = await Promise.all(pick([...meta.filter((g) => !g.members).map((g) => ({ g })), ...br.elite], 9, [], 2).map(async (e) => { const x = await tune(e.g, field, { n: 12, passes: e.g.eq ? 1 : 2 }); log(`  retenue ${x.y.toFixed(3)} ${short(x.g)}`); return x.g; }));
+// --- sans le ninja dominant : ce que joue quelqu'un qui ne l'a pas, contre le même méta
+const count = {}; for (const g of meta.filter((x) => !x.members).slice(0, 10)) for (const id of g.ids) count[id] = (count[id] || 0) + 1;
+const star = Object.entries(count).sort((a, b) => b[1] - a[1])[0], without1 = [];
+if (star && star[1] >= 6) {
+  const F = [...anchors, ...meta.map((g, i) => ({ g, w: LIVE * weight[i] })).filter((x) => x.w > 0.01)], no = (g) => !g.ids.includes(star[0]);
+  const b = await bestResponse(pool, F, { gens: Math.ceil(14 * SPEED), size: 200, seed: 31, ok: no, start: br.elite.map((e) => e.g).filter(no).slice(0, 30) });
+  without1.push(...(await Promise.all(pick(b.elite, 5, [], 2).map(async (e) => { const x = await tune(e.g, F, { n: 12, passes: 2 }); log(`  sans ${byId(star[0]).name} ${x.y0.toFixed(3)} → ${x.y.toFixed(3)} ${short(x.g)}`); return x; }))).sort((a, c) => c.y - a.y).map((x) => x.g));
+}
 // --- tanks : tenir en jouant second contre les meilleures attaques, et battre les autres tanks (70 / 30, produit pondéré)
 const dps = meta.filter((g) => !g.members).slice(0, 4);
 const hold = (x) => 0.5 * x.slow + 0.5 * Math.min(1, (x.slowRounds - 1) / 14);
-const tankFoes = (tanks) => { const f = [...tanks.map((g) => ({ g, w: 1, t: 1 })), ...dps.map((g) => ({ g, w: 1, t: 0 }))]; f.combine = (r, fs) => { const a = r.filter((_, i) => fs[i].t), b = r.filter((_, i) => !fs[i].t), m = (x, h) => x.reduce((s, y) => s + h(y), 0) / x.length; return Math.max(0.001, m(a, (y) => y.score)) ** 0.7 * (0.02 + m(b, hold)) ** 0.3; }; return f; };
-let tanks = [...real.filter((t) => t.tank), ...SEEDS.slice(-1)], tb = { elite: [] };
+// Une tank use l'adversaire : une formation qui tue les autres tanks en trois rounds est une formation d'attaque, pas une tank.
+const lasting = (rounds) => Math.min(1, rounds / LONG) ** 1.5, LONG = 8;
+const tankFoes = (tanks) => { const f = [...tanks.map((g) => ({ g, w: 1, t: 1 })), ...dps.map((g) => ({ g, w: 1, t: 0 }))]; f.combine = (r, fs) => { const a = r.filter((_, i) => fs[i].t), b = r.filter((_, i) => !fs[i].t), m = (x, h) => x.reduce((s, y) => s + h(y), 0) / x.length; return Math.max(0.001, m(a, (y) => y.score)) ** 0.7 * (0.02 + m(b, hold)) ** 0.3 * lasting(m(a, (y) => y.rounds)); }; return f; };
+let tanks = [...real.filter((t) => t.tank), ...SEEDS.slice(-1), ...spar], tb = { elite: [] };
+const isDef = (g) => g.style === 'def', offence = LAST, offenceB = { ...B };
+const tankTeams = [...spar, ...SEEDS.slice(-1)].map((g) => ({ ...g, style: 'def' }));
 for (let l = 0; l < 3; l++) {
-  const F = tankFoes(tanks); tb = await bestResponse(pool, F, { gens: Math.ceil(9 * SPEED), seed: 41 + l, start: [...SEEDS.slice(-1), ...tb.elite.slice(0, 30).map((e) => e.g)] });
+  // stuff de tank : mesuré dans des tanks, contre des tanks et contre les meilleures attaques
+  if (l < 2) await measureGear(l ? pick(tb.elite, 12).map((e) => e.g) : tankTeams, [...tanks.slice(-3), ...dps.slice(0, 2)].map((g) => ({ g, w: 1 })), ['def']);
+  const F = tankFoes(tanks); tb = await bestResponse(pool, F, { gens: Math.ceil(9 * SPEED), seed: 41 + l, ok: isDef, start: [...tankTeams, ...tb.elite.slice(0, 30).map((e) => e.g)] });
   const nw = await Promise.all(pick(tb.elite, 5).map(async (e) => { const x = await tune(e.g, F, { n: 12, passes: l === 2 ? 2 : 1 }); log(`  tank ${x.y0.toFixed(3)} → ${x.y.toFixed(3)} ${short(x.g)}`); return x.g; }));
-  tanks = [...tanks.filter((g) => g.members || l < 1).slice(0, 3), ...nw, ...tanks.filter((g) => !g.members).slice(0, 4)].filter((g, i, a) => a.findIndex((h) => (h.ids ? keyOf(h) : h.name) === (g.ids ? keyOf(g) : g.name)) === i).slice(0, 11);
+  tanks = [...tanks.filter((g) => g.members || l < 1).slice(0, 6), ...nw, ...tanks.filter((g) => !g.members).slice(0, 4)].filter((g, i, a) => a.findIndex((h) => (h.ids ? keyOf(h) : h.name) === (g.ids ? keyOf(g) : g.name)) === i).slice(0, 11);
 }
+tanks = tanks.map((g) => (g.members || g.eq ? g : { ...g, eq: Object.fromEntries(build(g).members.map((m) => [m.id, { gear: m.gear, acc: m.acc }])) })); // leur stuff est figé avant de rendre celui des attaques
+LAST = offence; B = offenceB; await pool.builds(LAST); setBuilds(LAST);
 const TF = tankFoes(tanks), tr = await rate(pool, tanks, TF, 60, 5);
-const tankRows = tanks.map((g, i) => { const v = tr[i].r.filter((_, j) => TF[j].t && j !== i), d = tr[i].r.filter((_, j) => !TF[j].t), m = (a, h) => a.reduce((s, y) => s + h(y), 0) / a.length; return { g, y: tr[i].y, tanks: m(v, (x) => x.win), dps: m(d, (x) => x.win), hold: m(d, hold), rounds: m(d, (x) => x.slowRounds) }; }).sort((a, b) => b.y - a.y);
+const tankRows = tanks.map((g, i) => { const v = tr[i].r.filter((_, j) => TF[j].t && j !== i), d = tr[i].r.filter((_, j) => !TF[j].t), m = (a, h) => a.reduce((s, y) => s + h(y), 0) / a.length; return { g, y: tr[i].y, tanks: m(v, (x) => x.win), dps: m(d, (x) => x.win), hold: m(d, hold), rounds: m(d, (x) => x.slowRounds), length: m(v, (x) => x.rounds) }; }).sort((a, b) => b.y - a.y);
 log('tanks :', tankRows.slice(0, 5).map((x) => `${x.y.toFixed(2)} (tanks ${(100 * x.tanks).toFixed(0)} %, tenue ${x.rounds.toFixed(0)} rounds) ${x.g.members ? x.g.name : short(x.g)}`).join(' ; '));
 
 // --- classement final, contres, règles incertaines
-const finalists = [...meta.filter((g) => !g.members).slice(0, 14), ...tankRows.filter((x) => !x.g.members).slice(0, 3).map((x) => x.g)].filter((g, i, a) => a.findIndex((h) => keyOf(h) === keyOf(g)) === i);
+const finalists = [...best, ...without1.slice(0, 4), ...tankRows.filter((x) => !x.g.members).slice(0, 3).map((x) => x.g)].filter((g, i, a) => a.findIndex((h) => keyOf(h) === keyOf(g)) === i);
 const all = [...finalists, ...real], mx = await matrix(pool, all, 200, 901), n = finalists.length;
 const eq = nash(mx.W.slice(0, n).map((r) => r.slice(0, n)));
 const avg = (i, js) => js.reduce((a, j) => a + mx.W[i][j], 0) / js.length, range = (a, b) => Array.from({ length: b - a }, (_, i) => a + i);
+const tankKeys = new Set(tankRows.filter((x) => !x.g.members).map((x) => keyOf(x.g))), isTank = (g) => tankKeys.has(keyOf(g));
+const avgD = (i, key) => range(0, n).filter((j) => j !== i).reduce((a, j) => a + mx.D[i][j][key], 0) / (n - 1);
 const rows = [];
 for (let i = 0; i < n; i++) {
   const g = finalists[i], foe = [{ g, w: 1 }];
@@ -106,12 +131,16 @@ for (let i = 0; i < n; i++) {
   const without = await rate(pool, g.ids.map((id) => ({ ...g, ids: g.ids.filter((x) => x !== id), carry: g.carry === id ? null : g.carry, opener: g.opener === id ? null : g.opener })), finalists.filter((h) => h !== g).slice(0, 8).map((h) => ({ g: h, w: 1 })), 24, 12);
   const full = await rate(pool, [g], finalists.filter((h) => h !== g).slice(0, 8).map((h) => ({ g: h, w: 1 })), 48, 12);
   const m = (o, key) => o.r.reduce((a, x) => a + x[key], 0) / o.r.length;
-  rows.push({ g, share: eq[i], vsMeta: avg(i, range(0, n).filter((j) => j !== i)), vsReal: avg(i, range(n, all.length)), first: m(full[0], 'fast'), second: m(full[0], 'slow'), rounds: m(full[0], 'rounds'), counter, counterWin: cw.win, without: Object.fromEntries(g.ids.map((id, k2) => [id, m(without[k2], 'win')])), full: m(full[0], 'win') });
+  const T = range(0, n).filter((j) => j !== i && isTank(finalists[j]));
+  const D = range(0, n).filter((j) => j !== i && !isTank(finalists[j])), has = (g2) => star && g2.ids.includes(star[0]);
+  const groups = { mirror: D.filter((j) => has(finalists[j])), others: D.filter((j) => !has(finalists[j])), tanks: T, real: range(n, all.length) };
+  const part = Object.fromEntries(Object.entries(groups).filter(([, js]) => js.length).map(([k2, js]) => [k2, { win: avg(i, js), rounds: js.reduce((a, j) => a + mx.D[i][j].rounds, 0) / js.length }]));
+  rows.push({ g, part, note: Object.values(part).reduce((a, x) => a + x.win, 0) / Object.keys(part).length, tank: isTank(g), started: avgD(i, 'first'), length: avgD(i, 'rounds'), vsTanks: T.length ? avg(i, T) : null, tankRounds: T.length ? T.reduce((a, j) => a + mx.D[i][j].rounds, 0) / T.length : null, share: eq[i], vsMeta: avg(i, range(0, n).filter((j) => j !== i)), vsReal: avg(i, range(n, all.length)), first: m(full[0], 'fast'), second: m(full[0], 'slow'), rounds: m(full[0], 'rounds'), counter, counterWin: cw.win, without: Object.fromEntries(g.ids.map((id, k2) => [id, m(without[k2], 'win')])), full: m(full[0], 'win') });
   log(`${(100 * eq[i]).toFixed(0)} % | méta ${(100 * rows[i].vsMeta).toFixed(0)} % | réelles ${(100 * rows[i].vsReal).toFixed(0)} % | ${short(g)}  ← contre ${(100 * cw.win).toFixed(0)} % ${short(counter)}`);
 }
 const RULESETS = { 'sans bonus tardifs': { lateSelf: false }, 'cumul des bonus': { sameIcon: false }, 'soins sans critique': { healCrit: false }, 'fury critique': { furyCrit: true }, 'réduction finale sans minimum': { finalFloor: 0 }, 'Forbid Fury bloquant': { forbidFuryStops: true } };
 const robust = {}; for (const [k, r] of Object.entries(RULESETS)) { const q = await matrix(pool, finalists, 40, 303, r); robust[k] = finalists.map((_, i) => range(0, n).filter((j) => j !== i).reduce((a, j) => a + q.W[i][j], 0) / (n - 1)); }
 rows.forEach((x, i) => { x.robust = Object.fromEntries(Object.keys(robust).map((k) => [k, robust[k][i]])); });
 const s = globalThis.lastSyn;
-writeFileSync(`${OUT}/resultat.json`, JSON.stringify({ tier: TIER, rows, W: mx.W, D: mx.D, names: all.map(short), real: real.map((t) => t.name), tankRows: tankRows.map((x) => ({ ...x, g: x.g.members ? { real: true, name: x.g.name, ids: x.g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : x.g })), syn: { mu: s.mu, a: [...s.a], n: [...s.n], p: [...s.p].filter((x) => Math.abs(x[1]) > 0.004) }, minutes: (Date.now() - t0) / 60000 }));
+writeFileSync(`${OUT}/resultat.json`, JSON.stringify({ tier: TIER, star: star?.[1] >= 6 ? star[0] : null, rows, W: mx.W, D: mx.D, names: all.map(short), real: real.map((t) => t.name), tankRows: tankRows.map((x) => ({ ...x, g: x.g.members ? { real: true, name: x.g.name, ids: x.g.members.filter((m) => m.id !== 'main').map((m) => m.id) } : x.g })), syn: { mu: s.mu, a: [...s.a], n: [...s.n], p: [...s.p].filter((x) => Math.abs(x[1]) > 0.004) }, minutes: (Date.now() - t0) / 60000 }));
 log('fini'); await pool.close();
