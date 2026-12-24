@@ -653,9 +653,9 @@ export function createMatch(teamA, teamB, ruleSet) {
     for (const u of units) { u.maxHp = Math.max(1, u.base[S.hp] * (1 + u.tal[S.hp] / 100)); u.hp = u.maxHp; }
     for (const u of units) for (const x of u.permStatus) addStatus(x.src, u, x.p);
     if (log) ev('start', { units: units.map((u) => ({ i: u.i, team: u.team, name: u.name, id: u.ninja.id, role: ROLES[u.role], pos: u.pos, nature: u.nature, hp: u.hp, maxHp: u.maxHp, fury: u.fury, fx: snapFx(u) })) });
-    let first = -1;
+    let first = -1, passed = 0;
     while (!over() && round < rules.maxRounds) {
-      round++;
+      round++; passed = 0;
       if (log) ev('round', { n: round });
       let todo = aliveMask;
       while (!over()) {
@@ -665,7 +665,7 @@ export function createMatch(teamA, teamB, ruleSet) {
         if (!best) break;
         todo &= ~(1 << best.i);
         if (first < 0) first = best.i;
-        turn(best);
+        passed++; turn(best);
       }
     }
     const a = aliveMask & teamMask[0], b = aliveMask & teamMask[1];
@@ -678,16 +678,16 @@ export function createMatch(teamA, teamB, ruleSet) {
       winner = rules.tankHolds && ty.includes('tank') && ty.includes('dps') ? ty.indexOf('tank') : hp[0] > hp[1] ? 0 : hp[1] > hp[0] ? 1 : -1;
     }
     if (log) ev('end', { winner, timeout, hp });
-    return { winner, timeout, rounds: round, hp, max, first, log };
+    return { winner, timeout, rounds: round, time: round - 1 + passed / N, hp, max, first, log };
   }
 
   // Bilan d'une série de combats. `half` : nombre de combats ; les graines sont fixes, donc deux variantes se comparent.
   function series(n, seed = 1) {
-    const r = { n, wins: [0, 0], draws: 0, timeouts: 0, rounds: 0, dist: new Array(rules.maxRounds + 1).fill(0), first: [0, 0], hpLeft: [0, 0],
+    const r = { n, wins: [0, 0], draws: 0, timeouts: 0, rounds: 0, dist: new Array(rules.maxRounds + 1).fill(0), first: [0, 0], hpLeft: [0, 0], quick: [0, 0], winRounds: [0, 0],
       units: units.map((u) => ({ i: u.i, team: u.team, name: u.name, id: u.ninja.id, dealt: 0, taken: 0, healed: 0, kills: 0, turns: 0, ccTurns: 0, casts: 0, ccGiven: 0, alive: 0 })) };
     for (let i = 0; i < n; i++) {
       const x = run(seed + i);
-      if (x.winner < 0) r.draws++; else r.wins[x.winner]++;
+      if (x.winner < 0) r.draws++; else { r.wins[x.winner]++; r.winRounds[x.winner] += x.rounds; r.quick[x.winner] += 1 / (1 + x.time); } // victoire immédiate 1, en un round 0,5, en trois 0,25 ; défaite 0
       if (x.timeout) r.timeouts++;
       r.rounds += x.rounds; r.dist[x.rounds]++; r.first[units[x.first].team]++;
       r.hpLeft[0] += x.hp[0] / x.max[0]; r.hpLeft[1] += x.hp[1] / x.max[1];

@@ -1,7 +1,7 @@
 // Recherche complète d'un palier : TIER=T3 OUT=/chemin node tools/search/run.mjs
 // 1. équipements mesurés par poste ; 2. boucle « méta → meilleure réponse → réglage → équilibre » ; 3. tanks ; 4. contres ; 5. épreuve des règles incertaines.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { Pool, TIER, TYPICAL, build, byId, judge, engineTeam, postOf, rng, setBuilds, setsFor } from './lib.mjs';
+import { POOL, Pool, TIER, TYPICAL, build, byId, judge, engineTeam, postOf, rng, setBuilds, setsFor } from './lib.mjs';
 import { STYLE, Synergy, bestResponse, buildsFrom, gearTables, keyOf, matrix, nash, randomTeam, rate, refine } from './core.mjs';
 import { panelMods } from '../../src/core/tiers.js';
 import { ninjaById } from '../../src/data/index.js';
@@ -125,8 +125,13 @@ writeFileSync(`${OUT}/avant-final.json`, JSON.stringify({ best, without1, star, 
 }
 // --- stuff d'attaque : entre attaques, le premier qui joue gagne en un round quel que soit son stuff. Il se juge donc sur la vitesse à percer des tanks.
 const walls = [...tankRows.filter((x) => !x.g.members).slice(0, 4).map((x) => x.g), ...real.filter((t) => t.tank)];
-const breaking = (g, list) => { const f = [...walls.map((h) => ({ g: h, w: 1 })), ...real.map((h) => ({ g: h, w: 0.25 })), ...list.filter((h) => h !== g).slice(0, 3).map((h) => ({ g: h, w: 0.5 }))], W = f.reduce((a, x) => a + x.w, 0); f.combine = (r) => r.reduce((a, x, i) => a + f[i].w * (0.55 * x.win + 0.35 * x.win * (1 - x.rounds / 20) + 0.1 * (1 - x.foe)), 0) / W; return f; };
-await measureGear([...best, ...without1.slice(0, 3)].map((g) => ({ ...g, style: 'atk' })), walls.slice(0, 5).map((g) => ({ g, w: 1 })), ['atk']);
+// Règle du joueur : entre attaques, la première est celle qui gagne contre le reste le plus vite. Chaque sorte d'adversaire pèse pareil.
+const breaking = (g, list) => {
+  const groups = [walls, real, without1.slice(0, 4), list.slice(0, 4)].map((l) => l.filter((h) => h !== g)).filter((l) => l.length);
+  const f = groups.flatMap((l) => l.map((h) => ({ g: h, w: 1 / l.length / groups.length }))); f.combine = (r) => r.reduce((a, x, i) => a + f[i].w * x.quick, 0); return f;
+};
+if (FINISH === 2) { const g = JSON.parse(readFileSync(`${OUT}/stuff.json`)); B = g.builds; LAST = { atk: { ...TYPICAL, ...g.best.atk }, def: { ...TYPICAL, ...g.best.def } }; await pool.builds(LAST); setBuilds(LAST); } // FINISH=2 : garde aussi l'équipement déjà mesuré
+else await measureGear([...best, ...without1.slice(0, 3)].map((g) => ({ ...g, style: 'atk' })), walls.slice(0, 5).map((g) => ({ g, w: 1 })), ['atk']);
 const arm = (list) => Promise.all(list.map(async (g) => {
   const F = breaking(g, list), { eq, ...bare } = g, o = { n: 16, passes: 1, margin: 0.004 }, two = await Promise.all([tune(g, F, o), tune({ ...bare, style: 'atk' }, F, o)]), [p, q] = await rate(pool, two.map((x) => x.g), F, 60, 21);
   log(`  armée ${p.y.toFixed(3)} / ${q.y.toFixed(3)} ${short(g)}`); return q.y > p.y ? two[1].g : two[0].g;
@@ -140,19 +145,20 @@ if (star && star[1] >= 6) {
   for (let a = 0; a < ids.length; a++) for (let b = a + 1; b < ids.length; b++) for (let c = b + 1; c < ids.length; c++) {
     const t = [ids[a], ids[b], ids[c]]; combos.push({ ids: [star[0], ...t], carry: carryOf(t), opener: star[0], style: 'atk', eq: Object.fromEntries(['main', star[0], ...t].filter((id) => kit[id]).map((id) => [id, kit[id]])) });
   }
-  const F = breaking(null, []), order = (l, r) => l.map((g, i) => ({ g, y: r[i].y })).sort((x, y) => y.y - x.y);
+  const F = breaking(null, best), order = (l, r) => l.map((g, i) => ({ g, y: r[i].y })).sort((x, y) => y.y - x.y);
   const wide = order(combos, await rate(pool, combos, F, 8, 17)).slice(0, 80).map((x) => x.g), fine = order(wide, await rate(pool, wide, F, 60, 19));
   log('recombinées :', fine.slice(0, 5).map((e) => `${e.y.toFixed(3)} ${short(e.g)}`).join(' ; '));
   best = [...pick(fine, 4, [], 2).map((e) => e.g), ...best];
 }
 best = await arm(best); without1 = await arm(without1);
-{ // dernier échange : chaque place (sauf l'opener) essaie les autres ninjas retenus, avec leur stuff déjà réglé
-  const F = breaking(null, []), kit = {}, ids = [...new Set(best.flatMap((g) => g.ids))]; for (const g of best) for (const [id, e] of Object.entries(g.eq || {})) kit[id] ??= e;
-  const swaps = best.slice(0, 13).flatMap((g) => g.ids.filter((id) => id !== g.opener).flatMap((out) => ids.filter((id) => !g.ids.includes(id) && kit[id]).map((id) => {
-    const { nat, ...bare } = g, eq = { ...g.eq, [id]: kit[id] }; delete eq[out]; return { ...bare, ids: g.ids.map((x) => (x === out ? id : x)), eq, carry: g.carry === out ? id : g.carry };
+{ // dernier échange : chaque place (sauf l'opener) des meilleures essaie tous les autres ninjas, avec leur stuff réglé s'ils en ont un
+  const F = breaking(null, best), kit = {}; for (const g of best) for (const [id, e] of Object.entries(g.eq || {})) kit[id] ??= e;
+  const lead = await rate(pool, best, F, 60, 27), swaps = best.map((g, i) => ({ g, y: lead[i].y })).sort((a, b) => b.y - a.y).slice(0, 6).map((x) => x.g).flatMap((g) => g.ids.filter((id) => id !== g.opener).flatMap((out) => POOL.filter((id) => !g.ids.includes(id)).map((id) => {
+    const { nat, ...bare } = g, eq = { ...g.eq }; delete eq[out]; if (kit[id]) eq[id] = kit[id]; return { ...bare, ids: g.ids.map((x) => (x === out ? id : x)), eq, carry: g.carry === out ? id : g.carry };
   }))).filter((g, i, a) => a.findIndex((h) => keyOf(h) === keyOf(g)) === i);
-  const order = (l, r) => l.map((g, i) => ({ g, y: r[i].y })).sort((x, y) => y.y - x.y), top = order(swaps, await rate(pool, swaps, F, 8, 29)).slice(0, 40).map((x) => x.g), pool2 = [...best, ...top];
-  best = pick(order(pool2, await rate(pool, pool2, F, 200, 23)), 9, [], 2).map((e) => e.g); log('échanges :', best.slice(0, 5).map(short).join(' ; '));
+  const order = (l, r) => l.map((g, i) => ({ g, y: r[i].y })).sort((x, y) => y.y - x.y), wide = order(swaps, await rate(pool, swaps, F, 4, 29)).slice(0, 200).map((x) => x.g), top = order(wide, await rate(pool, wide, F, 24, 31)).slice(0, 30).map((x) => x.g), pool2 = [...best, ...top];
+  const armed = await arm(pick(order(pool2, await rate(pool, pool2, F, 100, 23)), 9, [], 2).map((e) => e.g));
+  best = order(armed, await rate(pool, armed, F, 200, 33)).map((e) => e.g); log('échanges :', best.slice(0, 5).map(short).join(' ; '));
 }
 
 // --- classement final, contres, règles incertaines
@@ -175,8 +181,8 @@ for (let i = 0; i < n; i++) {
   const T = range(0, n).filter((j) => j !== i && isTank(finalists[j]));
   const D = range(0, n).filter((j) => j !== i && !isTank(finalists[j])), has = (g2) => star && g2.ids.includes(star[0]);
   const groups = { mirror: D.filter((j) => has(finalists[j])), others: D.filter((j) => !has(finalists[j])), tanks: T, real: range(n, all.length) };
-  const part = Object.fromEntries(Object.entries(groups).filter(([, js]) => js.length).map(([k2, js]) => [k2, { win: avg(i, js), rounds: js.reduce((a, j) => a + mx.D[i][j].rounds, 0) / js.length }]));
-  rows.push({ g, part, note: Object.entries(part).reduce((a, [k2, x]) => a + x.win * (k2 === 'tanks' && !isTank(g) ? 1 - (x.rounds - 1) / 10 : 1), 0) / Object.keys(part).length, tank: isTank(g), started: avgD(i, 'first'), length: avgD(i, 'rounds'), vsTanks: T.length ? avg(i, T) : null, tankRounds: T.length ? T.reduce((a, j) => a + mx.D[i][j].rounds, 0) / T.length : null, share: eq[i], vsMeta: avg(i, range(0, n).filter((j) => j !== i)), vsReal: avg(i, range(n, all.length)), first: m(full[0], 'fast'), second: m(full[0], 'slow'), rounds: m(full[0], 'rounds'), counter, counterWin: cw.win, without: Object.fromEntries(g.ids.map((id, k2) => [id, m(without[k2], 'win')])), full: m(full[0], 'win') });
+  const part = Object.fromEntries(Object.entries(groups).filter(([, js]) => js.length).map(([k2, js]) => [k2, { win: avg(i, js), rounds: js.reduce((a, j) => a + mx.D[i][j].rounds, 0) / js.length, quick: js.reduce((a, j) => a + mx.D[i][j].quick, 0) / js.length, winRounds: js.reduce((a, j) => a + mx.D[i][j].winRounds, 0) / Math.max(1e-9, js.reduce((a, j) => a + mx.W[i][j], 0)) }]));
+  rows.push({ g, part, note: Object.values(part).reduce((a, x) => a + (isTank(g) ? x.win : x.quick), 0) / Object.keys(part).length, tank: isTank(g), started: avgD(i, 'first'), length: avgD(i, 'rounds'), vsTanks: T.length ? avg(i, T) : null, tankRounds: T.length ? T.reduce((a, j) => a + mx.D[i][j].rounds, 0) / T.length : null, share: eq[i], vsMeta: avg(i, range(0, n).filter((j) => j !== i)), vsReal: avg(i, range(n, all.length)), first: m(full[0], 'fast'), second: m(full[0], 'slow'), rounds: m(full[0], 'rounds'), counter, counterWin: cw.win, without: Object.fromEntries(g.ids.map((id, k2) => [id, m(without[k2], 'win')])), full: m(full[0], 'win') });
   log(`${(100 * eq[i]).toFixed(0)} % | méta ${(100 * rows[i].vsMeta).toFixed(0)} % | réelles ${(100 * rows[i].vsReal).toFixed(0)} % | ${short(g)}  ← contre ${(100 * cw.win).toFixed(0)} % ${short(counter)}`);
 }
 const RULESETS = { 'sans bonus tardifs': { lateSelf: false }, 'cumul des bonus': { sameIcon: false }, 'soins sans critique': { healCrit: false }, 'fury critique': { furyCrit: true }, 'réduction finale sans minimum': { finalFloor: 0 }, 'Forbid Fury bloquant': { forbidFuryStops: true } };

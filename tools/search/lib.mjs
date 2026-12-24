@@ -70,11 +70,11 @@ export function build(g, tier = TIER) {
 const SPREAD = [0.965, 0.99, 1.01, 1.035];
 export function judge(A, B, n = 16, seed = 1, rules) {
   const m = createMatch(A, B, { ...RULES, ...rules }), k = Math.max(1, Math.round(n / 4));
-  const r = { win: 0, margin: 0, own: 0, foe: 0, rounds: 0, slow: 0, fast: 0, slowRounds: 0, first: 0 };
+  const r = { win: 0, margin: 0, own: 0, foe: 0, rounds: 0, slow: 0, fast: 0, slowRounds: 0, first: 0, quick: 0, winRounds: 0, foeQuick: 0, foeWinRounds: 0 };
   SPREAD.forEach((h, j) => {
     m.setSpeed(0, h);
     const s = m.series(k, seed + 1000 * j), w = (s.wins[0] + s.draws / 2) / k;
-    r.win += w / 4; r.margin += (s.hpLeft[0] - s.hpLeft[1]) / k / 4; r.own += s.hpLeft[0] / k / 4; r.foe += s.hpLeft[1] / k / 4; r.rounds += s.rounds / k / 4; r.first += s.first[0] / k / 4;
+    r.win += w / 4; r.quick += s.quick[0] / k / 4; r.winRounds += s.winRounds[0] / k / 4; r.foeQuick += s.quick[1] / k / 4; r.foeWinRounds += s.winRounds[1] / k / 4; r.margin += (s.hpLeft[0] - s.hpLeft[1]) / k / 4; r.own += s.hpLeft[0] / k / 4; r.foe += s.hpLeft[1] / k / 4; r.rounds += s.rounds / k / 4; r.first += s.first[0] / k / 4;
     if (j < 2) { r.slow += w / 2; r.slowRounds += s.rounds / k / 2; } else r.fast += w / 2;
   });
   // Gagner d'abord, gagner vite ensuite ; les PV restants ne servent qu'à départager deux formations qui perdent.
